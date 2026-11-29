@@ -7,20 +7,23 @@ proxies:
     network: "raw"
     flow: "xtls-rprx-vision"
     servername: "spb2.b2ai.top"
-    client-fingerprint: "firefox"
+    client-fingerprint: "safari"
     udp: true
     tls: true
   - name: "🇸🇪 [WL] Сервер 2"
     type: vless
-    server: 188.225.77.71
+    server: 188.72.112.1
     port: 443
     uuid: "faf6b8af-e741-4ef5-b1e2-25a3f413cc8e"
-    network: "raw"
-    flow: "xtls-rprx-vision-udp443"
-    servername: "spb2.b2ai.top"
-    client-fingerprint: "ios"
+    network: "xhttp"
+    servername: "cdnok.b2ai.top"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
+    xhttp-opts:
+      path: "/api/v1/telemetry/call/"
+      host: "cdnok.b2ai.top"
+      mode: "packet-up"
   - name: "🇸🇪 [BL] Сервер 3"
     type: vless
     server: 31.77.144.255
@@ -66,49 +69,7 @@ proxies:
     xhttp-opts:
       path: "/"
       mode: "auto"
-  - name: "🇸🇪 [BL] Сервер 6"
-    type: vless
-    server: 150.241.75.79
-    port: 443
-    uuid: "24073efa-b561-4a0f-bc4c-7ef4e73f641c"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "latvia-1.shared-download.vip"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ"
-      short-id: "6ba85179e30d4fc2"
-  - name: "🇸🇪 [BL] Сервер 7"
-    type: vless
-    server: latvia-1.shared-download.vip
-    port: 443
-    uuid: "24073efa-b561-4a0f-bc4c-7ef4e73f641c"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "latvia-1.shared-download.vip"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ"
-      short-id: "6ba85179e30d4fc2"
-  - name: "🇸🇪 [BL] Сервер 8"
-    type: vless
-    server: r.dhafhdtjdti.site
-    port: 443
-    uuid: "9f749472-c636-4c5a-af51-7f8feefaac81"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.samsung.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "yMYWijK43WMI0voEhf7EEPvZCjo0vtCPoQibqqPlGn4"
-      short-id: "7c4e91ab"
-  - name: "🇸🇪 [BL/AI] Сервер 9"
+  - name: "🇸🇪 [BL/AI] Сервер 6"
     type: vless
     server: 13.51.167.89
     port: 443
@@ -122,7 +83,7 @@ proxies:
     reality-opts:
       public-key: "yMYWijK43WMI0voEhf7EEPvZCjo0vtCPoQibqqPlGn4"
       short-id: "7c4e91ab"
-  - name: "🇸🇪 [BL] Сервер 10"
+  - name: "🇸🇪 [BL] Сервер 7"
     type: hysteria2
     server: 213.165.32.210
     port: 8443
