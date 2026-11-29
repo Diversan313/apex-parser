@@ -5,9 +5,9 @@ proxies:
     port: 443
     uuid: "faf6b8af-e741-4ef5-b1e2-25a3f413cc8e"
     network: "raw"
-    flow: "xtls-rprx-vision"
+    flow: "xtls-rprx-vision-udp443"
     servername: "spb2.b2ai.top"
-    client-fingerprint: "firefox"
+    client-fingerprint: "ios"
     udp: true
     tls: true
   - name: "🇸🇪 [WL] Сервер 2"
@@ -16,9 +16,8 @@ proxies:
     port: 443
     uuid: "faf6b8af-e741-4ef5-b1e2-25a3f413cc8e"
     network: "raw"
-    flow: "xtls-rprx-vision-udp443"
+    flow: "xtls-rprx-vision"
     servername: "spb2.b2ai.top"
-    client-fingerprint: "firefox"
     udp: true
     tls: true
   - name: "🇸🇪 [WL] Сервер 3"
@@ -70,7 +69,7 @@ proxies:
     uuid: "95580a09-cce7-4b62-af74-a514083ba9e4"
     network: "xhttp"
     servername: "www.amd.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
@@ -109,26 +108,12 @@ proxies:
       path: "/"
       mode: "auto"
   - name: "🇸🇪 [BL] Сервер 9"
-    type: vless
-    server: 91.184.240.90
-    port: 2066
-    uuid: "4d864da6-29ee-44db-a1d2-5ec252a08f06"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "google.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "iVrklPFWx_2-ScfkgDOJ-02mrSqzPYqSoN8nQri1DD0"
-      short-id: "1b2a3f"
-  - name: "🇸🇪 [BL] Сервер 10"
     type: hysteria2
     server: 213.165.32.210
     port: 8443
     password: "6345ee32-7b62-4584-902d-07cfe588a02e"
     sni: "se-213-165-32-210.sslip.io"
-  - name: "🇸🇪 [BL] Сервер 11"
+  - name: "🇸🇪 [BL] Сервер 10"
     type: vless
     server: 150.241.75.79
     port: 443
@@ -142,33 +127,85 @@ proxies:
     reality-opts:
       public-key: "bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ"
       short-id: "6ba85179e30d4fc2"
+  - name: "🇸🇪 [BL] Сервер 11"
+    type: vless
+    server: media.skog.lalibobi.online
+    port: 443
+    uuid: "1c9541af-dcbb-4dd7-8ad9-ce1bd68e9a22"
+    network: "ws"
+    servername: "media.skog.lalibobi.online"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/live/showroom"
   - name: "🇸🇪 [BL] Сервер 12"
     type: vless
-    server: 187.54.12.144
-    port: 8443
-    uuid: "ccfe4701-f831-4531-b189-41c17a610824"
-    network: "xhttp"
-    servername: "addons.mozilla.org"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "NoLIbCssob6T9HvprXBoNoYsZyDN650OViyAMePwp1c"
-      short-id: "54cd1667f48828f9"
-    xhttp-opts:
-      path: "/api"
-      mode: "auto"
-  - name: "🇸🇪 [BL] Сервер 13"
-    type: vless
-    server: 187.54.11.146
+    server: skog.lalibobi.online
     port: 443
-    uuid: "ccfe4701-f831-4531-b189-41c17a610824"
+    uuid: "1c9541af-dcbb-4dd7-8ad9-ce1bd68e9a22"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "se01.static-s3.org"
+    servername: "skog.lalibobi.online"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "Ah92GPz7DePQhzVy1wMpB2i7I-ONOHmFI8tmgs9Bvzw"
-      short-id: "4ed692757445e6ab"
+      public-key: "Z1RzEiDlDTz3mAklkg9nb3P17W8rWqcv56AzC5RWiWo"
+      short-id: "63655c8d97c25cc3"
+  - name: "🇸🇪 [BL] Сервер 13"
+    type: vless
+    server: se-video.lalibobi.online
+    port: 443
+    uuid: "1c9541af-dcbb-4dd7-8ad9-ce1bd68e9a22"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "se-video.lalibobi.online"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "W8IUMiPdyrKVUcz4GPA6FHCOpZvYKcosQEC43nOXAic"
+      short-id: "6cd06c49787c4a35"
+  - name: "🇸🇪 [BL] Сервер 14"
+    type: vless
+    server: 2.56.120.58
+    port: 443
+    uuid: "5c9c01b2-91dd-44d9-90de-318e9c94308d"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "addons.mozilla.org"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "6eTNHX_npN0Aque_9DzrUuEAG9l3BPwYYWHCYj4v-2U"
+      short-id: "fa25a553"
+  - name: "🇸🇪 [BL/AI] Сервер 15"
+    type: vless
+    server: 13.51.167.89
+    port: 443
+    uuid: "9f749472-c636-4c5a-af51-7f8feefaac81"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.samsung.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "yMYWijK43WMI0voEhf7EEPvZCjo0vtCPoQibqqPlGn4"
+      short-id: "7c4e91ab"
+  - name: "🇸🇪 [BL] Сервер 16"
+    type: vless
+    server: r.dhafhdtjdti.site
+    port: 443
+    uuid: "9f749472-c636-4c5a-af51-7f8feefaac81"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.samsung.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "yMYWijK43WMI0voEhf7EEPvZCjo0vtCPoQibqqPlGn4"
+      short-id: "7c4e91ab"
