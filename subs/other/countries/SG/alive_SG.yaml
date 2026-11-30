@@ -40,29 +40,30 @@ proxies:
       short-id: "8debcf36f1cc69ff"
   - name: "🇸🇬 [BL] Сервер 4"
     type: vless
-    server: 171.22.130.69
-    port: 443
-    uuid: "85a2710a-2436-4233-a4f4-164c77cb8fc9"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "7.festroku.online"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "QI_uuIxv9ihWJW_etAKVwGF6h8qK15W4RTr21tILhHo"
-      short-id: "3081aaff8f8800c1"
-  - name: "🇸🇬 [BL] Сервер 5"
-    type: vless
     server: 141.193.213.20
     port: 8443
     uuid: "4d8d9640-7cc7-4c55-ba54-6ce0d1709541"
     network: "ws"
     servername: "matrix.learnpodedu.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     ws-opts:
       path: "/"
+      headers:
+        Host: "matrix.learnpodedu.com"
+  - name: "🇸🇬 [BL] Сервер 5"
+    type: vless
+    server: news.zoom.us
+    port: 8443
+    uuid: "4d8d9640-7cc7-4c55-ba54-6ce0d1709541"
+    network: "ws"
+    servername: "matrix.learnpodedu.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "%2F"
       headers:
         Host: "matrix.learnpodedu.com"
   - name: "🇸🇬 [BL] Сервер 6"
@@ -73,7 +74,7 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "www.17173.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
@@ -129,7 +130,8 @@ proxies:
     cipher: "auto"
     alterId: 0
     network: "tcp"
-    servername: "149.88.23.202"
+    ws-opts:
+      path: "/"
   - name: "🇸🇬 [BL] Сервер 11"
     type: vmess
     server: 149.88.23.207
