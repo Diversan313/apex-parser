@@ -1,20 +1,6 @@
 proxies:
   - name: "🇺🇸 [WL] Сервер 1"
     type: vless
-    server: 5.42.121.114
-    port: 8881
-    uuid: "e460e7b2-a146-4468-87ed-52510b2caae6"
-    network: "grpc"
-    servername: "dl.google.com"
-    client-fingerprint: "edge"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇺🇸 [WL] Сервер 2"
-    type: vless
     server: 185.95.231.156
     port: 443
     uuid: "1f8cf47a-b66a-4916-979f-26edfcf44eea"
@@ -27,6 +13,17 @@ proxies:
     reality-opts:
       public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
       short-id: "a3a578ab"
+  - name: "🇺🇸 [WL] Сервер 2"
+    type: vless
+    server: 136.234.10.229
+    port: 52006
+    uuid: "c95e5004-5e09-1f40-8f97-1175e96edb3c"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "uo.budbest.beer"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
   - name: "🇺🇸 [WL] Сервер 3"
     type: vless
     server: 91.238.123.9
@@ -40,12 +37,20 @@ proxies:
     reality-opts:
       public-key: "UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY"
       short-id: "ba2a3dce62b99092"
-  - name: "🇺🇸 [WL] Сервер 4"
-    type: ss
-    server: 185.215.132.9
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
+  - name: "🇺🇸 [WL/AI] Сервер 4"
+    type: vless
+    server: 109.68.212.88
+    port: 443
+    uuid: "f6bc9ad4-9052-4dc6-9dde-a1950fc89571"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "api8.eaglors.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Nb9IwEEhUHEbHSc6e5uYTjxDgN4ZExhDckM3OgYhj2o"
+      short-id: "52ccb3687fe0b7ec"
   - name: "🇺🇸 [WL] Сервер 5"
     type: ss
     server: 185.215.132.9
@@ -60,10 +65,10 @@ proxies:
     cipher: "aes-256-gcm"
   - name: "🇺🇸 [WL] Сервер 7"
     type: ss
-    server: 38.99.82.34
-    port: 443
-    password: "TyWIy6paiFUX"
-    cipher: "chacha20-ietf-poly1305"
+    server: 185.215.132.9
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
   - name: "🇺🇸 [WL] Сервер 8"
     type: ss
     server: 38.99.82.34
@@ -72,10 +77,10 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
   - name: "🇺🇸 [WL] Сервер 9"
     type: ss
-    server: 185.215.132.18
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
+    server: 38.99.82.34
+    port: 443
+    password: "TyWIy6paiFUX"
+    cipher: "chacha20-ietf-poly1305"
   - name: "🇺🇸 [WL] Сервер 10"
     type: ss
     server: 185.215.132.18
@@ -88,7 +93,13 @@ proxies:
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇺🇸 [WL/CF] Сервер 12"
+  - name: "🇺🇸 [WL] Сервер 12"
+    type: ss
+    server: 185.215.132.18
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+  - name: "🇺🇸 [WL/CF] Сервер 13"
     type: vless
     server: 194.156.26.4
     port: 443
@@ -100,7 +111,7 @@ proxies:
     tls: true
     ws-opts:
       path: "/stream/PANEL_ZEUS/d498006b6113"
-  - name: "🇺🇸 [WL/CF] Сервер 13"
+  - name: "🇺🇸 [WL/CF] Сервер 14"
     type: vless
     server: 194.156.26.20
     port: 443
@@ -112,7 +123,7 @@ proxies:
     tls: true
     ws-opts:
       path: "/stream/PANEL_ZEUS/d617da6e0a54"
-  - name: "🇨🇦 [BL] Сервер 14"
+  - name: "🇨🇦 [BL] Сервер 15"
     type: vless
     server: 209.200.246.148
     port: 443
@@ -126,20 +137,6 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇺🇸 [BL] Сервер 15"
-    type: vless
-    server: 193.202.113.122
-    port: 443
-    uuid: "6e7074b7-1af9-441d-9e01-2364e3eb8460"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "170.0.0.192.in-addr.arpa"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "65d6SIYIqiX-SN4vx_BnNiQJ8Lnr0HAgUKoT7WgWRgI"
-      short-id: "ee169e93d3c277a1"
   - name: "🇺🇸 [BL] Сервер 16"
     type: vless
     server: 2.24.124.64
@@ -279,18 +276,18 @@ proxies:
       short-id: "01"
   - name: "🇺🇸 [BL] Сервер 26"
     type: vless
-    server: 67.220.73.204
-    port: 18662
-    uuid: "814bd064-544d-4255-a070-5705c03f6da9"
-    network: "tcp"
+    server: 194.55.239.205
+    port: 10027
+    uuid: "9b929518-0aa6-4382-86e8-3b371d82c204"
+    network: "raw"
     flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
+    servername: "api.vk.ru"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
-      short-id: "48050fab"
+      public-key: "SpaQwVwYrqARyO6gaKmO7KO84nlL0xOrpTHvoft8dks"
+      short-id: "57523ef4b505485f"
   - name: "🇺🇸 [BL] Сервер 27"
     type: vless
     server: 209.50.50.174
@@ -402,12 +399,6 @@ proxies:
     password: "7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8"
     sni: "der.substituteme.space"
   - name: "🇺🇸 [BL] Сервер 36"
-    type: hysteria2
-    server: 84.54.44.219
-    port: 9447
-    password: "6260affa-b5c5-4bf5-9968-a172032ffd5d"
-    sni: "hy-chi.velo-vpn.org"
-  - name: "🇺🇸 [BL] Сервер 37"
     type: vless
     server: 179.254.115.111
     port: 443
@@ -423,7 +414,7 @@ proxies:
     xhttp-opts:
       path: "/1812842934d4"
       mode: "auto"
-  - name: "🇺🇸 [BL] Сервер 38"
+  - name: "🇺🇸 [BL] Сервер 37"
     type: vless
     server: 196.196.149.34
     port: 443
@@ -439,7 +430,7 @@ proxies:
     xhttp-opts:
       path: "/1812842934d4"
       mode: "auto"
-  - name: "🇺🇸 [BL] Сервер 39"
+  - name: "🇺🇸 [BL] Сервер 38"
     type: vless
     server: 153.56.230.6
     port: 443
@@ -455,21 +446,7 @@ proxies:
     grpc-opts:
       grpc-service-name: "99f2107b03f8"
       grpc-mode: "gun"
-  - name: "🇺🇸 [BL] Сервер 40"
-    type: vless
-    server: 194.55.239.205
-    port: 10027
-    uuid: "9b929518-0aa6-4382-86e8-3b371d82c204"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "api.vk.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "SpaQwVwYrqARyO6gaKmO7KO84nlL0xOrpTHvoft8dks"
-      short-id: "57523ef4b505485f"
-  - name: "🇺🇸 [BL] Сервер 41"
+  - name: "🇺🇸 [BL] Сервер 39"
     type: vless
     server: 48.102.221.236
     port: 443
@@ -485,7 +462,7 @@ proxies:
     xhttp-opts:
       path: "/"
       host: "www.samsung.com"
-  - name: "🇺🇸 [BL] Сервер 42"
+  - name: "🇺🇸 [BL] Сервер 40"
     type: vless
     server: c3f5cb9e.fi23.h1clayd.shop
     port: 443
@@ -499,7 +476,7 @@ proxies:
     reality-opts:
       public-key: "IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4"
       short-id: "aaf5efcafe9a1b1e"
-  - name: "🇺🇸 [BL] Сервер 43"
+  - name: "🇺🇸 [BL] Сервер 41"
     type: vless
     server: 45.15.161.5
     port: 443
@@ -513,9 +490,9 @@ proxies:
     reality-opts:
       public-key: "IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4"
       short-id: "aaf5efcafe9a1b1e"
-  - name: "🇺🇸 [BL] Сервер 44"
+  - name: "🇺🇸 [BL] Сервер 42"
     type: vless
-    server: 201.10.91.236
+    server: 89.125.234.92
     port: 443
     uuid: "018cc321-b683-400c-84df-9f94fc14e44f"
     network: "tcp"
@@ -527,7 +504,7 @@ proxies:
     reality-opts:
       public-key: "IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4"
       short-id: "aaf5efcafe9a1b1e"
-  - name: "🇺🇸 [BL] Сервер 45"
+  - name: "🇺🇸 [BL] Сервер 43"
     type: vless
     server: b005aet.us13.h1clayd.click
     port: 443
@@ -540,7 +517,7 @@ proxies:
     reality-opts:
       public-key: "pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU"
       short-id: "b362b8261b8be88f"
-  - name: "🇺🇸 [BL] Сервер 46"
+  - name: "🇺🇸 [BL] Сервер 44"
     type: vless
     server: 45.86.158.162
     port: 443
@@ -553,46 +530,115 @@ proxies:
     reality-opts:
       public-key: "pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU"
       short-id: "b362b8261b8be88f"
-  - name: "🇺🇸 [BL/AI] Сервер 47"
+  - name: "🇺🇸 [BL] Сервер 45"
     type: vless
-    server: pl.starsov.pro
+    server: 48.102.231.107
     port: 443
-    uuid: "063d476d-3816-44ae-9c9e-23610a9a3710"
+    uuid: "d94fc5c6-f0b6-4e7a-ade3-bafd43207d0e"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "api8.eaglors.com"
+    servername: "finlandysk.shtormovoy.online"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "Nb9IwEEhUHEbHSc6e5uYTjxDgN4ZExhDckM3OgYhj2o"
-      short-id: "52ccb3687fe0b7ec"
-  - name: "🇺🇸 [BL] Сервер 48"
+      public-key: "fHljVzC-IKVJAudlHcZoNVThlCTgC05pwWIi-9kxyGc"
+      short-id: "6f02dd41fccbf060"
+  - name: "🇺🇸 [BL] Сервер 46"
     type: hysteria2
     server: 48.102.214.165
     port: 4444
     password: "8ea3b839-a364-4402-992d-aa6b5d3d2166"
     sni: "fl3.edgeport.cloud"
-  - name: "🇺🇸 [BL] Сервер 49"
+  - name: "🇺🇸 [BL] Сервер 47"
     type: vless
-    server: 46.29.255.123
-    port: 59539
-    uuid: "30572b57-f5ab-4eb8-82d4-a24d399b99f6"
+    server: 31.59.153.134
+    port: 443
+    uuid: "a69cfbcf-08ca-487d-8bff-f853bd08a6ef"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "cloudflare-dns.com"
-    client-fingerprint: "chrome"
+    servername: "se02.kubservice.icu"
+    client-fingerprint: "qq"
     udp: true
     tls: true
     reality-opts:
-      public-key: "R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ"
-  - name: "🇺🇸 [BL] Сервер 50"
+      public-key: "AisbcoZfyF4z3iBBwTjVOV--ldDuON91tQtKBJ3lNzQ"
+  - name: "🇺🇸 [BL] Сервер 48"
+    type: vless
+    server: se02.kubservice.icu
+    port: 443
+    uuid: "a69cfbcf-08ca-487d-8bff-f853bd08a6ef"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "se02.kubservice.icu"
+    client-fingerprint: "qq"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "AisbcoZfyF4z3iBBwTjVOV--ldDuON91tQtKBJ3lNzQ"
+  - name: "🇺🇸 [BL/CF] Сервер 49"
+    type: vless
+    server: 188.164.248.151
+    port: 2096
+    uuid: "9f534ac4-3c58-4a16-8b74-13dff09a0cf1"
+    network: "ws"
+    servername: "d39333476.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/item/m"
+      headers:
+        Host: "d39333476.pages.dev"
+  - name: "🇺🇸 [BL/CF] Сервер 50"
+    type: vless
+    server: 188.164.248.123
+    port: 8443
+    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
+    network: "ws"
+    servername: "vp21.cc.cd"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vp21.cc.cd"
+  - name: "🇺🇸 [BL] Сервер 51"
     type: hysteria2
     server: 48.102.214.173
     port: 4444
     password: "8ea3b839-a364-4402-992d-aa6b5d3d2166"
     sni: "fl1.edgeport.cloud"
-  - name: "🇺🇸 [BL] Сервер 51"
+  - name: "🇺🇸 [BL] Сервер 52"
+    type: vless
+    server: 48.102.228.96
+    port: 443
+    uuid: "d94fc5c6-f0b6-4e7a-ade3-bafd43207d0e"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "geranisha.shtormovoy.online"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "lfKkpLyfZ_34EKhI-NGqgbWkPtZzgdkuEKSziEIBbmg"
+      short-id: "91ed357ef685614e"
+  - name: "🇺🇸 [BL] Сервер 53"
+    type: vless
+    server: 138.124.98.178
+    port: 443
+    uuid: "c5407048-cbb5-4164-b3a9-1423ab3d82db"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "gnl7847.maxleshax.icu"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "SUhJ4k2qX791MtexRs-RYx8VkNbIZQoh_2S-j1qRsgA"
+      short-id: "58116b824e4487d0"
+  - name: "🇺🇸 [BL] Сервер 54"
     type: vless
     server: 159.89.87.21
     port: 28190
@@ -600,30 +646,19 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "aws.amazon.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno"
-  - name: "🇺🇸 [BL] Сервер 52"
-    type: hysteria2
-    server: 23.237.193.210
-    port: 8444
-    password: "2394e300-ebf5-11f1-b313-1b16cabe5eff"
-    sni: "apkaz-1.bosx.net"
-  - name: "🇺🇸 [BL] Сервер 53"
-    type: hysteria2
-    server: apkaz-1.bosx.net
-    port: 8444
-    password: "2394e300-ebf5-11f1-b313-1b16cabe5eff"
-    sni: "apkaz-1.bosx.net"
-  - name: "🇺🇸 [BL] Сервер 54"
+  - name: "🇺🇸 [BL] Сервер 55"
     type: vless
     server: 121.127.34.173
     port: 8443
     uuid: "b58564f3-bcc4-4af9-8a47-7ad8039cba93"
     network: "xhttp"
     servername: "www.npr.org"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
@@ -633,19 +668,6 @@ proxies:
       path: "/api/v6/media/f840a19a/"
       host: "www.npr.org"
       mode: "auto"
-  - name: "🇨🇦 [BL] Сервер 55"
-    type: vless
-    server: 66.70.179.198
-    port: 2053
-    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
-    network: "tcp"
-    servername: "www.google.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
-      short-id: "d9706edfd06bbdd1"
   - name: "🇺🇸 [BL] Сервер 56"
     type: vless
     server: 48.102.54.78
@@ -662,6 +684,46 @@ proxies:
       mode: "auto"
   - name: "🇺🇸 [BL] Сервер 57"
     type: vless
+    server: 47.88.32.228
+    port: 443
+    uuid: "b04e1509-b825-4846-b4b3-6cf5ddcbc7dd"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.multacom.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "ElpVaaoycOQUIFphpkOXoGG0D-v4vRyYYRT4sS_S3TI"
+      short-id: "71cb51c8561c952a"
+  - name: "🇺🇸 [BL/CF] Сервер 58"
+    type: vless
+    server: 38.175.200.121
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
+    network: "ws"
+    servername: "vip.freevpn.cloudns.biz"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/0bb8b560-b056-4245-8b9d-231a0a78c54b?ed=2048"
+      headers:
+        Host: "vip.freevpn.cloudns.biz"
+  - name: "🇺🇸 [BL] Сервер 59"
+    type: vless
+    server: fr-free.fastestrelay.com
+    port: 443
+    uuid: "43BCAE0A-10A6-4003-8615-BD510F4215BA"
+    network: "ws"
+    servername: "fr-free.fastestrelay.com"
+    client-fingerprint: "random"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/700gvl-us-free"
+  - name: "🇺🇸 [BL] Сервер 60"
+    type: vless
     server: 169.40.42.89
     port: 443
     uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
@@ -674,7 +736,7 @@ proxies:
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "🇺🇸 [BL] Сервер 58"
+  - name: "🇺🇸 [BL] Сервер 61"
     type: vless
     server: 66.94.113.190
     port: 443
@@ -688,7 +750,20 @@ proxies:
     reality-opts:
       public-key: "02Yg4to3gnD2VkzaE9qBZlhsMqzE_oL5tZETE-8yx1Q"
       short-id: "53050dd29221b30f"
-  - name: "🇺🇸 [BL/CF] Сервер 59"
+  - name: "🇨🇦 [BL] Сервер 62"
+    type: vless
+    server: 66.70.179.198
+    port: 2053
+    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
+    network: "tcp"
+    servername: "www.google.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
+      short-id: "d9706edfd06bbdd1"
+  - name: "🇺🇸 [BL/CF] Сервер 63"
     type: vless
     server: 202.37.33.80
     port: 443
@@ -701,82 +776,49 @@ proxies:
       path: "/"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "🇺🇸 [BL] Сервер 60"
+  - name: "🇺🇸 [BL] Сервер 64"
+    type: vless
+    server: uscan.misagh.my.id
+    port: 443
+    uuid: "3dd3c3aa-fcab-4f3f-be17-29eb35c27923"
+    network: "tcp"
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "yxCwjjul_xL5GG1orGzrh7KOuPJzp77yKeYvpy1yzwA"
+  - name: "🇺🇸 [BL] Сервер 65"
+    type: vless
+    server: 3.137.167.252
+    port: 443
+    uuid: "3dd3c3aa-fcab-4f3f-be17-29eb35c27923"
+    network: "tcp"
+    servername: "www.microsoft.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "yxCwjjul_xL5GG1orGzrh7KOuPJzp77yKeYvpy1yzwA"
+  - name: "🇺🇸 [BL] Сервер 66"
     type: hysteria2
     server: 162.35.33.192
     port: 34473
     password: "d088405a-7e24-48c7-851d-5a4b48aa9e2e"
     sni: "asb.arlozhang.qzz.io"
-  - name: "🇺🇸 [BL] Сервер 61"
-    type: vless
-    server: 48.102.231.107
-    port: 443
-    uuid: "d94fc5c6-f0b6-4e7a-ade3-bafd43207d0e"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "finlandysk.shtormovoy.online"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "fHljVzC-IKVJAudlHcZoNVThlCTgC05pwWIi-9kxyGc"
-      short-id: "6f02dd41fccbf060"
-  - name: "🇺🇸 [BL] Сервер 62"
-    type: vless
-    server: 48.102.228.96
-    port: 443
-    uuid: "d94fc5c6-f0b6-4e7a-ade3-bafd43207d0e"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "geranisha.shtormovoy.online"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "lfKkpLyfZ_34EKhI-NGqgbWkPtZzgdkuEKSziEIBbmg"
-      short-id: "91ed357ef685614e"
-  - name: "🇺🇸 [BL] Сервер 63"
-    type: vless
-    server: 31.59.153.134
-    port: 443
-    uuid: "a69cfbcf-08ca-487d-8bff-f853bd08a6ef"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "se02.kubservice.icu"
-    client-fingerprint: "qq"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "AisbcoZfyF4z3iBBwTjVOV--ldDuON91tQtKBJ3lNzQ"
-  - name: "🇺🇸 [BL] Сервер 64"
-    type: vless
-    server: 138.124.98.178
-    port: 443
-    uuid: "c5407048-cbb5-4164-b3a9-1423ab3d82db"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "gnl7847.maxleshax.icu"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "SUhJ4k2qX791MtexRs-RYx8VkNbIZQoh_2S-j1qRsgA"
-      short-id: "58116b824e4487d0"
-  - name: "🇺🇸 [BL] Сервер 65"
-    type: vless
-    server: 47.88.32.228
-    port: 443
-    uuid: "b04e1509-b825-4846-b4b3-6cf5ddcbc7dd"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.multacom.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "ElpVaaoycOQUIFphpkOXoGG0D-v4vRyYYRT4sS_S3TI"
-      short-id: "71cb51c8561c952a"
-  - name: "🇺🇸 [BL] Сервер 66"
+  - name: "🇺🇸 [BL] Сервер 67"
+    type: hysteria2
+    server: 23.237.193.210
+    port: 8444
+    password: "2394e300-ebf5-11f1-b313-1b16cabe5eff"
+    sni: "apkaz-1.bosx.net"
+  - name: "🇺🇸 [BL] Сервер 68"
+    type: hysteria2
+    server: apkaz-1.bosx.net
+    port: 8444
+    password: "2394e300-ebf5-11f1-b313-1b16cabe5eff"
+    sni: "apkaz-1.bosx.net"
+  - name: "🇺🇸 [BL] Сервер 69"
     type: vless
     server: 216.106.185.158
     port: 443
@@ -786,7 +828,7 @@ proxies:
     client-fingerprint: "chrome"
     udp: true
     tls: true
-  - name: "🇨🇦 [BL] Сервер 67"
+  - name: "🇨🇦 [BL] Сервер 70"
     type: vless
     server: 66.163.113.197
     port: 443
@@ -795,7 +837,7 @@ proxies:
     servername: "kuruish.org"
     udp: true
     tls: true
-  - name: "🇨🇦 [BL] Сервер 68"
+  - name: "🇨🇦 [BL] Сервер 71"
     type: vless
     server: 66.163.113.9
     port: 443
@@ -805,7 +847,7 @@ proxies:
     client-fingerprint: "chrome"
     udp: true
     tls: true
-  - name: "🇺🇸 [BL] Сервер 69"
+  - name: "🇺🇸 [BL] Сервер 72"
     type: vless
     server: 38.145.220.193
     port: 443
@@ -818,7 +860,7 @@ proxies:
     reality-opts:
       public-key: "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY"
       short-id: "446efed1ff571486"
-  - name: "🇺🇸 [BL] Сервер 70"
+  - name: "🇺🇸 [BL] Сервер 73"
     type: vless
     server: 45.61.186.3
     port: 443
@@ -832,7 +874,7 @@ proxies:
     reality-opts:
       public-key: "rA1BaV8FUcTMs25jXCZkUV3DG0-NQEFmvVHdPlUXAHI"
       short-id: "d898752d58acbfe0"
-  - name: "🇺🇸 [BL/CF] Сервер 71"
+  - name: "🇺🇸 [BL/CF] Сервер 74"
     type: vless
     server: 185.193.29.123
     port: 443
@@ -845,7 +887,7 @@ proxies:
       path: "/"
       headers:
         Host: "notls.lukongtou.eu.org"
-  - name: "🇺🇸 [BL] Сервер 72"
+  - name: "🇺🇸 [BL] Сервер 75"
     type: vless
     server: 5.34.178.120
     port: 443
@@ -859,7 +901,21 @@ proxies:
     reality-opts:
       public-key: "4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw"
       short-id: "e16bbf1a5bee2321"
-  - name: "🇺🇸 [BL] Сервер 73"
+  - name: "🇺🇸 [BL/CF] Сервер 76"
+    type: vless
+    server: 43.174.195.1
+    port: 443
+    uuid: "24916ad0-847d-4522-9e17-f4347dee57fd"
+    network: "ws"
+    servername: "kv.074167.xyz"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "%2F"
+      headers:
+        Host: "kv.074167.xyz"
+  - name: "🇺🇸 [BL] Сервер 77"
     type: vless
     server: 179.254.94.184
     port: 443
@@ -873,7 +929,20 @@ proxies:
     reality-opts:
       public-key: "q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc"
       short-id: "e6052385636f0700"
-  - name: "🇺🇸 [BL/CF] Сервер 74"
+  - name: "🇺🇸 [BL] Сервер 78"
+    type: vless
+    server: 46.29.255.123
+    port: 59539
+    uuid: "30572b57-f5ab-4eb8-82d4-a24d399b99f6"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare-dns.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ"
+  - name: "🇺🇸 [BL/CF] Сервер 79"
     type: vless
     server: 87.120.222.199
     port: 443
@@ -887,7 +956,7 @@ proxies:
       path: "/sync"
       headers:
         Host: "cf-smart-354.pnihastam7021.workers.dev"
-  - name: "🇺🇸 [BL/CF] Сервер 75"
+  - name: "🇩🇴 [BL/CF] Сервер 80"
     type: vless
     server: 181.36.229.212
     port: 443
@@ -901,7 +970,7 @@ proxies:
       path: "%2F%3Fed%3D2560"
       headers:
         Host: "1.proxy2.us.ci."
-  - name: "🇺🇸 [BL/CF] Сервер 76"
+  - name: "🇺🇸 [BL/CF] Сервер 81"
     type: vless
     server: 103.116.7.10
     port: 2053
@@ -915,7 +984,7 @@ proxies:
       path: "/stream/PANEL_ZEUS/9c45f3fee7fb"
       headers:
         Host: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
-  - name: "🇺🇸 [BL] Сервер 77"
+  - name: "🇺🇸 [BL] Сервер 82"
     type: vless
     server: 169.40.42.163
     port: 443
@@ -929,7 +998,7 @@ proxies:
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "🇺🇸 [BL] Сервер 78"
+  - name: "🇺🇸 [BL] Сервер 83"
     type: vless
     server: 207.244.243.12
     port: 443
@@ -942,7 +1011,7 @@ proxies:
     reality-opts:
       public-key: "7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg"
       short-id: "d5f348390b201e86"
-  - name: "🇺🇸 [BL] Сервер 79"
+  - name: "🇺🇸 [BL] Сервер 84"
     type: vless
     server: 199.7.140.201
     port: 443
@@ -953,7 +1022,7 @@ proxies:
     tls: true
     reality-opts:
       public-key: "LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE"
-  - name: "🇺🇸 [BL] Сервер 80"
+  - name: "🇺🇸 [BL] Сервер 85"
     type: vless
     server: 45.144.112.55
     port: 443
@@ -967,7 +1036,7 @@ proxies:
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "🇺🇸 [BL] Сервер 81"
+  - name: "🇺🇸 [BL] Сервер 86"
     type: vless
     server: 169.40.42.168
     port: 443
@@ -980,7 +1049,7 @@ proxies:
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "🇺🇸 [BL/AI] Сервер 82"
+  - name: "🇺🇸 [BL/AI] Сервер 87"
     type: vless
     server: 47.251.163.147
     port: 443
@@ -994,7 +1063,7 @@ proxies:
     reality-opts:
       public-key: "MMrWC_Whh5pSNr4KM9D7X8FqLHsvdIt7qBk44mP2OVA"
       short-id: "d981ca1f40d41290"
-  - name: "🇺🇸 [BL/AI] Сервер 83"
+  - name: "🇺🇸 [BL/AI] Сервер 88"
     type: vless
     server: 69.63.204.32
     port: 443
@@ -1008,7 +1077,7 @@ proxies:
     reality-opts:
       public-key: "BXsFP7MV8jLUURt2Ul4q3M2RWMWrvrRnmwkfQLRvA1Q"
       short-id: "66cc88"
-  - name: "🇺🇸 [BL/AI] Сервер 84"
+  - name: "🇺🇸 [BL/AI] Сервер 89"
     type: vless
     server: lists.soloramtin.cyou
     port: 443
@@ -1022,7 +1091,7 @@ proxies:
     reality-opts:
       public-key: "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY"
       short-id: "91af08b1ce1f"
-  - name: "🇺🇸 [BL] Сервер 85"
+  - name: "🇺🇸 [BL] Сервер 90"
     type: vless
     server: 50.117.15.225
     port: 443
@@ -1030,13 +1099,13 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "www.foxsports.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY"
       short-id: "91af08b1ce1f"
-  - name: "🇺🇸 [BL/AI] Сервер 86"
+  - name: "🇺🇸 [BL/AI] Сервер 91"
     type: vless
     server: 169.40.42.202
     port: 443
@@ -1050,7 +1119,7 @@ proxies:
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "🇺🇸 [BL] Сервер 87"
+  - name: "🇺🇸 [BL] Сервер 92"
     type: vless
     server: 169.40.42.229
     port: 443
@@ -1064,7 +1133,7 @@ proxies:
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "🇺🇸 [BL/AI] Сервер 88"
+  - name: "🇺🇸 [BL/AI] Сервер 93"
     type: vless
     server: 205.186.112.19
     port: 443
@@ -1077,7 +1146,19 @@ proxies:
     reality-opts:
       public-key: "cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY"
       short-id: "cce23a6bce3bc925"
-  - name: "🇺🇸 [BL/CF] Сервер 89"
+  - name: "🇺🇸 [BL] Сервер 94"
+    type: vless
+    server: 191.217.163.123
+    port: 443
+    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
+    network: "grpc"
+    servername: "c7e58a32143b.cdn.cachefleet.com"
+    client-fingerprint: "qq"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "85b7cba28c846356"
+  - name: "🇺🇸 [BL/CF] Сервер 95"
     type: vless
     server: 179.255.137.204
     port: 8443
@@ -1090,7 +1171,7 @@ proxies:
       path: "/"
       headers:
         Host: "senflarelink-node-xfcyh2.pages.dev"
-  - name: "🇺🇸 [BL] Сервер 90"
+  - name: "🇺🇸 [BL] Сервер 96"
     type: vless
     server: 166.0.25.92
     port: 443
@@ -1104,7 +1185,7 @@ proxies:
     reality-opts:
       public-key: "sM_GJx22-fLTXSSyhHKWZGwUUlRajZLXgg7JXo8l0gs"
       short-id: "f616956add605348"
-  - name: "🇺🇸 [BL] Сервер 91"
+  - name: "🇺🇸 [BL] Сервер 97"
     type: vless
     server: 74.208.55.79
     port: 2053
@@ -1117,118 +1198,13 @@ proxies:
     reality-opts:
       public-key: "uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0"
       short-id: "792f4a18f25a3fdb"
-  - name: "🇺🇸 [BL] Сервер 92"
+  - name: "🇺🇸 [BL] Сервер 98"
     type: hysteria2
     server: 48.102.130.17
     port: 443
     password: "PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4"
     sni: "de2.substituteme.space"
-  - name: "🇺🇸 [BL] Сервер 93"
-    type: vless
-    server: 191.217.163.123
-    port: 443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
-    servername: "c7e58a32143b.cdn.cachefleet.com"
-    client-fingerprint: "qq"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "85b7cba28c846356"
-  - name: "🇺🇸 [BL] Сервер 94"
-    type: vless
-    server: 152.234.163.21
-    port: 47262
-    uuid: "a9ea61db-efad-48cd-8ce8-4ebe138ca496"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "nyc2.velravio.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "FFWySf82T7nAK0dkkB6NFMtHZItG7tj8z3J6HI-Pl0g"
-      short-id: "b174087b939d69ee"
-  - name: "🇺🇸 [BL] Сервер 95"
-    type: vless
-    server: 3.137.167.252
-    port: 443
-    uuid: "3dd3c3aa-fcab-4f3f-be17-29eb35c27923"
-    network: "tcp"
-    servername: "www.microsoft.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "yxCwjjul_xL5GG1orGzrh7KOuPJzp77yKeYvpy1yzwA"
-  - name: "🇺🇸 [BL] Сервер 96"
-    type: vless
-    server: 152.234.250.65
-    port: 52443
-    uuid: "a9ea61db-efad-48cd-8ce8-4ebe138ca496"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "ingest-fra.lapsegrid.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI"
-      short-id: "5dd3d27dd57958b2"
-  - name: "🇺🇸 [BL] Сервер 97"
-    type: vless
-    server: 152.234.250.233
-    port: 45653
-    uuid: "a9ea61db-efad-48cd-8ce8-4ebe138ca496"
-    network: "grpc"
-    servername: "ingest-nyc.lapsegrid.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI"
-      short-id: "5dd3d27dd57958b2"
-    grpc-opts:
-      grpc-service-name: "iosgrpc"
-  - name: "🇨🇦 [BL/CF] Сервер 98"
-    type: vless
-    server: 179.255.184.6
-    port: 2096
-    uuid: "a9ea61db-efad-48cd-8ce8-4ebe138ca496"
-    network: "ws"
-    servername: "static-ca3.vless.site"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/assets/a2947e97eeba6d"
-  - name: "🇨🇦 [BL/CF] Сервер 99"
-    type: vless
-    server: 179.255.184.27
-    port: 8443
-    uuid: "a9ea61db-efad-48cd-8ce8-4ebe138ca496"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "node-280d5d.dobry.monster"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "euxdU384x5_UddyM6UE4RpVRsl9Z2xFhQ-mE1ydzhnQ"
-      short-id: "cc838404c247aa9a"
-  - name: "🇨🇦 [BL/CF] Сервер 100"
-    type: vless
-    server: 179.255.184.76
-    port: 2096
-    uuid: "a9ea61db-efad-48cd-8ce8-4ebe138ca496"
-    network: "ws"
-    servername: "static-ca4i.vless.site"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/assets/f2c990b3e6fa8e"
-  - name: "🇺🇸 [BL] Сервер 101"
+  - name: "🇺🇸 [BL] Сервер 99"
     type: vless
     server: 45.39.255.134
     port: 443
@@ -1242,52 +1218,23 @@ proxies:
     reality-opts:
       public-key: "RiAnj7Rz8NQYatWdc-3zmiRHo9hNDdjb9rNrlmYS2B4"
       short-id: "461cc745140ef1"
+  - name: "🇨🇦 [BL] Сервер 100"
+    type: ss
+    server: 184.107.106.78
+    port: 8388
+    password: "itzvpn@321"
+    cipher: "aes-256-gcm"
+  - name: "🇺🇸 [BL] Сервер 101"
+    type: vmess
+    server: 38.91.107.49
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    ws-opts:
+      path: "/"
   - name: "🇨🇦 [BL] Сервер 102"
-    type: vmess
-    server: 134.195.196.211
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-    servername: "learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com"
-  - name: "🇺🇸 [BL] Сервер 103"
-    type: vmess
-    server: 67.220.85.46
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-    servername: "community.fastly.steamstatic.com"
-  - name: "🇨🇦 [BL] Сервер 104"
-    type: vmess
-    server: 169.197.142.22
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-    ws-opts:
-      path: "/"
-  - name: "🇺🇸 [BL] Сервер 105"
-    type: vmess
-    server: 67.220.95.3
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-    servername: "67.220.95.3"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "67.220.95.3"
-  - name: "🇨🇦 [BL] Сервер 106"
     type: vmess
     server: 23.162.200.198
     port: 18000
@@ -1297,7 +1244,7 @@ proxies:
     network: "raw"
     ws-opts:
       path: "/eyJqdW5rIjoiNUZVWmdPNWNpTW5LOCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJlZml4IiwicGFuZWxJUHMiOlsiWzI2MDI6ZmM1OTpiMDo2NDo6XSJdfQ"
-  - name: "🇺🇸 [BL] Сервер 107"
+  - name: "🇺🇸 [BL] Сервер 103"
     type: vmess
     server: 38.110.1.246
     port: 18000
@@ -1307,16 +1254,7 @@ proxies:
     network: "tcp"
     ws-opts:
       path: "/"
-  - name: "🇺🇸 [BL] Сервер 108"
-    type: vmess
-    server: 38.91.107.49
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-    servername: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-  - name: "🇺🇸 [BL] Сервер 109"
+  - name: "🇺🇸 [BL] Сервер 104"
     type: vmess
     server: 84.17.41.2
     port: 18000
@@ -1325,37 +1263,31 @@ proxies:
     alterId: 0
     network: "tcp"
     servername: "84.17.41.2"
-  - name: "🇨🇦 [BL] Сервер 110"
+  - name: "🇨🇦 [BL] Сервер 105"
     type: ss
     server: 51.222.141.125
     port: 445
     password: "zDNVedRFPQexG9v"
     cipher: "aes-256-gcm"
-  - name: "🇨🇦 [BL] Сервер 111"
+  - name: "🇨🇦 [BL] Сервер 106"
     type: ss
     server: 51.79.85.185
     port: 8118
     password: "cdBIDV42DCwnfIN"
     cipher: "aes-256-gcm"
-  - name: "🇨🇦 [BL] Сервер 112"
+  - name: "🇨🇦 [BL] Сервер 107"
     type: ss
     server: 51.222.200.165
     port: 5000
     password: "Y6R9pAtvxxzmGC"
     cipher: "aes-256-gcm"
-  - name: "🇨🇦 [BL] Сервер 113"
+  - name: "🇨🇦 [BL] Сервер 108"
     type: ss
     server: 51.222.136.236
     port: 8882
     password: "kDWvXYZoTBcGkC4"
     cipher: "aes-256-gcm"
-  - name: "🇨🇦 [BL] Сервер 114"
-    type: ss
-    server: 51.222.155.113
-    port: 5601
-    password: "Y6R9pAtvxxzmGC"
-    cipher: "aes-256-gcm"
-  - name: "🇨🇦 [BL] Сервер 115"
+  - name: "🇨🇦 [BL] Сервер 109"
     type: ss
     server: 51.222.12.127
     port: 445
