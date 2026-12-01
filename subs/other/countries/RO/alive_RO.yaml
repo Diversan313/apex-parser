@@ -1,36 +1,10 @@
 proxies:
   - name: "🇷🇴 [WL] Сервер 1"
     type: vless
-    server: 188.225.44.50
-    port: 443
-    uuid: "71d9c5bf-6bc3-400b-807e-6b4eb04a1dc3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "edge.cloud-metrica.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "NiUsL7f8tuEUltpr9UC98fnZQs510PlQDCCi32WbgAA"
-  - name: "🇷🇴 [WL] Сервер 2"
-    type: vless
-    server: 188.225.35.106
-    port: 443
-    uuid: "71d9c5bf-6bc3-400b-807e-6b4eb04a1dc3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "s1.lorecloude.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "j24Zqrhxhglb-3dMUZu6V5YTbXEvxN1lhmtpwA7iLH0"
-  - name: "🇷🇴 [WL] Сервер 3"
-    type: vless
     server: 188.225.78.4
     port: 443
     uuid: "71d9c5bf-6bc3-400b-807e-6b4eb04a1dc3"
-    network: "tcp"
+    network: "raw"
     flow: "xtls-rprx-vision"
     servername: "ru15.cloud-metrica.ru"
     client-fingerprint: "firefox"
@@ -38,7 +12,47 @@ proxies:
     tls: true
     reality-opts:
       public-key: "OYVtWnqVgPRCwPtEjE9pWX-iy_fdXtuDn1DfkvsXNB0"
-  - name: "🇷🇴 [BL] Сервер 4"
+  - name: "🇷🇴 [WL] Сервер 2"
+    type: vless
+    server: 188.225.44.50
+    port: 443
+    uuid: "71d9c5bf-6bc3-400b-807e-6b4eb04a1dc3"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "edge.cloud-metrica.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "NiUsL7f8tuEUltpr9UC98fnZQs510PlQDCCi32WbgAA"
+  - name: "🇷🇴 [WL] Сервер 3"
+    type: vless
+    server: 188.225.35.106
+    port: 443
+    uuid: "71d9c5bf-6bc3-400b-807e-6b4eb04a1dc3"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "s1.lorecloude.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "j24Zqrhxhglb-3dMUZu6V5YTbXEvxN1lhmtpwA7iLH0"
+  - name: "🇷🇴 [WL/CF] Сервер 4"
+    type: vless
+    server: 194.180.191.200
+    port: 443
+    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    network: "ws"
+    servername: "v2n5.11676767.xyz"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/doujin/channels/cb"
+      headers:
+        Host: "v2n5.11676767.xyz"
+  - name: "🇷🇴 [BL] Сервер 5"
     type: vless
     server: 46.28.67.55
     port: 443
@@ -51,21 +65,6 @@ proxies:
     reality-opts:
       public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
       short-id: "d06d78e974491b6e"
-  - name: "🇷🇴 [BL] Сервер 5"
-    type: vless
-    server: 103.76.130.155
-    port: 443
-    uuid: "09cf3270-bf1a-42fd-b70b-4b41a6ca25a3"
-    network: "grpc"
-    servername: "ge1.jetservaki.fit"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "qYmjDdoe-W9e55-Rs6u_G4HCHMk31G_qj0t1Q4_BcUg"
-      short-id: "884b938083b628d2"
-    grpc-opts:
-      grpc-service-name: "grpc"
   - name: "🇷🇴 [BL] Сервер 6"
     type: vless
     server: ge1.jetservaki.fit
@@ -73,7 +72,7 @@ proxies:
     uuid: "09cf3270-bf1a-42fd-b70b-4b41a6ca25a3"
     network: "grpc"
     servername: "ge1.jetservaki.fit"
-    client-fingerprint: "firefox"
+    client-fingerprint: "ios"
     udp: true
     tls: true
     reality-opts:
@@ -82,6 +81,21 @@ proxies:
     grpc-opts:
       grpc-service-name: "grpc"
   - name: "🇷🇴 [BL] Сервер 7"
+    type: vless
+    server: 103.76.130.155
+    port: 443
+    uuid: "09cf3270-bf1a-42fd-b70b-4b41a6ca25a3"
+    network: "grpc"
+    servername: "ge1.jetservaki.fit"
+    client-fingerprint: "ios"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "qYmjDdoe-W9e55-Rs6u_G4HCHMk31G_qj0t1Q4_BcUg"
+      short-id: "884b938083b628d2"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇷🇴 [BL] Сервер 8"
     type: vless
     server: 81.180.93.75
     port: 858
@@ -95,3 +109,17 @@ proxies:
     reality-opts:
       public-key: "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE"
       short-id: "b25fad35f7a026d8"
+  - name: "🇷🇴 [BL/AI] Сервер 9"
+    type: vless
+    server: 193.26.115.75
+    port: 443
+    uuid: "aec51c1d-4f3c-480f-82a7-34daad8361b5"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "rdpbh.serv-vless.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "wtQ7nhRvDdIS64TTzPAu6ilX18o_hE44h-zZRVWQPmg"
+      short-id: "60dd086656ec1388"
