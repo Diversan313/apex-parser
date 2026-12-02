@@ -61,6 +61,18 @@ proxies:
       grpc-service-name: "mobile.api.Event"
   - name: "🇷🇺 [WL] Сервер 6"
     type: vless
+    server: xssite.webredirect.org
+    port: 443
+    uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
+    network: "grpc"
+    servername: "xssite.webredirect.org"
+    client-fingerprint: "random"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "grpc-ru"
+  - name: "🇷🇺 [WL] Сервер 7"
+    type: vless
     server: xsru1.ddnsfree.com
     port: 443
     uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
@@ -71,33 +83,7 @@ proxies:
     tls: true
     grpc-opts:
       grpc-service-name: "grpc-ru"
-  - name: "🇷🇺 [WL] Сервер 7"
-    type: vless
-    server: xsru2.freeddns.org
-    port: 443
-    uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
-    network: "ws"
-    servername: "xsru2.freeddns.org"
-    client-fingerprint: "random"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/wsru"
-      headers:
-        Host: "xsru2.freeddns.org"
   - name: "🇷🇺 [WL] Сервер 8"
-    type: vless
-    server: 147.45.175.81
-    port: 443
-    uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
-    network: "grpc"
-    servername: "xssite.webredirect.org"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "grpc-ru"
-  - name: "🇷🇺 [WL] Сервер 9"
     type: vless
     server: 147.45.175.81
     port: 443
@@ -111,18 +97,34 @@ proxies:
       path: "wsru"
       headers:
         Host: "xsru2.freeddns.org"
+  - name: "🇷🇺 [WL] Сервер 9"
+    type: vless
+    server: 147.45.175.81
+    port: 443
+    uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
+    network: "ws"
+    servername: "xsru2.freeddns.org"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/wsru"
+      headers:
+        Host: "xsru2.freeddns.org"
   - name: "🇷🇺 [WL] Сервер 10"
     type: vless
     server: 147.45.175.81
     port: 443
     uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
-    network: "grpc"
+    network: "ws"
     servername: "xsru1.ddnsfree.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "ios"
     udp: true
     tls: true
-    grpc-opts:
-      grpc-service-name: "grpc-ru"
+    ws-opts:
+      path: "/wsru"
+      headers:
+        Host: "xsru1.ddnsfree.com"
   - name: "🇷🇺 [WL] Сервер 11"
     type: vless
     server: 159.194.229.179
@@ -157,7 +159,7 @@ proxies:
     uuid: "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0"
     network: "grpc"
     servername: "www.oracle.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "edge"
     udp: true
     tls: true
     reality-opts:
@@ -189,21 +191,6 @@ proxies:
         Host: "cdn.dash.gearmonster.org"
   - name: "🇷🇺 [WL/AI] Сервер 16"
     type: vless
-    server: 37.9.4.10
-    port: 443
-    uuid: "494bd41e-2f35-45aa-9aab-8352f6b03564"
-    network: "grpc"
-    servername: "russ.pixel-static.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "OpqkH8XjlwwD602k6mmdTL1T-rm7m8RycHhH-e_rMyk"
-    grpc-opts:
-      grpc-service-name: "api"
-      grpc-mode: "gun"
-  - name: "🇷🇺 [WL/AI] Сервер 17"
-    type: vless
     server: 72.56.11.183
     port: 2066
     uuid: "4bec3709-0954-4173-ae59-3dee6cb8b961"
@@ -216,6 +203,16 @@ proxies:
     reality-opts:
       public-key: "kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg"
       short-id: "1b2a3f"
+  - name: "🇷🇺 [WL] Сервер 17"
+    type: vless
+    server: 176.114.83.135
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "tcp"
+    servername: "hhilnutrflfrukmlno.fcloudservices.site"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
   - name: "🇷🇺 [WL] Сервер 18"
     type: vless
     server: 176.114.83.136
@@ -277,6 +274,19 @@ proxies:
       short-id: "abaa"
   - name: "🇷🇺 [WL] Сервер 24"
     type: vless
+    server: api.troyinc.tech
+    port: 443
+    uuid: "11f09daa-9895-49a3-b296-f2c636fa0c11"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "api.troyinc.tech"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg"
+      short-id: "abaa"
+  - name: "🇷🇺 [WL] Сервер 25"
+    type: vless
     server: 136.148.83.71
     port: 443
     uuid: "00000000-0000-0001-0000-000000000000"
@@ -285,7 +295,7 @@ proxies:
     client-fingerprint: "edge"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 25"
+  - name: "🇷🇺 [WL] Сервер 26"
     type: vless
     server: 136.148.83.70
     port: 443
@@ -295,7 +305,7 @@ proxies:
     client-fingerprint: "qq"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 26"
+  - name: "🇷🇺 [WL] Сервер 27"
     type: vless
     server: 31.76.29.167
     port: 443
@@ -309,7 +319,7 @@ proxies:
       path: "/vpn-relay?token=9cb7dbef26995bb5b80ce3328765994c&pool=whitelist"
       headers:
         Host: "lvi-sub.xyz"
-  - name: "🇷🇺 [WL] Сервер 27"
+  - name: "🇷🇺 [WL] Сервер 28"
     type: vless
     server: 45.88.176.223
     port: 443
