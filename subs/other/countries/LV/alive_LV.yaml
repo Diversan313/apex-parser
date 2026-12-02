@@ -1,10 +1,10 @@
 proxies:
-  - name: "🇱🇻 [WL/AI] Сервер 1"
+  - name: "🇱🇻 [WL] Сервер 1"
     type: vless
     server: 45.11.26.4
     port: 8443
     uuid: "90ed3991-1c25-44e9-b03f-0b40a7a9dd90"
-    network: "tcp"
+    network: "raw"
     flow: "xtls-rprx-vision"
     servername: "ru.appstop.link"
     client-fingerprint: "firefox"
@@ -28,12 +28,38 @@ proxies:
       public-key: "NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo"
       short-id: "5c256336e3b673fa"
   - name: "🇱🇻 [BL] Сервер 3"
+    type: vless
+    server: 46.247.41.18
+    port: 443
+    uuid: "81c91c05-179f-4b87-95ca-3306677fb310"
+    network: "grpc"
+    servername: "g-it-3.newdomainreska.beer"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "g3x"
+  - name: "🇱🇻 [BL/AI] Сервер 4"
+    type: vless
+    server: ru.appstop.link
+    port: 8443
+    uuid: "90ed3991-1c25-44e9-b03f-0b40a7a9dd90"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ru.appstop.link"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "117ka9eg9EGHS9TEwYRQq4-20VVcKADARXD7KR4V1G4"
+      short-id: "8d71b4ac8cd9c553"
+  - name: "🇱🇻 [BL] Сервер 5"
     type: hysteria2
     server: 104.165.205.42
     port: 8443
     password: "54d2f622-fd71-4f5f-8813-832b68f4ca3b"
     sni: "speedtestmark.com"
-  - name: "🇱🇻 [BL] Сервер 4"
+  - name: "🇱🇻 [BL] Сервер 6"
     type: vless
     server: 31.76.104.230
     port: 11443
@@ -46,7 +72,21 @@ proxies:
     reality-opts:
       public-key: "8BpuQ-k5pNBmcf0-GqcUD_KvFC8F2nnteIYlDVll_CE"
       short-id: "57f7dc68db8bdfdf"
-  - name: "🇱🇻 [BL] Сервер 5"
+  - name: "🇱🇻 [BL] Сервер 7"
+    type: vless
+    server: lv-1.cutemedia.lol
+    port: 57304
+    uuid: "073d3af8-207c-4c11-b59e-cbd82b604c0f"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "lv-1.cutemedia.lol"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0"
+      short-id: "4c9499e6fc251e0c"
+  - name: "🇱🇻 [BL] Сервер 8"
     type: vless
     server: 193.68.67.70
     port: 57304
@@ -60,17 +100,3 @@ proxies:
     reality-opts:
       public-key: "IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0"
       short-id: "4c9499e6fc251e0c"
-  - name: "🇱🇻 [BL/AI] Сервер 6"
-    type: vless
-    server: nl.starsov.pro
-    port: 443
-    uuid: "8a975e01-77c0-4435-817d-6cb8c95be89e"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "api8.eaglors.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "Nb9IwEEhUHEbHSc6e5uYTjxDgN4ZExhDckM3OgYhj2o"
-      short-id: "52ccb3687fe0b7ec"
