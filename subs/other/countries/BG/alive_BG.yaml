@@ -13,6 +13,18 @@ proxies:
       path: "/api/v2/events"
   - name: "🇧🇬 [WL] Сервер 2"
     type: vless
+    server: 46.243.235.242
+    port: 8443
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
+    network: "ws"
+    servername: "polarladder.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/api/v1/stream"
+  - name: "🇧🇬 [WL] Сервер 3"
+    type: vless
     server: 153.51.181.39
     port: 8565
     uuid: "45e72885-29f1-4c0c-9438-25bf94be843f"
@@ -24,18 +36,6 @@ proxies:
     reality-opts:
       public-key: "zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0"
       short-id: "82721ffd"
-  - name: "🇧🇬 [WL] Сервер 3"
-    type: vless
-    server: 46.243.235.242
-    port: 8443
-    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
-    network: "ws"
-    servername: "polarladder.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/api/v1/stream"
   - name: "🇧🇬 [BL] Сервер 4"
     type: vless
     server: 195.123.226.21
@@ -55,7 +55,7 @@ proxies:
     server: 194.147.88.91
     port: 20116
     uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
-    network: "tcp"
+    network: "raw"
     flow: "xtls-rprx-vision"
     servername: "betmenvpn.store"
     client-fingerprint: "firefox"
@@ -94,3 +94,18 @@ proxies:
     xhttp-opts:
       path: "/sds"
       host: "217.217.227.95"
+      mode: "auto"
+  - name: "🇧🇬 [BL/AI] Сервер 8"
+    type: vless
+    server: 217.60.52.102
+    port: 3747
+    uuid: "a65edbc5-4b3e-43c5-9719-6843ccaa81fd"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "bg47.static-s3.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "i5bWgodU_XBuQ6ZkAuq0OJvy7UPzkn2gHY8wiQfRgwM"
+      short-id: "06b075f8f33e69fa"
