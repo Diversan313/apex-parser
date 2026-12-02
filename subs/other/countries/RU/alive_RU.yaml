@@ -61,16 +61,17 @@ proxies:
       grpc-service-name: "mobile.api.Event"
   - name: "🇷🇺 [WL] Сервер 6"
     type: vless
-    server: xssite.webredirect.org
+    server: xsru1.ddnsfree.com
     port: 443
     uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
     network: "grpc"
-    servername: "xssite.webredirect.org"
-    client-fingerprint: "random"
+    servername: "xsru1.ddnsfree.com"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     grpc-opts:
       grpc-service-name: "grpc-ru"
+      grpc-mode: "gun"
   - name: "🇷🇺 [WL] Сервер 7"
     type: vless
     server: xsru2.freeddns.org
@@ -88,15 +89,13 @@ proxies:
     server: 147.45.175.81
     port: 443
     uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
-    network: "ws"
-    servername: "xsru1.ddnsfree.com"
-    client-fingerprint: "firefox"
+    network: "grpc"
+    servername: "xssite.webredirect.org"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    ws-opts:
-      path: "%2Fwsru"
-      headers:
-        Host: "xsru1.ddnsfree.com"
+    grpc-opts:
+      grpc-service-name: "grpc-ru"
   - name: "🇷🇺 [WL] Сервер 9"
     type: vless
     server: 147.45.175.81
@@ -116,13 +115,15 @@ proxies:
     server: 147.45.175.81
     port: 443
     uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
-    network: "grpc"
+    network: "ws"
     servername: "xsru1.ddnsfree.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
-    grpc-opts:
-      grpc-service-name: "grpc-ru"
+    ws-opts:
+      path: "%2Fwsru"
+      headers:
+        Host: "xsru1.ddnsfree.com"
   - name: "🇷🇺 [WL] Сервер 11"
     type: vless
     server: 159.194.229.179
@@ -145,7 +146,7 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "static.rutube.ru"
-    client-fingerprint: "random"
+    client-fingerprint: "edge"
     udp: true
     tls: true
     reality-opts:
@@ -189,30 +190,6 @@ proxies:
     tls: true
   - name: "🇷🇺 [WL] Сервер 16"
     type: vless
-    server: 95.129.236.117
-    port: 443
-    uuid: "77998cc6-8a4d-4251-b974-ebff48a84c4d"
-    network: "ws"
-    servername: "cdn.dash.gearmonster.org"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/edge/node8/push"
-      headers:
-        Host: "cdn.dash.gearmonster.org"
-  - name: "🇷🇺 [WL] Сервер 17"
-    type: vless
-    server: 31.184.219.19
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "tcp"
-    servername: "vmyjfvigssadxspypl.fcloudservices.site"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-  - name: "🇷🇺 [WL] Сервер 18"
-    type: vless
     server: 185.244.163.140
     port: 443
     uuid: "b8bc7065-dc18-4a1a-a376-e7385012cce9"
@@ -225,21 +202,7 @@ proxies:
     reality-opts:
       public-key: "eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y"
       short-id: "d04a832fdfb2bc11"
-  - name: "🇷🇺 [WL] Сервер 19"
-    type: vless
-    server: app-ss-95.deep-aispb-analytics.com
-    port: 443
-    uuid: "b8bc7065-dc18-4a1a-a376-e7385012cce9"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "assets-ss-95.deep-aispb-analytics.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y"
-      short-id: "d04a832fdfb2bc11"
-  - name: "🇷🇺 [WL] Сервер 20"
+  - name: "🇷🇺 [WL] Сервер 17"
     type: vless
     server: 176.114.83.135
     port: 443
@@ -249,7 +212,7 @@ proxies:
     client-fingerprint: "firefox"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 21"
+  - name: "🇷🇺 [WL] Сервер 18"
     type: vless
     server: 176.114.83.136
     port: 443
@@ -259,7 +222,7 @@ proxies:
     client-fingerprint: "firefox"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 22"
+  - name: "🇷🇺 [WL] Сервер 19"
     type: vless
     server: 176.114.83.137
     port: 443
@@ -269,7 +232,7 @@ proxies:
     client-fingerprint: "firefox"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 23"
+  - name: "🇷🇺 [WL] Сервер 20"
     type: vless
     server: 176.114.83.144
     port: 443
@@ -279,13 +242,13 @@ proxies:
     client-fingerprint: "firefox"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 24"
+  - name: "🇷🇺 [WL] Сервер 21"
     type: hysteria2
     server: 103.88.243.142
     port: 11592
     password: "41edb44c8e"
     sni: "srv-17e124.21freedom.net"
-  - name: "🇷🇺 [WL] Сервер 25"
+  - name: "🇷🇺 [WL] Сервер 22"
     type: vless
     server: 136.148.83.69
     port: 443
@@ -295,7 +258,7 @@ proxies:
     client-fingerprint: "edge"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 26"
+  - name: "🇷🇺 [WL] Сервер 23"
     type: vless
     server: 136.148.83.71
     port: 443
@@ -305,35 +268,17 @@ proxies:
     client-fingerprint: "edge"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 27"
+  - name: "🇷🇺 [WL] Сервер 24"
     type: vless
-    server: 178.20.208.174
+    server: 136.148.83.70
     port: 443
-    uuid: "11f09daa-9895-49a3-b296-f2c636fa0c11"
+    uuid: "00000000-0000-0001-0000-000000000000"
     network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "api.troyinc.tech"
-    client-fingerprint: "safari"
+    servername: "aszbk-ru-78dc.my-fade.cloud"
+    client-fingerprint: "qq"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg"
-      short-id: "abaa"
-  - name: "🇷🇺 [WL/AI] Сервер 28"
-    type: vless
-    server: api.troyinc.tech
-    port: 443
-    uuid: "11f09daa-9895-49a3-b296-f2c636fa0c11"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "api.troyinc.tech"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg"
-      short-id: "abaa"
-  - name: "🇷🇺 [WL/AI] Сервер 29"
+  - name: "🇷🇺 [WL/AI] Сервер 25"
     type: vless
     server: 171.22.138.6
     port: 8403
@@ -347,7 +292,21 @@ proxies:
     reality-opts:
       public-key: "S3gL4mpV9wHpEVSxMxr5G951TPXWsM4Xg4NOfS9kKkc"
       short-id: "3c1cd8f831f7dafd"
-  - name: "🇷🇺 [WL] Сервер 30"
+  - name: "🇷🇺 [WL/CF] Сервер 26"
+    type: vless
+    server: 136.148.85.212
+    port: 443
+    uuid: "7dde08b5-dc87-4eb3-9ec9-cd70c4f6048f"
+    network: "xhttp"
+    servername: "layeriq.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/api/v4/assets/510f43f4aec5c08be74dbbcb3c964a8bd64815750bdb59ed/"
+      host: "layeriq.ru"
+      mode: "auto"
+  - name: "🇷🇺 [WL] Сервер 27"
     type: vless
     server: 45.88.176.223
     port: 443
@@ -360,7 +319,7 @@ proxies:
     xhttp-opts:
       path: "/media/e1c76c"
       mode: "auto"
-  - name: "🇷🇺 [WL] Сервер 31"
+  - name: "🇷🇺 [WL] Сервер 28"
     type: vless
     server: 144.31.49.204
     port: 443
