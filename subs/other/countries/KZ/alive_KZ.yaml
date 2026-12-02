@@ -1,19 +1,5 @@
 proxies:
-  - name: "🇰🇿 [WL/AI] Сервер 1"
-    type: vless
-    server: 212.233.73.87
-    port: 443
-    uuid: "f02406d4-d795-4366-9799-c8186d6c026e"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "kz1.stich.my"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU"
-      short-id: "305321c34191f1f3"
-  - name: "🇰🇿 [WL] Сервер 2"
+  - name: "🇰🇿 [WL] Сервер 1"
     type: vless
     server: 45.8.98.88
     port: 443
@@ -21,13 +7,13 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "stats.vk-portal.net"
-    client-fingerprint: "firefox"
+    client-fingerprint: "edge"
     udp: true
     tls: true
     reality-opts:
       public-key: "XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc"
       short-id: "e76f536369f582ce"
-  - name: "🇰🇿 [WL] Сервер 3"
+  - name: "🇰🇿 [WL] Сервер 2"
     type: vless
     server: 45.8.98.88
     port: 443
@@ -41,27 +27,47 @@ proxies:
     reality-opts:
       public-key: "XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc"
       short-id: "e76f536369f582ce"
+  - name: "🇰🇿 [WL/AI] Сервер 3"
+    type: vless
+    server: 212.233.73.87
+    port: 443
+    uuid: "f02406d4-d795-4366-9799-c8186d6c026e"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "kz1.stich.my"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU"
+      short-id: "305321c34191f1f3"
   - name: "🇰🇿 [WL] Сервер 4"
     type: hysteria2
     server: 94.198.220.229
     port: 443
     password: "b71c9fb5-fcdd-427e-816a-15dd2e511829"
     sni: "kz1.my-cdn.org"
-  - name: "🇰🇿 [WL/AI] Сервер 5"
-    type: vless
-    server: 147.45.172.252
+  - name: "🇰🇿 [BL] Сервер 5"
+    type: hysteria2
+    server: kz1.my-cdn.org
     port: 443
-    uuid: "0cdf8c11-2da4-4c6e-b7a8-c092d265e43b"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "radio.cheburashka.stream"
-    client-fingerprint: "edge"
+    password: "b71c9fb5-fcdd-427e-816a-15dd2e511829"
+    sni: "kz1.my-cdn.org"
+  - name: "🇰🇿 [BL] Сервер 6"
+    type: vless
+    server: 3h-kazakhstan1.09vpn.com
+    port: 8443
+    uuid: "2424febb-43cb-488d-bdd1-401e923c8e48"
+    network: "ws"
+    servername: "3h-kazakhstan1.09vpn.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "CjNYaxiH3plHLoDqY7rfvLfXNRhc506W5LlqLFuZNFA"
-      short-id: "96d310036f52be0a"
-  - name: "🇰🇿 [BL] Сервер 6"
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "3h-kazakhstan1.09vpn.com"
+  - name: "🇰🇿 [BL] Сервер 7"
     type: vless
     server: 31.22.111.169
     port: 26351
@@ -75,32 +81,20 @@ proxies:
     reality-opts:
       public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
       short-id: "cdba94063c08331c"
-  - name: "🇰🇿 [BL/AI] Сервер 7"
+  - name: "🇰🇿 [BL] Сервер 8"
     type: vless
-    server: kz1.stich.my
+    server: 95.57.50.157
     port: 443
-    uuid: "bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc"
+    uuid: "63d90679-8c8d-4e13-9687-c544127b7db3"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "kz1.stich.my"
-    client-fingerprint: "firefox"
+    servername: "kz1.sky-vault.top"
+    client-fingerprint: "safari"
     udp: true
     tls: true
     reality-opts:
-      public-key: "Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU"
-      short-id: "305321c34191f1f3"
-  - name: "🇰🇿 [BL] Сервер 8"
-    type: vless
-    server: 196.198.111.123
-    port: 443
-    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
-    network: "xhttp"
-    servername: "cab-6b09ce88.ferrin.uk"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/"
+      public-key: "_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0"
+      short-id: "ae64c9b46bff174a"
   - name: "🇰🇿 [BL] Сервер 9"
     type: vless
     server: 165.231.177.147
@@ -115,7 +109,7 @@ proxies:
       path: "/"
   - name: "🇰🇿 [BL] Сервер 10"
     type: vless
-    server: 165.231.177.92
+    server: 196.198.111.123
     port: 443
     uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
     network: "xhttp"
@@ -127,7 +121,32 @@ proxies:
       path: "/"
   - name: "🇰🇿 [BL] Сервер 11"
     type: vless
-    server: vupenkz.b-cdn.net
+    server: 194.87.71.110
+    port: 443
+    uuid: "6defdc56-a312-0002-aec8-d642338348e1"
+    network: "ws"
+    servername: "menugateway.obsch-self.co.uk"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/media/ws/"
+  - name: "🇰🇿 [BL] Сервер 12"
+    type: vless
+    server: 179.254.175.165
+    port: 8443
+    uuid: "096296e8-bf74-465d-add4-4b5a48fff381"
+    network: "xhttp"
+    servername: "ed-ru2.dotinfo.cfd"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/stream"
+      mode: "stream-one"
+  - name: "🇰🇿 [BL] Сервер 13"
+    type: vless
+    server: 138.199.37.232
     port: 443
     uuid: "6bd3cc97-ec01-4bc2-94bd-f2f93719a5a4"
     network: "xhttp"
@@ -139,7 +158,7 @@ proxies:
       path: "/api/generate/"
       host: "vupenkz.b-cdn.net"
       mode: "packet-up"
-  - name: "🇰🇿 [BL] Сервер 12"
+  - name: "🇰🇿 [BL] Сервер 14"
     type: vless
     server: 144.31.90.243
     port: 8445
@@ -153,7 +172,7 @@ proxies:
     reality-opts:
       public-key: "32eua16pKE179lLHv-VNZGrX287qQFMXA3n0VgEzNTQ"
       short-id: "b3a633bc754b648d"
-  - name: "🇰🇿 [BL] Сервер 13"
+  - name: "🇰🇿 [BL] Сервер 15"
     type: vless
     server: 38.107.234.57
     port: 8443
@@ -167,21 +186,7 @@ proxies:
       path: "/vless/"
       headers:
         Host: "3h-kazakhstan1.09vpn.com"
-  - name: "🇰🇿 [BL] Сервер 14"
-    type: vless
-    server: 3h-kazakhstan1.09vpn.com
-    port: 8443
-    uuid: "2424febb-43cb-488d-bdd1-401e923c8e48"
-    network: "ws"
-    servername: "3h-kazakhstan1.09vpn.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/vless/"
-      headers:
-        Host: "3h-kazakhstan1.09vpn.com"
-  - name: "🇰🇿 [BL] Сервер 15"
+  - name: "🇰🇿 [BL] Сервер 16"
     type: vless
     server: 95.57.50.158
     port: 443
@@ -190,20 +195,6 @@ proxies:
     flow: "xtls-rprx-vision"
     servername: "kz2.sky-vault.top"
     client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0"
-      short-id: "ae64c9b46bff174a"
-  - name: "🇰🇿 [BL] Сервер 16"
-    type: vless
-    server: 95.57.50.157
-    port: 443
-    uuid: "63d90679-8c8d-4e13-9687-c544127b7db3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "kz1.sky-vault.top"
-    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
@@ -280,6 +271,19 @@ proxies:
       public-key: "fRppyprdYOZxftmc2eXUjjoHJSxTgBQy2P-G3bjz1FI"
       short-id: "5740f6f1655aff2a"
   - name: "🇰🇿 [BL] Сервер 22"
+    type: vless
+    server: 165.231.177.92
+    port: 443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    network: "xhttp"
+    servername: "cab-6b09ce88.ferrin.uk"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+  - name: "🇰🇿 [BL] Сервер 23"
     type: vless
     server: 109.248.170.119
     port: 13447
