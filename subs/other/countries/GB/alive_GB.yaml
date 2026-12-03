@@ -1,43 +1,94 @@
 proxies:
   - name: "🇬🇧 [WL] Сервер 1"
     type: vless
+    server: 82.202.177.182
+    port: 443
+    uuid: "330d23e4-cdc4-426d-be7a-1e7e307337ad"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "smart-api02.burevestnik.io"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI"
+  - name: "🇬🇧 [WL] Сервер 2"
+    type: vless
+    server: 109.120.180.210
+    port: 443
+    uuid: "fcf62c3d-55b3-458a-a610-4a2a1fafab24"
+    network: "xhttp"
+    servername: "fcf62c3d.ferrin.uk"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+  - name: "🇬🇧 [WL] Сервер 3"
+    type: vless
     server: 129.101.104.218
     port: 8443
     uuid: "885057ba-c652-4746-b828-531aec1d5e20"
     network: "grpc"
     servername: "static.dotameridian.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "edge"
     udp: true
     tls: true
     grpc-opts:
       grpc-service-name: "32d105ea89c0"
-  - name: "🇬🇧 [BL] Сервер 2"
+  - name: "🇬🇧 [WL] Сервер 4"
     type: vless
-    server: 51.89.194.151
-    port: 2053
-    uuid: "7a321450-69a3-4fe5-b347-ad2169e5d284"
-    network: "tcp"
-    servername: "www.apple.com"
-    client-fingerprint: "edge"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA"
-      short-id: "c36042c276917a43"
-  - name: "🇬🇧 [BL] Сервер 3"
-    type: vless
-    server: 179.253.166.179
+    server: 168.113.142.223
     port: 443
-    uuid: "012c68c0-8f80-4f42-a6c3-1c30b775c2c1"
-    network: "tcp"
-    servername: "sub5.newvpnsubscribe.cfd"
-    client-fingerprint: "firefox"
+    uuid: "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    network: "xhttp"
+    servername: "f961f022.ferrin.uk"
+    client-fingerprint: "ios"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+  - name: "🇬🇧 [WL] Сервер 5"
+    type: vless
+    server: 168.113.142.223
+    port: 443
+    uuid: "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    network: "xhttp"
+    servername: "f961f022.ferrin.uk"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+  - name: "🇬🇧 [WL] Сервер 6"
+    type: vless
+    server: 168.113.142.223
+    port: 443
+    uuid: "90cb13ce-b7c3-459a-bc97-72de31af6006"
+    network: "xhttp"
+    servername: "90cb13ce.ferrin.uk"
+    client-fingerprint: "random"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+  - name: "🇬🇧 [BL] Сервер 7"
+    type: vless
+    server: 83.147.18.3
+    port: 443
+    uuid: "9f61cdf4-810d-4052-bbc7-2da0c8e20104"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "d98kXhxrO7We4BcIwaLuVSwznNMJ5_PVU2tp7ahLlig"
-      short-id: "d2"
-  - name: "🇬🇧 [BL] Сервер 4"
+      public-key: "3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA"
+      short-id: "fd8cf7e1173f0edb"
+  - name: "🇬🇧 [BL] Сервер 8"
     type: vless
     server: 51.20.160.11
     port: 443
@@ -51,86 +102,111 @@ proxies:
       path: "/cdn-cgi/ws"
       headers:
         Host: "uk1.connectsuite.org"
-  - name: "🇬🇧 [BL] Сервер 5"
+  - name: "🇬🇧 [BL] Сервер 9"
+    type: vless
+    server: 51.89.194.151
+    port: 2053
+    uuid: "7a321450-69a3-4fe5-b347-ad2169e5d284"
+    network: "tcp"
+    servername: "www.apple.com"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA"
+      short-id: "c36042c276917a43"
+  - name: "🇬🇧 [BL] Сервер 10"
     type: hysteria2
     server: 128.254.186.163
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     sni: "mother-earth.fyi"
-  - name: "🇬🇧 [BL] Сервер 6"
+  - name: "🇬🇧 [BL] Сервер 11"
     type: hysteria2
     server: 128.254.186.213
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     sni: "mother-earth.fyi"
-  - name: "🇬🇧 [BL] Сервер 7"
+  - name: "🇬🇧 [BL] Сервер 12"
     type: hysteria2
     server: 128.254.186.222
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     sni: "mother-earth.fyi"
-  - name: "🇬🇧 [BL] Сервер 8"
+  - name: "🇬🇧 [BL] Сервер 13"
     type: vless
-    server: 138.124.125.193
-    port: 10444
-    uuid: "e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4"
+    server: 153.56.231.227
+    port: 443
+    uuid: "72c49dd8-3ea0-4119-940c-83871df8ee28"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "ads.x5.ru"
-    client-fingerprint: "firefox"
+    servername: "podcasts.radiopult.net"
+    client-fingerprint: "qq"
     udp: true
     tls: true
     reality-opts:
-      public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
-      short-id: "8debcf36f1cc69ff"
-  - name: "🇬🇧 [BL/CF] Сервер 9"
-    type: vless
-    server: 57.129.130.10
-    port: 52014
-    uuid: "bca740c6-6704-48ba-99da-7d7a31768d73"
-    network: "ws"
-    servername: "sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev"
-  - name: "🇬🇧 [BL] Сервер 10"
+      public-key: "YXNmCyyyvFqCWjgUzDexg0CHjk8QYRgWNfqvpFdIk3k"
+      short-id: "d30cb21db3289c97"
+  - name: "🇬🇧 [BL] Сервер 14"
     type: vless
     server: 46.250.240.80
     port: 2053
     uuid: "f7fa5a16-1279-46ba-ac18-001b41884080"
     network: "tcp"
     servername: "www.cloudflare.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE"
       short-id: "3611e663b53177f2"
-  - name: "🇬🇧 [BL] Сервер 11"
+  - name: "🇬🇧 [BL] Сервер 15"
+    type: vless
+    server: 45.15.178.73
+    port: 443
+    uuid: "1edd5ac5-7a46-46e6-9c6c-b2c6fa9fc9b6"
+    network: "tcp"
+    servername: "dl-cdn.alpinelinux.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28"
+  - name: "🇬🇧 [BL] Сервер 16"
     type: hysteria2
     server: 92.242.165.141
     port: 8443
     password: "b84969fc-0d7d-428e-ac67-68feccfa2559"
     sni: "speedtestmark.com"
-  - name: "🇬🇧 [BL/AI] Сервер 12"
+  - name: "🇬🇧 [BL/AI] Сервер 17"
     type: vless
-    server: 172.236.1.119
+    server: 50.7.154.86
     port: 443
-    uuid: "a1583434-246a-4aab-b625-002d7497ae28"
+    uuid: "081b1a86-83ec-4f01-be1d-9f768cc8edf8"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "amp-api-edge.apps.apple.com"
+    servername: "api.mediasvyaz.cc"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "80MqyhSWfXqoVCsZAZNa9SmnnySva-YhrFiBR5l67AE"
-      short-id: "520362175c316da8"
-  - name: "🇬🇧 [BL] Сервер 13"
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+  - name: "🇬🇧 [BL/AI] Сервер 18"
+    type: vless
+    server: 31.76.39.53
+    port: 443
+    uuid: "a71999c6-b8fb-4921-8613-6015c209cb98"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "gb1.angelsleep9.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "iHB3j9kzc-ji_xnYBMmR-_bRH1EKBhL110mxUKVjL0o"
+      short-id: "a0a06a57cfd182a7"
+  - name: "🇬🇧 [BL] Сервер 19"
     type: vless
     server: 87.117.205.16
     port: 443
@@ -144,27 +220,39 @@ proxies:
       path: "/cdn-cgi/ws"
       headers:
         Host: "uk1.connectsuite.org"
-  - name: "🇬🇧 [BL] Сервер 14"
-    type: ss
-    server: 158.173.24.73
-    port: 443
-    password: "shadowsocks"
-    cipher: "aes-128-gcm"
-  - name: "🇬🇧 [BL] Сервер 15"
-    type: ss
-    server: 198.244.201.129
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-  - name: "🇬🇧 [BL] Сервер 16"
+  - name: "🇬🇧 [BL] Сервер 20"
     type: ss
     server: 198.244.202.215
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇬🇧 [BL] Сервер 17"
+  - name: "🇬🇧 [BL] Сервер 21"
     type: ss
     server: 142.202.51.22
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+  - name: "🇬🇧 [BL] Сервер 22"
+    type: ss
+    server: 38.114.120.221
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+  - name: "🇬🇧 [BL] Сервер 23"
+    type: ss
+    server: 185.176.206.9
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+  - name: "🇬🇧 [BL] Сервер 24"
+    type: ss
+    server: 158.173.24.73
+    port: 443
+    password: "shadowsocks"
+    cipher: "aes-128-gcm"
+  - name: "🇬🇧 [BL] Сервер 25"
+    type: ss
+    server: 94.156.250.148
+    port: 7001
+    password: "RexnBgU7EV5ADxG"
     cipher: "aes-256-gcm"
