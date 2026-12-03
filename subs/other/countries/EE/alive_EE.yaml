@@ -1,6 +1,21 @@
 proxies:
   - name: "🇪🇪 [WL] Сервер 1"
     type: vless
+    server: 147.45.141.132
+    port: 8881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    network: "grpc"
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+      grpc-mode: "multi"
+  - name: "🇪🇪 [WL] Сервер 2"
+    type: vless
     server: 168.113.141.142
     port: 443
     uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
@@ -13,7 +28,7 @@ proxies:
     reality-opts:
       public-key: "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM"
       short-id: "8c5d1aac44870976"
-  - name: "🇪🇪 [BL] Сервер 2"
+  - name: "🇪🇪 [BL] Сервер 3"
     type: vless
     server: 31.58.212.76
     port: 8443
@@ -27,7 +42,7 @@ proxies:
     reality-opts:
       public-key: "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM"
       short-id: "8c5d1aac44870976"
-  - name: "🇪🇪 [BL] Сервер 3"
+  - name: "🇪🇪 [BL] Сервер 4"
     type: vless
     server: 89.125.13.161
     port: 8443
@@ -43,22 +58,9 @@ proxies:
     xhttp-opts:
       path: "/810011f9c542"
       mode: "auto"
-  - name: "🇪🇪 [BL] Сервер 4"
-    type: vless
-    server: 193.3.189.14
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    network: "tcp"
-    servername: "ea3933t.fi1.h1clayd.click"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
-      short-id: "8bb8b79f1b956c75"
   - name: "🇪🇪 [BL] Сервер 5"
     type: vless
-    server: ea3933t.fi1.h1clayd.click
+    server: 193.3.189.14
     port: 443
     uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
     network: "tcp"
@@ -129,34 +131,6 @@ proxies:
       mode: "auto"
   - name: "🇪🇪 [BL] Сервер 10"
     type: vless
-    server: lineee1.linespan.stream
-    port: 443
-    uuid: "0bb4e02a-50c5-415b-ba15-3fbbe2f95893"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "lineee1.linespan.stream"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "Bal8nh2zxGgOhC3Y97dxJ8ElseJv1a8Xhu-cyIsICEI"
-      short-id: "7ac5aae6b9076456"
-  - name: "🇪🇪 [BL] Сервер 11"
-    type: vless
-    server: 31.59.218.56
-    port: 443
-    uuid: "0bb4e02a-50c5-415b-ba15-3fbbe2f95893"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "lineee1.linespan.stream"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "Bal8nh2zxGgOhC3Y97dxJ8ElseJv1a8Xhu-cyIsICEI"
-      short-id: "7ac5aae6b9076456"
-  - name: "🇪🇪 [BL] Сервер 12"
-    type: vless
     server: 79.182.64.156
     port: 4443
     uuid: "ce43f090-5f37-4fce-a14b-aa2652514d6e"
@@ -168,7 +142,7 @@ proxies:
     tls: true
     reality-opts:
       public-key: "tAb95Fv96DmlXGJNYWR77EdX3UdUEgQaYzGzkXq5hGo"
-  - name: "🇪🇪 [BL] Сервер 13"
+  - name: "🇪🇪 [BL] Сервер 11"
     type: vless
     server: 89.125.94.140
     port: 11443
@@ -182,6 +156,34 @@ proxies:
     reality-opts:
       public-key: "945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg"
       short-id: "21bb339df984afbd"
+  - name: "🇪🇪 [BL/AI] Сервер 12"
+    type: vless
+    server: 89.125.94.171
+    port: 11443
+    uuid: "fc1f6c3b-ca7d-4b81-9ae3-e8a20db97e90"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "141.0.187.6"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg"
+      short-id: "21bb339df984afbd"
+  - name: "🇪🇪 [BL] Сервер 13"
+    type: vless
+    server: 31.59.218.56
+    port: 443
+    uuid: "0bb4e02a-50c5-415b-ba15-3fbbe2f95893"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "lineee1.linespan.stream"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Bal8nh2zxGgOhC3Y97dxJ8ElseJv1a8Xhu-cyIsICEI"
+      short-id: "7ac5aae6b9076456"
   - name: "🇪🇪 [BL] Сервер 14"
     type: vless
     server: 132.243.65.100
