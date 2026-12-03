@@ -1,129 +1,55 @@
 proxies:
   - name: "🇷🇺 [WL] Сервер 1"
     type: vless
-    server: 159.194.229.179
+    server: 95.129.236.117
     port: 443
-    uuid: "de541dcc-653b-42a9-9609-ce3646cb81d1"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "static.rutube.ru"
+    uuid: "77998cc6-8a4d-4251-b974-ebff48a84c4d"
+    network: "ws"
+    servername: "cdn.dash.gearmonster.org"
     client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
-      short-id: "00000000"
+    ws-opts:
+      path: "/edge/node8/push"
+      headers:
+        Host: "cdn.dash.gearmonster.org"
   - name: "🇷🇺 [WL] Сервер 2"
     type: vless
-    server: 159.194.229.179
+    server: xssite.webredirect.org
     port: 443
-    uuid: "de541dcc-653b-42a9-9609-ce3646cb81d1"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "static.rutube.ru"
-    client-fingerprint: "edge"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
-  - name: "🇷🇺 [WL] Сервер 3"
-    type: vless
-    server: 200.169.179.233
-    port: 443
-    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
+    uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
     network: "grpc"
-    servername: "vps3.nemnogogo.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "mobile.api.Event"
-  - name: "🇷🇺 [WL] Сервер 4"
-    type: vless
-    server: 201.24.116.192
-    port: 443
-    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
-    network: "grpc"
-    servername: "vps3.nemnogogo.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "mobile.api.Event"
-  - name: "🇷🇺 [WL] Сервер 5"
-    type: vless
-    server: 201.24.116.192
-    port: 443
-    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
-    network: "grpc"
-    servername: "vps3.nemnogogo.com"
-    client-fingerprint: "safari"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "mobile.api.Event"
-  - name: "🇷🇺 [WL] Сервер 6"
-    type: vless
-    server: 201.51.12.98
-    port: 443
-    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
-    network: "grpc"
-    servername: "vps3.nemnogogo.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "mobile.api.Event"
-  - name: "🇷🇺 [WL] Сервер 7"
-    type: vless
-    server: 201.51.12.98
-    port: 443
-    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
-    network: "grpc"
-    servername: "vps3.nemnogogo.com"
+    servername: "xssite.webredirect.org"
     client-fingerprint: "random"
     udp: true
     tls: true
     grpc-opts:
-      grpc-service-name: "mobile.api.Event"
-  - name: "🇷🇺 [WL] Сервер 8"
+      grpc-service-name: "grpc-ru"
+  - name: "🇷🇺 [WL] Сервер 3"
     type: vless
     server: xsru2.freeddns.org
     port: 443
     uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
     network: "ws"
     servername: "xsru2.freeddns.org"
-    client-fingerprint: "random"
+    client-fingerprint: "android"
     udp: true
     tls: true
     ws-opts:
       path: "/wsru"
-  - name: "🇷🇺 [WL] Сервер 9"
+  - name: "🇷🇺 [WL] Сервер 4"
     type: vless
     server: xsru1.ddnsfree.com
     port: 443
     uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
     network: "grpc"
     servername: "xsru1.ddnsfree.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "random"
     udp: true
     tls: true
     grpc-opts:
       grpc-service-name: "grpc-ru"
-      grpc-mode: "gun"
-  - name: "🇷🇺 [WL] Сервер 10"
-    type: vless
-    server: 147.45.175.81
-    port: 443
-    uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
-    network: "grpc"
-    servername: "xssite.webredirect.org"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "grpc-ru"
-  - name: "🇷🇺 [WL] Сервер 11"
+  - name: "🇷🇺 [WL] Сервер 5"
     type: vless
     server: 147.45.175.81
     port: 443
@@ -137,21 +63,147 @@ proxies:
       path: "wsru"
       headers:
         Host: "xsru2.freeddns.org"
-  - name: "🇷🇺 [WL] Сервер 12"
+  - name: "🇷🇺 [WL] Сервер 6"
     type: vless
     server: 147.45.175.81
     port: 443
     uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
     network: "ws"
     servername: "xsru1.ddnsfree.com"
-    client-fingerprint: "safari"
+    client-fingerprint: "ios"
     udp: true
     tls: true
     ws-opts:
       path: "%2Fwsru"
       headers:
         Host: "xsru1.ddnsfree.com"
+  - name: "🇷🇺 [WL] Сервер 7"
+    type: vless
+    server: 159.194.229.179
+    port: 443
+    uuid: "de541dcc-653b-42a9-9609-ce3646cb81d1"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "static.rutube.ru"
+    client-fingerprint: "random"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
+  - name: "🇷🇺 [WL] Сервер 8"
+    type: vless
+    server: 159.194.229.179
+    port: 443
+    uuid: "de541dcc-653b-42a9-9609-ce3646cb81d1"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "static.rutube.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
+      short-id: "00000000"
+  - name: "🇷🇺 [WL] Сервер 9"
+    type: vless
+    server: 176.57.215.54
+    port: 37508
+    uuid: "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0"
+    network: "grpc"
+    servername: "www.oracle.com"
+    client-fingerprint: "ios"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8"
+      short-id: "d3"
+  - name: "🇷🇺 [WL] Сервер 10"
+    type: vless
+    server: 201.24.116.192
+    port: 443
+    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
+    network: "grpc"
+    servername: "vps3.nemnogogo.com"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "mobile.api.Event"
+  - name: "🇷🇺 [WL] Сервер 11"
+    type: vless
+    server: 201.24.116.192
+    port: 443
+    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
+    network: "grpc"
+    servername: "vps3.nemnogogo.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "mobile.api.Event"
+  - name: "🇷🇺 [WL] Сервер 12"
+    type: vless
+    server: 201.51.12.98
+    port: 443
+    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
+    network: "grpc"
+    servername: "vps3.nemnogogo.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "mobile.api.Event"
   - name: "🇷🇺 [WL] Сервер 13"
+    type: vless
+    server: 201.51.12.98
+    port: 443
+    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
+    network: "grpc"
+    servername: "vps3.nemnogogo.com"
+    client-fingerprint: "ios"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "mobile.api.Event"
+  - name: "🇷🇺 [WL] Сервер 14"
+    type: vless
+    server: 95.129.236.239
+    port: 443
+    uuid: "77998cc6-8a4d-4251-b974-ebff48a84c4d"
+    network: "ws"
+    servername: "content-iv1k.login.opendns.stream"
+    client-fingerprint: "ios"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/sock/relay/007f9c12e265"
+      headers:
+        Host: "content-iv1k.login.opendns.stream"
+  - name: "🇷🇺 [WL] Сервер 15"
+    type: hysteria2
+    server: 103.88.243.142
+    port: 11592
+    password: "41edb44c8e"
+    sni: "srv-17e124.21freedom.net"
+  - name: "🇷🇺 [WL] Сервер 16"
+    type: hysteria2
+    server: 103.88.243.142
+    port: 11592
+    password: "41edb44c8e"
+    sni: "srv-17e124.21freedom.net"
+  - name: "🇷🇺 [WL] Сервер 17"
+    type: vless
+    server: 200.169.179.233
+    port: 443
+    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
+    network: "grpc"
+    servername: "vps3.nemnogogo.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "mobile.api.Event"
+  - name: "🇷🇺 [WL] Сервер 18"
     type: vless
     server: 176.114.83.144
     port: 443
@@ -161,7 +213,7 @@ proxies:
     client-fingerprint: "firefox"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 14"
+  - name: "🇷🇺 [WL] Сервер 19"
     type: vless
     server: 176.114.83.135
     port: 443
@@ -171,7 +223,7 @@ proxies:
     client-fingerprint: "firefox"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 15"
+  - name: "🇷🇺 [WL] Сервер 20"
     type: vless
     server: 176.114.83.136
     port: 443
@@ -181,13 +233,7 @@ proxies:
     client-fingerprint: "firefox"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 16"
-    type: hysteria2
-    server: 103.88.243.142
-    port: 11592
-    password: "41edb44c8e"
-    sni: "srv-17e124.21freedom.net"
-  - name: "🇷🇺 [WL] Сервер 17"
+  - name: "🇷🇺 [WL] Сервер 21"
     type: vless
     server: 178.20.208.174
     port: 443
@@ -195,12 +241,13 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "api.troyinc.tech"
+    client-fingerprint: "safari"
     udp: true
     tls: true
     reality-opts:
       public-key: "HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg"
       short-id: "abaa"
-  - name: "🇷🇺 [WL] Сервер 18"
+  - name: "🇷🇺 [WL] Сервер 22"
     type: vless
     server: api.troyinc.tech
     port: 443
