@@ -1,19 +1,6 @@
 proxies:
   - name: "🇷🇺 [WL] Сервер 1"
     type: vless
-    server: 46.243.234.230
-    port: 2053
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    network: "ws"
-    servername: "burstwe.net"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "burstwe.net"
-  - name: "🇷🇺 [WL] Сервер 2"
-    type: vless
     server: 200.169.179.233
     port: 443
     uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
@@ -24,9 +11,21 @@ proxies:
     tls: true
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
-  - name: "🇷🇺 [WL] Сервер 3"
+  - name: "🇷🇺 [WL] Сервер 2"
     type: vless
     server: 200.169.179.233
+    port: 443
+    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
+    network: "grpc"
+    servername: "vps3.nemnogogo.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "mobile.api.Event"
+  - name: "🇷🇺 [WL] Сервер 3"
+    type: vless
+    server: 201.24.116.192
     port: 443
     uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
     network: "grpc"
@@ -43,14 +42,14 @@ proxies:
     uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
     network: "grpc"
     servername: "vps3.nemnogogo.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
   - name: "🇷🇺 [WL] Сервер 5"
     type: vless
-    server: 201.24.116.192
+    server: 201.51.12.98
     port: 443
     uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
     network: "grpc"
@@ -67,24 +66,12 @@ proxies:
     uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
     network: "grpc"
     servername: "vps3.nemnogogo.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "mobile.api.Event"
-  - name: "🇷🇺 [WL] Сервер 7"
-    type: vless
-    server: 201.51.12.98
-    port: 443
-    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
-    network: "grpc"
-    servername: "vps3.nemnogogo.com"
     client-fingerprint: "random"
     udp: true
     tls: true
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
-  - name: "🇷🇺 [WL] Сервер 8"
+  - name: "🇷🇺 [WL] Сервер 7"
     type: vless
     server: 159.194.229.179
     port: 443
@@ -98,7 +85,7 @@ proxies:
     reality-opts:
       public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
       short-id: "00000000"
-  - name: "🇷🇺 [WL] Сервер 9"
+  - name: "🇷🇺 [WL] Сервер 8"
     type: vless
     server: 159.194.229.179
     port: 443
@@ -111,17 +98,7 @@ proxies:
     tls: true
     reality-opts:
       public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
-  - name: "🇷🇺 [WL] Сервер 10"
-    type: vless
-    server: 176.114.83.136
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "tcp"
-    servername: "qmhqtjkrnwqriwdqek.fcloudservices.site"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-  - name: "🇷🇺 [WL] Сервер 11"
+  - name: "🇷🇺 [WL] Сервер 9"
     type: vless
     server: 176.114.83.137
     port: 443
@@ -130,35 +107,7 @@ proxies:
     servername: "rxzklqfbjuwnrhxrmk.fcloudservices.site"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 12"
-    type: vless
-    server: kofezerno.ru
-    port: 443
-    uuid: "59c102fd-c013-4d75-ad86-26d4b877dde9"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "kofezerno.ru"
-    client-fingerprint: "safari"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "G1goXo2QL5VhmJJcMHOQpMGBE4a01MU67U8rPTFYpwI"
-      short-id: "b2c492c6df10ef8e"
-  - name: "🇷🇺 [WL/CF] Сервер 13"
-    type: vless
-    server: ru1.meowcat.me
-    port: 443
-    uuid: "9a14a0b0-fe92-4d5e-aeb6-2367c8440207"
-    network: "xhttp"
-    servername: "ru1.meowcat.me"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/3d1dff6cb6b2"
-      host: "ru1.meowcat.me"
-      mode: "auto"
-  - name: "🇷🇺 [WL/AI] Сервер 14"
+  - name: "🇷🇺 [WL] Сервер 10"
     type: vless
     server: 27.kiska.lol
     port: 443
