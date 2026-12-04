@@ -1,11 +1,5 @@
 proxies:
   - name: "🇦🇹 [BL] Сервер 1"
-    type: hysteria2
-    server: 130.49.219.156
-    port: 443
-    password: "ab92c3c2-8ffa-4818-a54b-d901b00e348b"
-    sni: "vienna-416851.poiskfilma.org"
-  - name: "🇦🇹 [BL] Сервер 2"
     type: vless
     server: 153.52.79.93
     port: 8443
@@ -19,6 +13,12 @@ proxies:
     reality-opts:
       public-key: "cynncQk7kKzEQaExg-FN7pMqFaZPSXEi_Ggy7AXXmVg"
       short-id: "3f8ad1"
+  - name: "🇦🇹 [BL] Сервер 2"
+    type: hysteria2
+    server: 130.49.219.156
+    port: 443
+    password: "ab92c3c2-8ffa-4818-a54b-d901b00e348b"
+    sni: "vienna-416851.poiskfilma.org"
   - name: "🇦🇹 [BL] Сервер 3"
     type: vless
     server: 95.163.153.141
@@ -34,16 +34,20 @@ proxies:
       short-id: "c9ea2355ddeab39b"
     xhttp-opts:
       path: "/"
-  - name: "🇦🇹 [BL] Сервер 4"
-    type: vmess
-    server: 154.47.19.225
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    alterId: 0
+  - name: "🇦🇹 [BL/AI] Сервер 4"
+    type: vless
+    server: 153.52.79.74
+    port: 8443
+    uuid: "b7921e96-01b2-465b-a890-31981272acec"
     network: "tcp"
-    servername: "xmfhlpy.com"
+    flow: "xtls-rprx-vision"
+    servername: "vandrel.cloud"
+    client-fingerprint: "firefox"
+    udp: true
     tls: true
+    reality-opts:
+      public-key: "cynncQk7kKzEQaExg-FN7pMqFaZPSXEi_Ggy7AXXmVg"
+      short-id: "3f8ad1"
   - name: "🇦🇹 [BL] Сервер 5"
     type: ss
     server: 152.53.1.57
