@@ -1,64 +1,45 @@
 proxies:
-  - name: "🇪🇪 [BL/AI] Сервер 1"
+  - name: "🇪🇪 [WL] Сервер 1"
     type: vless
-    server: 185.72.146.31
+    server: 185.178.208.167
     port: 443
     uuid: "b883936e-4bf5-4e11-ada5-06e55f5bb8b6"
-    network: "tcp"
+    network: "ws"
+    servername: "edge-ingest.cyou"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/catalog/loyalty/watch"
+      headers:
+        Host: "edge-ingest.cyou"
+  - name: "🇪🇪 [WL] Сервер 2"
+    type: vless
+    server: 188.225.18.199
+    port: 38363
+    uuid: "b883936e-4bf5-4e11-ada5-06e55f5bb8b6"
+    network: "raw"
     flow: "xtls-rprx-vision"
-    servername: "static.rutube.ru"
+    servername: "api.dobro.ru"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "r2LKeGcAmCcOoY4EwBNHF6dnl3Jh-HJNfTnRD8EtiF0"
-      short-id: "0316923a5b5a3f5b"
-  - name: "🇪🇪 [BL] Сервер 2"
-    type: vless
-    server: 193.3.189.14
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    network: "tcp"
-    servername: "ea3933t.fi1.h1clayd.click"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
-      short-id: "8bb8b79f1b956c75"
+      public-key: "Hr0rzQMnA7BsZQ-cBfKdwgF_MXRw3cLZI2dtgaru1nI"
+      short-id: "141c8a15d905cbe9"
   - name: "🇪🇪 [BL] Сервер 3"
-    type: vless
-    server: ea3933t.fi1.h1clayd.click
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    network: "tcp"
-    servername: "ea3933t.fi1.h1clayd.click"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
-      short-id: "8bb8b79f1b956c75"
-  - name: "🇪🇪 [BL] Сервер 4"
-    type: vless
-    server: 13.141.36.164
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    network: "tcp"
-    servername: "ea3933t.fi1.h1clayd.click"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
-      short-id: "8bb8b79f1b956c75"
-  - name: "🇪🇪 [BL] Сервер 5"
     type: hysteria2
     server: 31.56.187.52
     port: 443
     password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
     sni: "ex.physics.rest"
-  - name: "🇪🇪 [BL] Сервер 6"
+  - name: "🇪🇪 [BL] Сервер 4"
+    type: hysteria2
+    server: ex.physics.rest
+    port: 443
+    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
+    sni: "ex.physics.rest"
+  - name: "🇪🇪 [BL] Сервер 5"
     type: vless
     server: 201.58.139.60
     port: 35443
@@ -72,7 +53,46 @@ proxies:
     reality-opts:
       public-key: "-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q"
       short-id: "9fc3bd7cfb5bf8ff"
+  - name: "🇪🇪 [BL] Сервер 6"
+    type: vless
+    server: ea3933t.fi1.h1clayd.click
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    network: "tcp"
+    servername: "ea3933t.fi1.h1clayd.click"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
+      short-id: "8bb8b79f1b956c75"
   - name: "🇪🇪 [BL] Сервер 7"
+    type: vless
+    server: 13.141.36.164
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    network: "tcp"
+    servername: "ea3933t.fi1.h1clayd.click"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
+      short-id: "8bb8b79f1b956c75"
+  - name: "🇪🇪 [BL] Сервер 8"
+    type: vless
+    server: 193.3.189.14
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    network: "tcp"
+    servername: "ea3933t.fi1.h1clayd.click"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
+      short-id: "8bb8b79f1b956c75"
+  - name: "🇪🇪 [BL] Сервер 9"
     type: vless
     server: 89.125.13.161
     port: 8443
@@ -88,22 +108,7 @@ proxies:
     xhttp-opts:
       path: "/810011f9c542"
       mode: "auto"
-  - name: "🇪🇪 [BL] Сервер 8"
-    type: vless
-    server: 0ae841g.ee3.hopnode.icu
-    port: 443
-    uuid: "2da4ad05-f029-43a1-927c-fa50b817f2b5"
-    network: "grpc"
-    servername: "0ae841g.ee3.hopnode.icu"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk"
-      short-id: "387cae96238a0ff2"
-    grpc-opts:
-      grpc-service-name: "c202f45df63d"
-  - name: "🇪🇪 [BL] Сервер 9"
+  - name: "🇪🇪 [BL] Сервер 10"
     type: vless
     server: 141.0.187.228
     port: 11443
@@ -117,17 +122,19 @@ proxies:
     reality-opts:
       public-key: "GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE"
       short-id: "26ca0f0ba115925d"
-  - name: "🇪🇪 [BL] Сервер 10"
+  - name: "🇪🇪 [BL] Сервер 11"
     type: vless
-    server: ee.lockaway.top
+    server: es.vilarisvpn.com
     port: 443
-    uuid: "498caca5-db82-4aa5-aae3-2461f3985365"
-    network: "xhttp"
-    servername: "ee.lockaway.top"
-    client-fingerprint: "firefox"
+    uuid: "9b02fc4a-f9c1-4012-bb20-fff18b41ccea"
+    network: "grpc"
+    servername: "es.vilarisvpn.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    xhttp-opts:
-      path: "/api/v2/stream/"
-      host: "ee.lockaway.top"
-      mode: "auto"
+    reality-opts:
+      public-key: "c316piyXrzqkE8pyYJ53-b7aCOD6jCntt2-My8EqXAE"
+      short-id: "f5156a058584490a"
+    grpc-opts:
+      grpc-service-name: "GunService"
+      grpc-mode: "gun"

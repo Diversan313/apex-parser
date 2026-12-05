@@ -1,19 +1,33 @@
 proxies:
-  - name: "🇨🇿 [BL] Сервер 1"
+  - name: "🇨🇿 [WL] Сервер 1"
     type: vless
-    server: 5.39.202.66
-    port: 443
-    uuid: "953e3703-4ddc-49a7-a087-c96049d22340"
-    network: "tcp"
+    server: 84.23.52.53
+    port: 2099
+    uuid: "396c8904-49bf-4d4f-828e-ce86298e19f6"
+    network: "raw"
     flow: "xtls-rprx-vision"
-    servername: "storage.yandex.net"
+    servername: "331456.relay-edge.net"
+    client-fingerprint: "qq"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI"
+      short-id: "11f303a9ff001d7c"
+  - name: "🇨🇿 [WL] Сервер 2"
+    type: vless
+    server: 31.177.111.82
+    port: 10965
+    uuid: "a9b23744-b561-4db6-a5c8-3d16e16941cc"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "czezz.ruletka.study"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "MJTR5hWXg_OJ472i09Dk8MLct_MbQfPqYwtP2k4viEA"
-      short-id: "3b7d0a91ce46f28a"
-  - name: "🇨🇿 [BL] Сервер 2"
+      public-key: "Q5sV8JEuMcVO9THPYfUb5DqnXjjs71L05XuaLphorD4"
+      short-id: "230827a65898ce7b"
+  - name: "🇨🇿 [BL] Сервер 3"
     type: vless
     server: 153.76.190.31
     port: 2083
@@ -24,28 +38,12 @@ proxies:
     tls: true
     ws-opts:
       path: "/vless-ws"
-  - name: "🇨🇿 [BL] Сервер 3"
+  - name: "🇨🇿 [BL] Сервер 4"
     type: hysteria2
     server: 89.105.219.106
     port: 8443
     password: "2f0fccb6-4a86-4d9f-9e03-a2dfee6ed7f5"
     sni: "speedtestmark.com"
-  - name: "🇨🇿 [BL] Сервер 4"
-    type: vless
-    server: 187.52.45.179
-    port: 34812
-    uuid: "abf51bb0-d189-457f-b081-efc15a10a45d"
-    network: "grpc"
-    servername: "cz2.jetstoreapp.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU"
-      short-id: "8643513c64b7f35e"
-    grpc-opts:
-      grpc-service-name: "7acacc2cc9d3"
-      grpc-mode: "gun"
   - name: "🇨🇿 [BL] Сервер 5"
     type: vless
     server: 89.105.208.118
