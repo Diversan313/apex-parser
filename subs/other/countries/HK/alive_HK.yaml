@@ -1,16 +1,17 @@
 proxies:
-  - name: "🇭🇰 [WL] Сервер 1"
-    type: trojan
-    server: 92.38.139.72
-    port: 2053
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "hkk-2-8hhh.ccc3cosmo.top"
-    client-fingerprint: "safari"
+  - name: "🇭🇰 [BL] Сервер 1"
+    type: vless
+    server: 194.55.239.121
+    port: 443
+    uuid: "702d73b6-db80-436b-bd7f-69c820b24089"
+    network: "grpc"
+    servername: "it.amplik.net"
+    client-fingerprint: "firefox"
     udp: true
-    ws-opts:
-      path: "/images"
-      headers:
-        Host: "hkk-2-8hhh.ccc3cosmo.top"
+    tls: true
+    grpc-opts:
+      grpc-service-name: "grpc"
+      grpc-mode: "gun"
   - name: "🇭🇰 [BL] Сервер 2"
     type: vless
     server: 103.238.227.211
@@ -25,12 +26,6 @@ proxies:
       public-key: "EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo"
       short-id: "b6dfd5c750351c57"
   - name: "🇭🇰 [BL] Сервер 3"
-    type: hysteria2
-    server: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
-    port: 443
-    password: "ba64cdc5-c79a-326d-8e63-6903be8183a1"
-    sni: "794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com"
-  - name: "🇭🇰 [BL] Сервер 4"
     type: vless
     server: 8.217.1.203
     port: 8443
@@ -43,7 +38,7 @@ proxies:
     reality-opts:
       public-key: "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38"
       short-id: "0bf55f64"
-  - name: "🇭🇰 [BL] Сервер 5"
+  - name: "🇭🇰 [BL] Сервер 4"
     type: vless
     server: 38.207.178.28
     port: 20086
@@ -56,9 +51,50 @@ proxies:
     tls: true
     reality-opts:
       public-key: "fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04"
+  - name: "🇭🇰 [BL] Сервер 5"
+    type: vless
+    server: 62.72.45.223
+    port: 443
+    uuid: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "ws"
+    servername: "eeeccc.tkgogocsgo.top"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "eeeccc.tkgogocsgo.top"
   - name: "🇭🇰 [BL] Сервер 6"
     type: vless
+    server: 8.210.92.38
+    port: 443
+    uuid: "4fc9dc3d-0d57-49e7-9bc0-e323165241bf"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.ebay.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA"
+      short-id: "d78318845237d9a9"
+  - name: "🇭🇰 [BL/AI] Сервер 7"
+    type: vless
     server: 125.230.71.84
+    port: 443
+    uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "osxapps.itunes.apple.com"
+    client-fingerprint: "ios"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "XrODOYZjTFswxg8U00KYvhTf4WxwvDeTlBC1IThs61g"
+      short-id: "9d16ae58"
+  - name: "🇭🇰 [BL/AI] Сервер 8"
+    type: vless
+    server: tw-01.xn--9kqp42aims.top
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
     network: "tcp"
