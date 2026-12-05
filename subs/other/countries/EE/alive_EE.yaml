@@ -1,34 +1,6 @@
 proxies:
   - name: "🇪🇪 [WL] Сервер 1"
     type: vless
-    server: 188.225.18.199
-    port: 38363
-    uuid: "b883936e-4bf5-4e11-ada5-06e55f5bb8b6"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "api.dobro.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "Hr0rzQMnA7BsZQ-cBfKdwgF_MXRw3cLZI2dtgaru1nI"
-      short-id: "141c8a15d905cbe9"
-  - name: "🇪🇪 [WL] Сервер 2"
-    type: vless
-    server: 188.225.18.199
-    port: 38363
-    uuid: "09fc738a-92f2-434e-897b-a07e5d1c8b06"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "api.dobro.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "Hr0rzQMnA7BsZQ-cBfKdwgF_MXRw3cLZI2dtgaru1nI"
-      short-id: "141c8a15d905cbe9"
-  - name: "🇪🇪 [WL] Сервер 3"
-    type: vless
     server: 185.178.208.167
     port: 443
     uuid: "09fc738a-92f2-434e-897b-a07e5d1c8b06"
@@ -41,6 +13,34 @@ proxies:
       path: "/catalog/loyalty/watch"
       headers:
         Host: "edge-ingest.cyou"
+  - name: "🇪🇪 [WL] Сервер 2"
+    type: vless
+    server: 188.225.18.199
+    port: 38363
+    uuid: "b883936e-4bf5-4e11-ada5-06e55f5bb8b6"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "api.dobro.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Hr0rzQMnA7BsZQ-cBfKdwgF_MXRw3cLZI2dtgaru1nI"
+      short-id: "141c8a15d905cbe9"
+  - name: "🇪🇪 [WL] Сервер 3"
+    type: vless
+    server: 188.225.18.199
+    port: 38363
+    uuid: "09fc738a-92f2-434e-897b-a07e5d1c8b06"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "api.dobro.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Hr0rzQMnA7BsZQ-cBfKdwgF_MXRw3cLZI2dtgaru1nI"
+      short-id: "141c8a15d905cbe9"
   - name: "🇪🇪 [WL] Сервер 4"
     type: vless
     server: 168.113.141.142
@@ -49,33 +49,18 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "frames.larchstatic.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "ios"
     udp: true
     tls: true
     reality-opts:
       public-key: "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM"
       short-id: "8c5d1aac44870976"
-  - name: "🇪🇪 [WL] Сервер 5"
-    type: vless
-    server: 188.225.75.144
-    port: 443
-    uuid: "b846a493-14b2-4f32-bd3c-3961d752b4a7"
-    network: "grpc"
-    servername: "www.liderstroyinstrument.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "uuGOQcZoGQ6UWj-azDoliesxzaqHHDnppA-ugo5zLCk"
-      short-id: "49089f76b9a9b5e2"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇪🇪 [BL] Сервер 6"
+  - name: "🇪🇪 [BL] Сервер 5"
     type: vless
     server: 13.143.184.248
-    port: 2053
+    port: 2083
     uuid: "bca4a956-3e7f-439c-9cb7-f6982ecb8dc8"
-    network: "grpc"
+    network: "xhttp"
     servername: "www.abb.com"
     client-fingerprint: "ios"
     udp: true
@@ -83,10 +68,11 @@ proxies:
     reality-opts:
       public-key: "wSZ-HG-c86AH8sHhf8Sv4gyLODSO-Dt2hpNtbdmjI0s"
       short-id: "f091cfa65c1fabc3"
-    grpc-opts:
-      grpc-service-name: "grpc"
-      grpc-mode: "gun"
-  - name: "🇪🇪 [BL] Сервер 7"
+    xhttp-opts:
+      path: "/"
+      host: "www.abb.com"
+      mode: "auto"
+  - name: "🇪🇪 [BL] Сервер 6"
     type: vless
     server: 151.247.228.243
     port: 2414
@@ -100,7 +86,21 @@ proxies:
     reality-opts:
       public-key: "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4"
       short-id: "85a933120af08de3"
-  - name: "🇪🇪 [BL] Сервер 10"
+  - name: "🇪🇪 [BL] Сервер 7"
+    type: vless
+    server: n2bc.mediastok.shop
+    port: 2414
+    uuid: "71fc1517-a797-459d-9b01-ab495dbe17e6"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "n2bc.mediastok.shop"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4"
+      short-id: "85a933120af08de3"
+  - name: "🇪🇪 [BL] Сервер 8"
     type: vless
     server: 141.0.187.220
     port: 11443
@@ -114,7 +114,7 @@ proxies:
     reality-opts:
       public-key: "GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE"
       short-id: "26ca0f0ba115925d"
-  - name: "🇪🇪 [BL] Сервер 11"
+  - name: "🇪🇪 [BL] Сервер 9"
     type: vless
     server: 141.0.187.228
     port: 11443
@@ -128,7 +128,21 @@ proxies:
     reality-opts:
       public-key: "GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE"
       short-id: "26ca0f0ba115925d"
-  - name: "🇪🇪 [BL] Сервер 12"
+  - name: "🇪🇪 [BL] Сервер 10"
+    type: vless
+    server: 87.121.86.167
+    port: 443
+    uuid: "b19862d7-d3cc-4e47-8ebb-d5a22a05650e"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "tv.chromocloud.cc"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "IIHyM9uT6O8UjISSvmvR5DkFOKTpIuGbeK8WSgy2vjU"
+      short-id: "d5d058599ea3dc1a"
+  - name: "🇪🇪 [BL] Сервер 11"
     type: vless
     server: 89.125.13.161
     port: 8443
@@ -144,7 +158,7 @@ proxies:
     xhttp-opts:
       path: "/810011f9c542"
       mode: "auto"
-  - name: "🇪🇪 [BL] Сервер 13"
+  - name: "🇪🇪 [BL] Сервер 12"
     type: vless
     server: ea3933t.fi1.h1clayd.click
     port: 443
@@ -157,7 +171,7 @@ proxies:
     reality-opts:
       public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
       short-id: "8bb8b79f1b956c75"
-  - name: "🇪🇪 [BL] Сервер 14"
+  - name: "🇪🇪 [BL] Сервер 13"
     type: vless
     server: 193.3.189.14
     port: 443
@@ -169,7 +183,7 @@ proxies:
     reality-opts:
       public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
       short-id: "8bb8b79f1b956c75"
-  - name: "🇪🇪 [BL] Сервер 15"
+  - name: "🇪🇪 [BL] Сервер 14"
     type: vless
     server: 132.243.65.100
     port: 443
@@ -182,20 +196,7 @@ proxies:
     reality-opts:
       public-key: "1bGML6dwrcWqVL8Lnftng_3yJTHF7s4b5xn2v5ryWF8"
       short-id: "11a8"
-  - name: "🇪🇪 [BL] Сервер 16"
-    type: vless
-    server: 984dfbt.ee3.hopnode.icu
-    port: 443
-    uuid: "2da4ad05-f029-43a1-927c-fa50b817f2b5"
-    network: "tcp"
-    servername: "984dfbt.ee3.hopnode.icu"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "jhZDLhoPCz_XIvaONrfL9MpqRNbRfhHUKzaW3fKk5W4"
-      short-id: "1d09b10dadc05748"
-  - name: "🇪🇪 [BL] Сервер 17"
+  - name: "🇪🇪 [BL] Сервер 15"
     type: vless
     server: 0ae841g.ee3.hopnode.icu
     port: 443
@@ -210,21 +211,21 @@ proxies:
       short-id: "387cae96238a0ff2"
     grpc-opts:
       grpc-service-name: "c202f45df63d"
-  - name: "🇪🇪 [BL] Сервер 18"
+  - name: "🇪🇪 [BL] Сервер 16"
     type: vless
-    server: 87.121.86.167
-    port: 443
-    uuid: "b19862d7-d3cc-4e47-8ebb-d5a22a05650e"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "tv.chromocloud.cc"
+    server: 31.56.187.50
+    port: 34451
+    uuid: "9d5542a5-bf58-4fc8-b75c-96ba4b0fbd9f"
+    network: "xhttp"
+    servername: "ee-2e06d85dc0.shamanapp.online"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "IIHyM9uT6O8UjISSvmvR5DkFOKTpIuGbeK8WSgy2vjU"
-      short-id: "d5d058599ea3dc1a"
-  - name: "🇪🇪 [BL] Сервер 19"
+    xhttp-opts:
+      path: "/ShamanXHTTP2026"
+      host: "ee-2e06d85dc0.shamanapp.online"
+      mode: "stream-up"
+  - name: "🇪🇪 [BL] Сервер 17"
     type: vless
     server: 164.37.206.69
     port: 443
@@ -238,45 +239,7 @@ proxies:
     reality-opts:
       public-key: "T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00"
       short-id: "e496f788cd4b7402"
-  - name: "🇪🇪 [BL] Сервер 20"
-    type: vless
-    server: 201.10.76.172
-    port: 443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
-    servername: "7sc8q8kwlv0z9d5h.cdn.cachefleet.com"
-    client-fingerprint: "edge"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "67h2o3erm0t9imsj"
-      grpc-mode: "gun"
-  - name: "🇪🇪 [BL] Сервер 21"
-    type: vless
-    server: 87.232.116.50
-    port: 443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
-    servername: "7sc8q8kwlv0z9d5h.cdn.cachefleet.com"
-    client-fingerprint: "ios"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "67h2o3erm0t9imsj"
-      grpc-mode: "gun"
-  - name: "🇪🇪 [BL] Сервер 22"
-    type: vless
-    server: 201.10.76.182
-    port: 443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
-    servername: "7sc8q8kwlv0z9d5h.cdn.cachefleet.com"
-    client-fingerprint: "qq"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "67h2o3erm0t9imsj"
-  - name: "🇪🇪 [BL] Сервер 23"
+  - name: "🇪🇪 [BL] Сервер 18"
     type: vless
     server: 141.0.187.196
     port: 11443
@@ -290,39 +253,3 @@ proxies:
     reality-opts:
       public-key: "945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg"
       short-id: "21bb339df984afbd"
-  - name: "🇪🇪 [BL] Сервер 24"
-    type: vless
-    server: 87.232.116.187
-    port: 443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
-    servername: "cobalt-spark.cdn.cachefleet.com"
-    client-fingerprint: "qq"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "67h2o3erm0t9imsj"
-  - name: "🇪🇪 [BL] Сервер 25"
-    type: vless
-    server: 87.232.116.171
-    port: 443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
-    servername: "cobalt-spark.cdn.cachefleet.com"
-    client-fingerprint: "qq"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "67h2o3erm0t9imsj"
-  - name: "🇪🇪 [BL] Сервер 26"
-    type: vless
-    server: 87.232.116.102
-    port: 443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
-    servername: "14tnpzjdll7nbio3vy53.cdn.cachefleet.com"
-    client-fingerprint: "qq"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "67h2o3erm0t9imsj"
