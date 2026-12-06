@@ -1,19 +1,36 @@
 proxies:
   - name: "🇱🇻 [WL] Сервер 1"
     type: vless
-    server: 95.181.226.64
-    port: 19447
-    uuid: "0d74de92-1032-4ef3-a6ea-6b48dadc0154"
-    network: "ws"
-    servername: "ruassets.staticdeliverycdn.com"
+    server: 83.166.244.36
+    port: 9449
+    uuid: "e619af60-043e-4636-878e-0add35e36791"
+    network: "xhttp"
+    servername: "dzen.ru"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    ws-opts:
-      path: "/bs-pilot-ws"
-      headers:
-        Host: "ruassets.staticdeliverycdn.com"
+    reality-opts:
+      public-key: "FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik"
+      short-id: "7062de7476118c96"
+    xhttp-opts:
+      path: "/api/v3/lv"
+      host: "83.166.244.36"
+      mode: "auto"
   - name: "🇱🇻 [BL] Сервер 2"
+    type: vless
+    server: 195.123.213.28
+    port: 443
+    uuid: "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo"
+      short-id: "5c256336e3b673fa"
+  - name: "🇱🇻 [BL] Сервер 3"
     type: vless
     server: 195.123.209.214
     port: 443
@@ -27,30 +44,53 @@ proxies:
     reality-opts:
       public-key: "fF0Cr6U8RVl0ti1lQn4EQ1fGc7-2PUaBJ-p5odjsM0c"
       short-id: "3306be60de417551"
-  - name: "🇱🇻 [BL] Сервер 3"
+  - name: "🇱🇻 [BL] Сервер 4"
     type: vless
-    server: kreativ.meadowlaneatelier.com
+    server: 89.40.6.125
     port: 443
-    uuid: "92d4c312-abe8-4a21-82bd-4d68bc9135d8"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "kreativ.meadowlaneatelier.com"
+    uuid: "f747b027-7786-4cd5-b674-7c60e536051b"
+    network: "xhttp"
+    servername: "cdn.staticdeliverycdn.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "fF0Cr6U8RVl0ti1lQn4EQ1fGc7-2PUaBJ-p5odjsM0c"
-      short-id: "3306be60de417551"
-  - name: "🇱🇻 [BL] Сервер 4"
+      public-key: "djdf8rLsdtt9zfe-XWHpc0RyELuG1OZRYjQck9qyfSY"
+      short-id: "edd29552"
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+  - name: "🇱🇻 [BL] Сервер 5"
     type: vless
-    server: 185.230.136.79
-    port: 49895
-    uuid: "b2770e22-06dd-49e0-bc94-b993de8673cf"
+    server: 213.21.200.223
+    port: 10001
+    uuid: "f747b027-7786-4cd5-b674-7c60e536051b"
     network: "tcp"
-    servername: "nvplm.stg.nvidia.com"
-    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    servername: "assets.staticdeliverycdn.com"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI"
-      short-id: "3b"
+      public-key: "lRgGleThmoAL5mOh1WoeNObl9gEJzxxRoX_-l7WvBGU"
+      short-id: "42a92d1e"
+  - name: "🇱🇻 [BL] Сервер 6"
+    type: vless
+    server: 213.21.217.252
+    port: 10001
+    uuid: "f747b027-7786-4cd5-b674-7c60e536051b"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "assets.staticdeliverycdn.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "lRgGleThmoAL5mOh1WoeNObl9gEJzxxRoX_-l7WvBGU"
+      short-id: "42a92d1e"
+  - name: "🇱🇻 [BL] Сервер 7"
+    type: hysteria2
+    server: 104.165.205.42
+    port: 8443
+    password: "54d2f622-fd71-4f5f-8813-832b68f4ca3b"
+    sni: "speedtestmark.com"

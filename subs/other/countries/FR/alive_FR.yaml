@@ -1,48 +1,29 @@
 proxies:
   - name: "🇫🇷 [WL] Сервер 1"
-    type: vless
-    server: proxy999.alwaysdata.net
-    port: 443
-    uuid: "5efabea4-f6d4-91fd-b8f0-17e004c89c60"
-    network: "ws"
-    servername: "proxy999.alwaysdata.net"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/node/5efabea4fp=chrome"
-      headers:
-        Host: "proxy999.alwaysdata.net"
-  - name: "🇫🇷 [WL] Сервер 2"
-    type: vless
-    server: proxy999.alwaysdata.net
-    port: 443
-    uuid: "5efabea4-f6d4-91fd-b8f0-17e004c89c60"
-    network: "ws"
-    servername: "proxy999.alwaysdata.net"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/node/5efabea4"
-      headers:
-        Host: "proxy999.alwaysdata.net"
-  - name: "🇫🇷 [WL] Сервер 3"
-    type: trojan
-    server: 159.194.246.98
-    port: 2083
-    password: "5GLNLmNZFM"
-    sni: "159.194.246.98"
-    client-fingerprint: "ios"
-    udp: true
-  - name: "🇫🇷 [WL] Сервер 4"
     type: trojan
     server: 159.194.246.98
     port: 8443
     password: "5GLNLmNZFM"
     sni: "159.194.246.98"
-    client-fingerprint: "chrome"
+    client-fingerprint: "ios"
     udp: true
-  - name: "🇫🇷 [BL] Сервер 5"
+  - name: "🇫🇷 [WL] Сервер 2"
+    type: vless
+    server: 83.166.244.36
+    port: 8445
+    uuid: "96544c2f-2199-4cf2-bffc-df7e0105051e"
+    network: "xhttp"
+    servername: "dzen.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8"
+      short-id: "c9feee60"
+    xhttp-opts:
+      path: "/api/v3/feed"
+      mode: "auto"
+  - name: "🇫🇷 [BL] Сервер 3"
     type: vless
     server: 145.223.68.58
     port: 443
@@ -56,7 +37,7 @@ proxies:
     reality-opts:
       public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
       short-id: "a44ff7d2e80213c2"
-  - name: "🇫🇷 [BL] Сервер 6"
+  - name: "🇫🇷 [BL] Сервер 4"
     type: vless
     server: 161.97.160.224
     port: 443
@@ -70,14 +51,13 @@ proxies:
     reality-opts:
       public-key: "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0"
       short-id: "e6"
-  - name: "🇫🇷 [BL] Сервер 7"
+  - name: "🇫🇷 [BL] Сервер 5"
     type: vless
     server: 85.208.69.43
     port: 33055
     uuid: "ce8faf30-b1d6-4a53-95a0-8520dc609db3"
     network: "xhttp"
     servername: "yandex.ru"
-    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
@@ -85,8 +65,7 @@ proxies:
       short-id: "77"
     xhttp-opts:
       path: "/"
-      mode: "auto"
-  - name: "🇫🇷 [BL] Сервер 8"
+  - name: "🇫🇷 [BL] Сервер 6"
     type: vless
     server: 172.99.189.133
     port: 52014
@@ -100,9 +79,35 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇫🇷 [BL/AI] Сервер 9"
+  - name: "🇫🇷 [BL/AI] Сервер 7"
     type: vless
     server: 37.235.217.180
+    port: 443
+    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "crops-video.download"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+  - name: "🇫🇷 [BL] Сервер 8"
+    type: vless
+    server: nl-ams-ovh-01.kolhoz.fuck-rkn.xyz
+    port: 443
+    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "crops-video.download"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+  - name: "🇫🇷 [BL] Сервер 9"
+    type: vless
+    server: 9.247.23.186
     port: 443
     uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
     network: "tcp"
@@ -169,20 +174,6 @@ proxies:
       short-id: "a20cbc598110b179"
   - name: "🇫🇷 [BL] Сервер 14"
     type: vless
-    server: 199.19.77.70
-    port: 443
-    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "da1c91t.es2.hopnode.icu"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
-      short-id: "495b02e4ce9bacd3"
-  - name: "🇫🇷 [BL] Сервер 15"
-    type: vless
     server: 62.210.24.143
     port: 32202
     uuid: "28148be2-61a7-4f36-8adb-030cc9f82bd0"
@@ -196,6 +187,18 @@ proxies:
       short-id: "f57d8f26"
     xhttp-opts:
       path: "/G3EEoH63"
+  - name: "🇫🇷 [BL] Сервер 15"
+    type: vless
+    server: 212.16.92.154
+    port: 443
+    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "crops-video.download"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
   - name: "🇫🇷 [BL] Сервер 16"
     type: vless
     server: 62.210.91.2
@@ -225,36 +228,153 @@ proxies:
       path: "/OCrp5Ajs"
       mode: "auto"
   - name: "🇫🇷 [BL] Сервер 18"
+    type: hysteria2
+    server: 83.243.86.222
+    port: 30443
+    password: "c7806bf8-2fe9-4e65-b003-25c719be2908"
+    sni: "fr.vitalbest.site"
+  - name: "🇫🇷 [BL] Сервер 19"
+    type: vless
+    server: 109.238.95.54
+    port: 443
+    uuid: "151c6952-3285-4e29-9c8f-88e4c9b8eb5b"
+    network: "xhttp"
+    servername: "mama1455.baklajann.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+      host: "mama1455.baklajann.ru"
+      mode: "auto"
+  - name: "🇫🇷 [BL] Сервер 20"
+    type: vless
+    server: 114.129.9.132
+    port: 8443
+    uuid: "151c6952-3285-4e29-9c8f-88e4c9b8eb5b"
+    network: "xhttp"
+    servername: "mama1455.baklajann.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+      host: "mama1455.baklajann.ru"
+      mode: "auto"
+  - name: "🇫🇷 [BL] Сервер 21"
+    type: vless
+    server: 178.170.177.195
+    port: 443
+    uuid: "151c6952-3285-4e29-9c8f-88e4c9b8eb5b"
+    network: "xhttp"
+    servername: "145.baklajann.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+      host: "145.baklajann.ru"
+      mode: "auto"
+  - name: "🇫🇷 [BL] Сервер 22"
+    type: vless
+    server: 45.67.215.217
+    port: 443
+    uuid: "151c6952-3285-4e29-9c8f-88e4c9b8eb5b"
+    network: "xhttp"
+    servername: "mama544.baklajann.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+      host: "mama544.baklajann.ru"
+      mode: "auto"
+  - name: "🇫🇷 [BL] Сервер 23"
+    type: vless
+    server: 83.228.207.11
+    port: 443
+    uuid: "151c6952-3285-4e29-9c8f-88e4c9b8eb5b"
+    network: "xhttp"
+    servername: "19.baklajann.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+      host: "19.baklajann.ru"
+      mode: "auto"
+  - name: "🇫🇷 [BL] Сервер 24"
+    type: vless
+    server: 5.83.150.62
+    port: 8443
+    uuid: "151c6952-3285-4e29-9c8f-88e4c9b8eb5b"
+    network: "xhttp"
+    servername: "newmama2.baklajann.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+      host: "newmama2.baklajann.ru"
+      mode: "auto"
+  - name: "🇫🇷 [BL] Сервер 25"
+    type: vless
+    server: 78.17.109.174
+    port: 443
+    uuid: "151c6952-3285-4e29-9c8f-88e4c9b8eb5b"
+    network: "xhttp"
+    servername: "newmama.baklajann.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+      host: "newmama.baklajann.ru"
+      mode: "auto"
+  - name: "🇫🇷 [BL] Сервер 26"
+    type: vless
+    server: 37.235.217.177
+    port: 443
+    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "crops-video.download"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+  - name: "🇫🇷 [BL] Сервер 27"
     type: ss
     server: 23.162.152.22
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇫🇷 [BL] Сервер 19"
+  - name: "🇫🇷 [BL] Сервер 28"
     type: ss
     server: 38.109.228.110
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇫🇷 [BL] Сервер 20"
+  - name: "🇫🇷 [BL] Сервер 29"
     type: ss
     server: 167.17.64.27
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇫🇷 [BL] Сервер 21"
+  - name: "🇫🇷 [BL] Сервер 30"
     type: ss
     server: 172.99.189.142
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇫🇷 [BL] Сервер 22"
+  - name: "🇫🇷 [BL] Сервер 31"
     type: ss
     server: 167.17.64.175
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇫🇷 [BL] Сервер 23"
+  - name: "🇫🇷 [BL] Сервер 32"
     type: ss
     server: 167.17.64.22
     port: 19999
