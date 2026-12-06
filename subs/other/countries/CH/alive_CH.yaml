@@ -1,5 +1,32 @@
 proxies:
+  - name: "🇨🇭 [WL] Сервер 1"
+    type: vless
+    server: 188.72.112.1
+    port: 443
+    uuid: "16301dbc-77ea-4808-b093-ea4739cc9ef3"
+    network: "xhttp"
+    servername: "ycnl2-n26.subs-sosavpn.ru"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/api/v4/media/session/poll.ts"
+      host: "ycnl2-n26.subs-sosavpn.ru"
+      mode: "packet-up"
   - name: "🇨🇭 [WL] Сервер 2"
+    type: vless
+    server: ch3.skskks.top
+    port: 8443
+    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
+    network: "grpc"
+    servername: "ch3.skskks.top"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY"
+      short-id: "81628ceb"
+  - name: "🇨🇭 [WL] Сервер 3"
     type: vless
     server: 185.103.164.69
     port: 8010
@@ -13,7 +40,21 @@ proxies:
       path: "/xh"
       host: "ch3.skskks.top"
       mode: "auto"
-  - name: "🇨🇭 [BL] Сервер 3"
+  - name: "🇨🇭 [BL] Сервер 4"
+    type: vless
+    server: 45.90.59.15
+    port: 443
+    uuid: "3950b45e-740d-4dca-ac95-505ec8534592"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "random"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
+      short-id: "19253fae84102271"
+  - name: "🇨🇭 [BL] Сервер 5"
     type: vless
     server: db66aft.ch1.h1clayd.click
     port: 443
@@ -26,22 +67,21 @@ proxies:
     reality-opts:
       public-key: "a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY"
       short-id: "8e80a263986b5eac"
-  - name: "🇨🇭 [BL/AI] Сервер 4"
+  - name: "🇨🇭 [BL] Сервер 6"
     type: vless
-    server: 132.243.167.204
-    port: 8443
-    uuid: "96c05d38-f509-4968-8970-4a11918983ec"
-    network: "grpc"
-    servername: "chatgpt.com"
-    client-fingerprint: "chrome"
+    server: ycnl2-n26.subs-sosavpn.ru
+    port: 443
+    uuid: "16301dbc-77ea-4808-b093-ea4739cc9ef3"
+    network: "xhttp"
+    servername: "ycnl2-n26.subs-sosavpn.ru"
+    client-fingerprint: "edge"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks"
-    grpc-opts:
-      grpc-service-name: "api"
-      grpc-mode: "gun"
-  - name: "🇨🇭 [BL] Сервер 5"
+    xhttp-opts:
+      path: "/api/v4/media/session/poll.ts"
+      host: "ycnl2-n26.subs-sosavpn.ru"
+      mode: "packet-up"
+  - name: "🇨🇭 [BL] Сервер 7"
     type: vless
     server: 23.166.88.229
     port: 52014
@@ -55,7 +95,49 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇨🇭 [BL] Сервер 6"
+  - name: "🇨🇭 [BL/AI] Сервер 8"
+    type: vless
+    server: ch.alderfield.apruxdomain.xyz
+    port: 8443
+    uuid: "96c05d38-f509-4968-8970-4a11918983ec"
+    network: "grpc"
+    servername: "chatgpt.com"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks"
+    grpc-opts:
+      grpc-service-name: "api"
+  - name: "🇨🇭 [BL/AI] Сервер 9"
+    type: vless
+    server: 132.243.167.204
+    port: 8443
+    uuid: "96c05d38-f509-4968-8970-4a11918983ec"
+    network: "grpc"
+    servername: "chatgpt.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks"
+    grpc-opts:
+      grpc-service-name: "api"
+      grpc-mode: "gun"
+  - name: "🇨🇭 [BL] Сервер 10"
+    type: vless
+    server: 179.255.191.133
+    port: 443
+    uuid: "896ff149-c3cf-4cb7-96ab-eab4f5559650"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "edge-0cf004.cdn-edge-cache.art"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "iEIUvfQSP4eHihDkzb-qAQ-9zGaIINRJDvgwOrt6bkQ"
+      short-id: "4c12aa04e8842266"
+  - name: "🇨🇭 [BL] Сервер 11"
     type: vless
     server: 134.195.199.16
     port: 52014
@@ -69,7 +151,7 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇨🇭 [BL] Сервер 7"
+  - name: "🇨🇭 [BL] Сервер 12"
     type: vless
     server: 186.190.215.12
     port: 52014
@@ -83,7 +165,7 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇨🇭 [BL] Сервер 8"
+  - name: "🇨🇭 [BL] Сервер 13"
     type: vless
     server: 4b7159t.ch3.nodegate.club
     port: 443
@@ -97,7 +179,7 @@ proxies:
     reality-opts:
       public-key: "KwC9qmUkhXgSSBXAYMVKl84PTqr5HwLXwT91KJM8mR4"
       short-id: "2c2219a4915ce0b8"
-  - name: "🇨🇭 [BL] Сервер 9"
+  - name: "🇨🇭 [BL] Сервер 14"
     type: vless
     server: 188.190.23.120
     port: 443
@@ -112,7 +194,7 @@ proxies:
       short-id: "f385d1e19e771e35"
     grpc-opts:
       grpc-service-name: "fbc9077ac9ef"
-  - name: "🇨🇭 [BL] Сервер 10"
+  - name: "🇨🇭 [BL] Сервер 15"
     type: vless
     server: 186.190.215.47
     port: 52014
@@ -120,13 +202,13 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "random"
     udp: true
     tls: true
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇨🇭 [BL] Сервер 11"
+  - name: "🇨🇭 [BL] Сервер 16"
     type: vless
     server: 208.69.78.217
     port: 2053
@@ -138,21 +220,15 @@ proxies:
     reality-opts:
       public-key: "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU"
       short-id: "e5bf7369f94cab43"
-  - name: "🇨🇭 [BL] Сервер 12"
+  - name: "🇨🇭 [BL] Сервер 17"
     type: ss
     server: 23.166.88.127
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇨🇭 [BL] Сервер 13"
+  - name: "🇨🇭 [BL] Сервер 18"
     type: ss
     server: 186.190.215.251
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-  - name: "🇨🇭 [BL] Сервер 14"
-    type: ss
-    server: 79.127.184.104
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
