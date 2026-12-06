@@ -1,20 +1,18 @@
 proxies:
   - name: "🇫🇮 [WL] Сервер 1"
     type: vless
-    server: 85.198.86.112
-    port: 8452
-    uuid: "31d2db60-05d1-4665-9b5c-e1cf85c8ea62"
+    server: 91.215.41.72
+    port: 443
+    uuid: "9f0831c9-913f-42b4-aa6b-fe0cd728a152"
     network: "xhttp"
-    servername: "gateway.icloud.com"
+    servername: "5k7bjl.edge-assets.ru"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "WjXdoSq4gzIUpdThbjfhoP9AkMidUSWCcDE77CdPrxM"
-      short-id: "596f5b94"
     xhttp-opts:
-      path: "/fi-stream"
-      mode: "stream-one"
+      path: "/api/v1/4x3hls9l/sync/"
+      host: "5k7bjl.edge-assets.ru"
+      mode: "packet-up"
   - name: "🇫🇮 [WL] Сервер 2"
     type: vless
     server: 188.72.112.1
@@ -85,18 +83,21 @@ proxies:
       short-id: "d52d3ecf49447c2a"
   - name: "🇫🇮 [BL] Сервер 8"
     type: vless
-    server: storage-finland.peregrine-sub.net
-    port: 25353
-    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "storage-finland.peregrine-sub.net"
+    server: 5.34.246.23
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    network: "xhttp"
+    servername: "07ea0931.fi10.nodegate.club"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY"
-      short-id: "664b92f5168dd1b4"
+      public-key: "yM5yO804CFi1ESIG56c5gJoGTBowfmoQEM_jZ1OzlDI"
+      short-id: "b74274144af87fec"
+    xhttp-opts:
+      path: "/api/v1/a89aebd2d799476e7e49"
+      host: "07ea0931.fi10.nodegate.club"
+      mode: "auto"
   - name: "🇫🇮 [BL] Сервер 9"
     type: vless
     server: 196.196.204.164
@@ -125,23 +126,20 @@ proxies:
     reality-opts:
       public-key: "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY"
       short-id: "664b92f5168dd1b4"
-  - name: "🇫🇮 [BL] Сервер 11"
+  - name: "🇫🇮 [BL/AI] Сервер 11"
     type: vless
-    server: 5.34.246.23
-    port: 443
-    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
-    network: "xhttp"
-    servername: "07ea0931.fi10.nodegate.club"
+    server: 196.196.204.165
+    port: 25353
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "storage-finland.peregrine-sub.net"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "yM5yO804CFi1ESIG56c5gJoGTBowfmoQEM_jZ1OzlDI"
-      short-id: "b74274144af87fec"
-    xhttp-opts:
-      path: "/api/v1/a89aebd2d799476e7e49"
-      host: "07ea0931.fi10.nodegate.club"
-      mode: "auto"
+      public-key: "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY"
+      short-id: "664b92f5168dd1b4"
   - name: "🇫🇮 [BL/AI] Сервер 12"
     type: vless
     server: 193.233.199.233
@@ -168,6 +166,18 @@ proxies:
     udp: true
     tls: true
   - name: "🇫🇮 [BL] Сервер 14"
+    type: hysteria2
+    server: 48.102.142.245
+    port: 443
+    password: "96c05d38-f509-4968-8970-4a11918983ec"
+    sni: "fi-reserv.alderfield.apruxdomain.xyz"
+  - name: "🇫🇮 [BL] Сервер 15"
+    type: hysteria2
+    server: fi-reserv.alderfield.apruxdomain.xyz
+    port: 443
+    password: "96c05d38-f509-4968-8970-4a11918983ec"
+    sni: "fi-reserv.alderfield.apruxdomain.xyz"
+  - name: "🇫🇮 [BL] Сервер 16"
     type: vless
     server: 217.60.147.54
     port: 443
@@ -177,7 +187,7 @@ proxies:
     client-fingerprint: "edge"
     udp: true
     tls: true
-  - name: "🇫🇮 [BL/AI] Сервер 15"
+  - name: "🇫🇮 [BL/AI] Сервер 17"
     type: vless
     server: 177.202.65.183
     port: 8443
@@ -192,7 +202,12 @@ proxies:
     grpc-opts:
       grpc-service-name: "api"
       grpc-mode: "gun"
-  - name: "🇫🇮 [BL] Сервер 16"
+  - name: "🇫🇮 [BL] Сервер 18"
+    type: hysteria2
+    server: fi.alderfield.apruxdomain.xyz
+    port: 443
+    password: "96c05d38-f509-4968-8970-4a11918983ec"
+  - name: "🇫🇮 [BL] Сервер 19"
     type: vless
     server: 31.77.138.5
     port: 8443
@@ -208,52 +223,21 @@ proxies:
     xhttp-opts:
       path: "/5df89ea05d2a"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 17"
+  - name: "🇫🇮 [BL] Сервер 20"
     type: vless
-    server: 132.243.163.170
+    server: 78.17.72.54
     port: 443
-    uuid: "bce0bca0-e75a-466c-b660-911a0f656586"
-    network: "xhttp"
-    servername: "eee8a4x.fi21.hopnode.icu"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "qgJ-7beRZgE3u6V-l9WskDgZEuhw0lt0ElMZjgz8aSI"
-      short-id: "cfc1e7bfa83a72c5"
-    xhttp-opts:
-      path: "/aefb7da4f42a"
-  - name: "🇫🇮 [BL] Сервер 18"
-    type: vless
-    server: 153.56.231.100
-    port: 443
-    uuid: "bce0bca0-e75a-466c-b660-911a0f656586"
-    network: "grpc"
-    servername: "eb8169g.fi21.hopnode.icu"
-    client-fingerprint: "edge"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "LPqRbhd020-u9Lm1VtknigsaXl9NDG8a9JMzIM-VTw8"
-      short-id: "c38562fdef3aacd2"
-    grpc-opts:
-      grpc-service-name: "7ca71fc7a469"
-      grpc-mode: "gun"
-  - name: "🇫🇮 [BL] Сервер 19"
-    type: vless
-    server: 2.26.97.179
-    port: 40399
-    uuid: "bce0bca0-e75a-466c-b660-911a0f656586"
+    uuid: "a107761d-1157-4000-ea96-80a16e2f51eb"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "static.techinfodigital.nz"
-    client-fingerprint: "firefox"
+    servername: "www.adata.com"
+    client-fingerprint: "qq"
     udp: true
     tls: true
     reality-opts:
-      public-key: "UEKf-HdkpKWjyr9bQH8i0tsPtJrTn2hLqu_7gatwfhM"
-      short-id: "2324444993"
-  - name: "🇫🇮 [BL] Сервер 20"
+      public-key: "tBxbElF8JqhgQ56sTkVYufIUdHFQK8fGvJvvKf9iGxU"
+      short-id: "0b16770594032b17"
+  - name: "🇫🇮 [BL] Сервер 21"
     type: vless
     server: 85.209.129.88
     port: 48291
@@ -268,7 +252,46 @@ proxies:
     xhttp-opts:
       path: "/"
       mode: "packet-up"
-  - name: "🇫🇮 [BL] Сервер 21"
+  - name: "🇫🇮 [BL] Сервер 22"
+    type: hysteria2
+    server: 191.223.137.204
+    port: 443
+    password: "tg_8029706082:f16ce12140ca4d7f8ed4427963fc664d"
+    sni: "fi.kaleert.pro"
+  - name: "🇫🇮 [BL] Сервер 23"
+    type: hysteria2
+    server: fi.kaleert.pro
+    port: 443
+    password: "tg_8029706082:f16ce12140ca4d7f8ed4427963fc664d"
+    sni: "fi.kaleert.pro"
+  - name: "🇫🇮 [BL] Сервер 24"
+    type: hysteria2
+    server: 31.77.158.10
+    port: 5442
+    password: "e2deb670-12ed-400b-b962-a8d7bedc4c25"
+    sni: "fi.stopurban.ru"
+  - name: "🇫🇮 [BL] Сервер 25"
+    type: hysteria2
+    server: de2.stopurban.ru
+    port: 5442
+    password: "e2deb670-12ed-400b-b962-a8d7bedc4c25"
+    sni: "fi.stopurban.ru"
+  - name: "🇫🇮 [BL] Сервер 26"
+    type: vless
+    server: 1d26beg.fi20.nodegate.club
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    network: "grpc"
+    servername: "1d26beg.fi20.nodegate.club"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "TGOmiUnget78dwEpYneFUHdGj99FAyPK4HRnD_Pern4"
+      short-id: "18dbafd9c9c8a645"
+    grpc-opts:
+      grpc-service-name: "61545b06ab79"
+  - name: "🇫🇮 [BL] Сервер 27"
     type: vless
     server: 109.122.195.183
     port: 25565
@@ -282,7 +305,20 @@ proxies:
       short-id: "fdf99d671c6af0"
     xhttp-opts:
       path: "/"
-  - name: "🇫🇮 [BL] Сервер 22"
+  - name: "🇫🇮 [BL] Сервер 28"
+    type: vless
+    server: 77.83.247.149
+    port: 443
+    uuid: "22ddd10f-c3c9-5f31-a315-1b8928b4a38c"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA"
+      short-id: "1b430b2d"
+  - name: "🇫🇮 [BL] Сервер 29"
     type: vless
     server: 31.77.138.211
     port: 443
@@ -296,7 +332,7 @@ proxies:
     reality-opts:
       public-key: "CfkGhr_sLpU9RJouAtTUnX1CpDTK6hRKEl01wMtN4Ro"
       short-id: "ff67a6fea811a566"
-  - name: "🇫🇮 [BL] Сервер 23"
+  - name: "🇫🇮 [BL] Сервер 30"
     type: vless
     server: 78.40.209.80
     port: 8443
@@ -312,20 +348,7 @@ proxies:
     xhttp-opts:
       path: "/fb807c95ba03"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 24"
-    type: vless
-    server: fi3.nucu4ka.space
-    port: 4443
-    uuid: "a7c34591-cc3c-49fb-a270-6f4ef8e12de3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "bobaibiba.site"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg"
-      short-id: "b6e0c5d0f2d5f45d"
-  - name: "🇫🇮 [BL] Сервер 25"
+  - name: "🇫🇮 [BL] Сервер 31"
     type: vless
     server: 144.31.119.115
     port: 4443
@@ -333,13 +356,12 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "bobaibiba.site"
-    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
       public-key: "s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg"
       short-id: "b6e0c5d0f2d5f45d"
-  - name: "🇫🇮 [BL] Сервер 26"
+  - name: "🇫🇮 [BL] Сервер 32"
     type: vless
     server: 31.76.30.253
     port: 8010
@@ -353,13 +375,18 @@ proxies:
       path: "/xh"
       host: "fi2.detectivegame.world"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 27"
-    type: hysteria2
-    server: 31.77.158.10
-    port: 5442
-    password: "e2deb670-12ed-400b-b962-a8d7bedc4c25"
-    sni: "fi.stopurban.ru"
-  - name: "🇫🇮 [BL] Сервер 28"
+  - name: "🇫🇮 [BL] Сервер 33"
+    type: vless
+    server: 138.124.121.153
+    port: 443
+    uuid: "36c7a91d-d589-4c26-ac59-a4999d700eb2"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "img.photostockhub.online"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+  - name: "🇫🇮 [BL] Сервер 34"
     type: vless
     server: 85.192.48.101
     port: 443
@@ -373,13 +400,7 @@ proxies:
     reality-opts:
       public-key: "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4"
       short-id: "c47eebaddf019503"
-  - name: "🇫🇮 [BL] Сервер 29"
-    type: hysteria2
-    server: 191.223.137.204
-    port: 443
-    password: "tg_8029706082:f16ce12140ca4d7f8ed4427963fc664d"
-    sni: "fi.kaleert.pro"
-  - name: "🇫🇮 [BL/AI] Сервер 30"
+  - name: "🇫🇮 [BL/AI] Сервер 35"
     type: vless
     server: 217.60.18.176
     port: 443
@@ -393,3 +414,9 @@ proxies:
     reality-opts:
       public-key: "KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo"
       short-id: "48900d5e744ad448"
+  - name: "🇫🇮 [BL] Сервер 36"
+    type: ss
+    server: 213.176.92.148
+    port: 40647
+    password: "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+    cipher: "aes-256-gcm"
