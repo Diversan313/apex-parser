@@ -1,5 +1,20 @@
 proxies:
-  - name: "🇷🇺 [WL/AI] Сервер 1"
+  - name: "🇷🇺 [WL] Сервер 1"
+    type: vless
+    server: 78.159.246.83
+    port: 445
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
+    network: "grpc"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA"
+    grpc-opts:
+      grpc-service-name: "grpc"
+      grpc-mode: "gun"
+  - name: "🇷🇺 [WL/AI] Сервер 2"
     type: vless
     server: arias-nobs.physics.rest
     port: 443
@@ -13,7 +28,7 @@ proxies:
     reality-opts:
       public-key: "MxQEgK52x95dMaa2N7itFt4IaDiQZtvuCo-Cf-wrTh4"
       short-id: "ded52daa62b6e856"
-  - name: "🇷🇺 [WL] Сервер 2"
+  - name: "🇷🇺 [WL] Сервер 3"
     type: vless
     server: 188.225.38.99
     port: 443
@@ -27,37 +42,7 @@ proxies:
     reality-opts:
       public-key: "MxQEgK52x95dMaa2N7itFt4IaDiQZtvuCo-Cf-wrTh4"
       short-id: "ded52daa62b6e856"
-  - name: "🇷🇺 [WL] Сервер 3"
-    type: vless
-    server: 78.159.240.11
-    port: 445
-    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
-    network: "grpc"
-    servername: "passport.yandex.ru"
-    client-fingerprint: "safari"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA"
-    grpc-opts:
-      grpc-service-name: "grpc"
-      grpc-mode: "gun"
   - name: "🇷🇺 [WL] Сервер 4"
-    type: vless
-    server: dds-ru0.mambo-jambo.ru
-    port: 8443
-    uuid: "e6baff57-63c0-002a-9312-885918161831"
-    network: "grpc"
-    servername: "strm.yandex.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "53LcNGTehd97scWZ90PRSnS8BArUwch98b2SOGMIvUI"
-      short-id: "fbe2d169f20b"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇷🇺 [WL] Сервер 5"
     type: vless
     server: 95.129.234.40
     port: 8443
@@ -72,21 +57,31 @@ proxies:
       short-id: "fbe2d169f20b"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇷🇺 [WL] Сервер 6"
+  - name: "🇷🇺 [WL] Сервер 5"
     type: vless
-    server: 85.198.97.62
-    port: 444
-    uuid: "835854ab-6aa9-4f7e-8ac9-22ce704b7022"
+    server: gw200.itlearn.top
+    port: 443
+    uuid: "8af1ac56-283b-4fc5-bb33-6892498a0592"
     network: "xhttp"
-    servername: "ads.x5.ru"
+    servername: "gw200.itlearn.top"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "0u9w0rv8crXDlW7ylRKWAqWBmkvDWF1dMEXhxda9w0M"
-      short-id: "a1b2c3d4"
     xhttp-opts:
-      path: "/grpc"
+      path: "/livestreamcontent"
+      host: "gw200.itlearn.top"
+      mode: "packet-up"
+  - name: "🇷🇺 [WL] Сервер 6"
+    type: vless
+    server: 168.113.187.116
+    port: 443
+    uuid: "ecf65acd-ea72-0002-be5f-cd23afb2722f"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "files.vpvi.store"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
   - name: "🇷🇺 [WL] Сервер 7"
     type: vless
     server: 85.198.97.62
@@ -102,8 +97,22 @@ proxies:
       short-id: "a1b2c3d4"
     xhttp-opts:
       path: "/grpc"
-      mode: "auto"
   - name: "🇷🇺 [WL] Сервер 8"
+    type: vless
+    server: dds-ru0.mambo-jambo.ru
+    port: 8443
+    uuid: "e6baff57-63c0-002a-9312-885918161831"
+    network: "grpc"
+    servername: "strm.yandex.net"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "53LcNGTehd97scWZ90PRSnS8BArUwch98b2SOGMIvUI"
+      short-id: "fbe2d169f20b"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
+  - name: "🇷🇺 [WL] Сервер 9"
     type: vless
     server: 92.243.66.216
     port: 443
@@ -117,7 +126,7 @@ proxies:
     reality-opts:
       public-key: "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4"
       short-id: "2c88f347d4db6b6c"
-  - name: "🇷🇺 [WL] Сервер 9"
+  - name: "🇷🇺 [WL] Сервер 10"
     type: vless
     server: 83.141.70.102
     port: 443
@@ -131,3 +140,17 @@ proxies:
     reality-opts:
       public-key: "VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA"
       short-id: "caee11cf164c6e6a"
+  - name: "🇷🇺 [WL/AI] Сервер 11"
+    type: vless
+    server: trend6.kiska.lol
+    port: 443
+    uuid: "6a3c68b1-d4b8-4dff-975f-a01da4184225"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "trend6.kiska.lol"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "0_FWbcTe6tvBuSZ7_7PrMaNmg44a8VxYRXPKjZuERwQ"
+      short-id: "a150dff4"
