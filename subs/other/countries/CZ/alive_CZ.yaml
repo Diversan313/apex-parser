@@ -1,5 +1,19 @@
 proxies:
-  - name: "🇨🇿 [BL] Сервер 1"
+  - name: "🇨🇿 [WL] Сервер 1"
+    type: vless
+    server: 188.72.112.1
+    port: 443
+    uuid: "5c787b48-c832-46af-be87-56baad46ea66"
+    network: "xhttp"
+    servername: "cdn.kawaii.kitties.website"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/api/video/stream/"
+      host: "cdn.kawaii.kitties.website"
+      mode: "packet-up"
+  - name: "🇨🇿 [BL] Сервер 2"
     type: vless
     server: 109.238.94.140
     port: 8443
@@ -13,7 +27,7 @@ proxies:
     reality-opts:
       public-key: "YhT24GkuI1r7Fwo8pxIYH3CmTtbRlYs5X7fWtYp3vTY"
       short-id: "05f4f85fdc6c1379"
-  - name: "🇨🇿 [BL] Сервер 2"
+  - name: "🇨🇿 [BL/AI] Сервер 3"
     type: vless
     server: 13.143.234.26
     port: 443
@@ -26,19 +40,6 @@ proxies:
     tls: true
     reality-opts:
       public-key: "Q42RRmSmyw9-VktqWUZnXCPZIPwKTsc1pa3--AhxVA8"
-  - name: "🇨🇿 [BL] Сервер 3"
-    type: vless
-    server: cz-next.mediastvor.cc
-    port: 443
-    uuid: "e7b14ffd-03f5-47df-a2fc-8e4aba327196"
-    network: "grpc"
-    servername: "cz-next.mediastvor.cc"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "r7Kp4mN9tQ2v"
-      grpc-mode: "gun"
   - name: "🇨🇿 [BL/AI] Сервер 4"
     type: vless
     server: 187.52.45.179
@@ -54,17 +55,3 @@ proxies:
       short-id: "8643513c64b7f35e"
     grpc-opts:
       grpc-service-name: "7acacc2cc9d3"
-  - name: "🇨🇿 [BL] Сервер 5"
-    type: vless
-    server: 212.102.38.25
-    port: 443
-    uuid: "b34a52cb-cd52-49a8-9362-b8e97c151d49"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "udemy.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "23cb4W9THzBKsrECsLh-A_FcKZfkAtUONoDze8-GnQE"
-      short-id: "e90360ec7cc61b20"
