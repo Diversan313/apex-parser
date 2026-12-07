@@ -72,15 +72,18 @@ proxies:
       grpc-service-name: "cdnsyncv2"
   - name: "🇰🇿 [BL] Сервер 6"
     type: vless
-    server: 95.57.50.234
-    port: 443
-    uuid: "09cebed6-106d-49a9-8bbf-a27e0fcebd56"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "kz-cdn.cdcult.ru"
-    client-fingerprint: "firefox"
+    server: 3h-kazakhstan1.09vpn.com
+    port: 8443
+    uuid: "2424febb-43cb-488d-bdd1-401e923c8e48"
+    network: "ws"
+    servername: "3h-kazakhstan1.09vpn.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "3h-kazakhstan1.09vpn.com"
   - name: "🇰🇿 [BL] Сервер 7"
     type: vless
     server: 93.183.86.241
@@ -109,21 +112,6 @@ proxies:
       public-key: "JJQwSuL_7aAE-FOv2IhdgJDeOhaov6mGy0creHuakTU"
       short-id: "dc3dbf03"
   - name: "🇰🇿 [BL] Сервер 9"
-    type: vless
-    server: assets.zorropizza.top
-    port: 8443
-    uuid: "524d7779-867a-426a-af78-cb282ef48573"
-    network: "grpc"
-    servername: "assets.zorropizza.top"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
-    grpc-opts:
-      grpc-service-name: "cdnsyncv2"
-      grpc-mode: "multi"
-  - name: "🇰🇿 [BL] Сервер 10"
     type: vless
     server: 5.180.27.134
     port: 443
