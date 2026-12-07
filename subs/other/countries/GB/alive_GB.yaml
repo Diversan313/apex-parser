@@ -1,5 +1,19 @@
 proxies:
-  - name: "🇬🇧 [BL] Сервер 1"
+  - name: "🇬🇧 [WL] Сервер 1"
+    type: vless
+    server: 185.86.147.77
+    port: 10091
+    uuid: "46887939-0fc7-4353-b9b9-f1f97ab0630f"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "185.86.147.77"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg"
+      short-id: "abcd"
+  - name: "🇬🇧 [BL] Сервер 2"
     type: vless
     server: 194.147.173.117
     port: 443
@@ -13,7 +27,20 @@ proxies:
       path: "/cdn-cgi/ws"
       headers:
         Host: "uk1.connectsuite.org"
-  - name: "🇬🇧 [BL] Сервер 2"
+  - name: "🇬🇧 [BL] Сервер 3"
+    type: vless
+    server: 51.38.71.147
+    port: 443
+    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
+    network: "ws"
+    servername: "uk1.connectsuite.org"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/cdn-cgi/ws"
+      headers:
+        Host: "uk1.connectsuite.org"
+  - name: "🇬🇧 [BL] Сервер 4"
     type: vless
     server: 51.20.160.11
     port: 443
@@ -27,25 +54,44 @@ proxies:
       path: "/cdn-cgi/ws"
       headers:
         Host: "uk1.connectsuite.org"
-  - name: "🇬🇧 [BL] Сервер 3"
+  - name: "🇬🇧 [BL] Сервер 5"
     type: vless
-    server: uk1.connectsuite.org
+    server: 178.107.54.36
     port: 443
-    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
-    network: "ws"
-    servername: "uk1.connectsuite.org"
-    client-fingerprint: "firefox"
+    uuid: "bb91dcce-035d-4759-b2d5-bd5bd63a283c"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "api.guidalence.org"
     udp: true
     tls: true
-    ws-opts:
-      path: "/cdn-cgi/ws"
-  - name: "🇬🇧 [BL] Сервер 4"
+    reality-opts:
+      public-key: "oL6Lhe9gy1kVs8l62niPjY68Fhn2K5fL-hF3v5FdIEQ"
+      short-id: "be15ef12ff45"
+  - name: "🇬🇧 [BL] Сервер 6"
+    type: hysteria2
+    server: 128.254.186.113
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "mother-earth.fyi"
+  - name: "🇬🇧 [BL] Сервер 7"
+    type: hysteria2
+    server: 128.254.186.190
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "mother-earth.fyi"
+  - name: "🇬🇧 [BL] Сервер 8"
+    type: hysteria2
+    server: 128.254.186.38
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "mother-earth.fyi"
+  - name: "🇬🇧 [BL] Сервер 9"
     type: hysteria2
     server: hy2.u-xo.ru
     port: 25443
     password: "BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA"
     sni: "hy2.u-xo.ru"
-  - name: "🇬🇧 [BL] Сервер 5"
+  - name: "🇬🇧 [BL] Сервер 10"
     type: vless
     server: 138.124.125.193
     port: 10444
@@ -59,7 +105,7 @@ proxies:
     reality-opts:
       public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
       short-id: "8debcf36f1cc69ff"
-  - name: "🇬🇧 [BL] Сервер 6"
+  - name: "🇬🇧 [BL] Сервер 11"
     type: vless
     server: priliv.tihiyomutick.ru
     port: 443
@@ -75,21 +121,7 @@ proxies:
     grpc-opts:
       grpc-service-name: "simplegrpc"
       grpc-mode: "gun"
-  - name: "🇬🇧 [BL] Сервер 7"
-    type: vless
-    server: 94.237.63.184
-    port: 443
-    uuid: "98d5c9d0-591f-491d-a2fd-077ba7eb5f53"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "uk1.try2hide.shop"
-    client-fingerprint: "edge"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "TrrOW4PeXFd82thvwaQJRDSdvUzzPHoSAlGTIzm--S8"
-      short-id: "f6da84f2"
-  - name: "🇬🇧 [BL] Сервер 8"
+  - name: "🇬🇧 [BL] Сервер 12"
     type: vless
     server: 85.137.249.92
     port: 443
@@ -105,20 +137,7 @@ proxies:
       path: "/v2/config/sync"
       host: "big2.monitoring-msk.ru"
       mode: "stream-one"
-  - name: "🇬🇧 [BL] Сервер 9"
-    type: vless
-    server: 51.89.194.151
-    port: 2053
-    uuid: "7a321450-69a3-4fe5-b347-ad2169e5d284"
-    network: "tcp"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA"
-      short-id: "c36042c276917a43"
-  - name: "🇬🇧 [BL] Сервер 10"
+  - name: "🇬🇧 [BL] Сервер 13"
     type: vless
     server: edge-0cf004.cdn-edge-cache.art
     port: 443
@@ -132,7 +151,34 @@ proxies:
     reality-opts:
       public-key: "iEIUvfQSP4eHihDkzb-qAQ-9zGaIINRJDvgwOrt6bkQ"
       short-id: "4c12aa04e8842266"
-  - name: "🇬🇧 [BL] Сервер 11"
+  - name: "🇬🇧 [BL] Сервер 14"
+    type: vless
+    server: lond-1.turbo-tunnel.com
+    port: 443
+    uuid: "afaa13a7-f578-4d29-9396-caf1cc7fe49b"
+    network: "grpc"
+    servername: "lond-1.turbo-tunnel.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "assets0949de8b9829"
+      grpc-mode: "gun"
+  - name: "🇬🇧 [BL] Сервер 15"
+    type: vless
+    server: uk5c.0a0.uk
+    port: 443
+    uuid: "eaeb11df-db7e-48e1-8083-2f8550cca695"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo"
+      short-id: "4a1fc9b79d8314d4"
+  - name: "🇬🇧 [BL] Сервер 16"
     type: vless
     server: 217.154.38.127
     port: 443
@@ -146,51 +192,60 @@ proxies:
     reality-opts:
       public-key: "VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo"
       short-id: "4a1fc9b79d8314d4"
-  - name: "🇬🇧 [BL] Сервер 12"
+  - name: "🇬🇧 [BL] Сервер 17"
+    type: vless
+    server: 51.89.194.151
+    port: 2053
+    uuid: "7a321450-69a3-4fe5-b347-ad2169e5d284"
+    network: "tcp"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA"
+      short-id: "c36042c276917a43"
+  - name: "🇬🇧 [BL] Сервер 18"
+    type: vless
+    server: 195.72.166.251
+    port: 443
+    uuid: "64c05afc-ce81-4ba0-b697-afa04da1427e"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.lloydsbankinggroup.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk"
+      short-id: "25349b36802f"
+  - name: "🇬🇧 [BL] Сервер 19"
     type: ss
     server: 89.125.151.127
     port: 443
     password: "2RXtncRmxOCPnNJvr9E2Ko"
     cipher: "chacha20-ietf-poly1305"
-  - name: "🇬🇧 [BL] Сервер 13"
+  - name: "🇬🇧 [BL] Сервер 20"
     type: ss
     server: 198.244.201.129
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇬🇧 [BL] Сервер 14"
+  - name: "🇬🇧 [BL] Сервер 21"
     type: ss
     server: 198.244.202.215
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇬🇧 [BL] Сервер 15"
+  - name: "🇬🇧 [BL] Сервер 22"
     type: ss
     server: 142.202.51.22
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇬🇧 [BL] Сервер 16"
+  - name: "🇬🇧 [BL] Сервер 23"
     type: ss
     server: 38.114.120.221
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇬🇧 [BL] Сервер 17"
-    type: ss
-    server: 94.156.250.148
-    port: 7001
-    password: "RexnBgU7EV5ADxG"
-    cipher: "aes-256-gcm"
-  - name: "🇬🇧 [BL] Сервер 18"
-    type: ss
-    server: 141.98.101.181
-    port: 443
-    password: "shadowsocks"
-    cipher: "aes-128-gcm"
-  - name: "🇬🇧 [BL] Сервер 19"
-    type: ss
-    server: 141.98.101.178
-    port: 443
-    password: "shadowsocks"
-    cipher: "aes-128-gcm"
