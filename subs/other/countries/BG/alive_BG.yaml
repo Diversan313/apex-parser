@@ -1,5 +1,32 @@
 proxies:
-  - name: "🇧🇬 [BL] Сервер 1"
+  - name: "🇧🇬 [WL] Сервер 1"
+    type: vless
+    server: se-sto1.connect.accessboy.com
+    port: 443
+    uuid: "d9326c98-2ac5-0013-bbcb-3b6ee037c69d"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "se-sto1.connect.accessboy.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4"
+      short-id: "1c5869a95671bcb0"
+  - name: "🇧🇬 [BL] Сервер 2"
+    type: vless
+    server: 170.168.43.28
+    port: 443
+    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "betmenvpn.store"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA"
+      short-id: "c8ac2d3510a3907b"
+  - name: "🇧🇬 [BL] Сервер 3"
     type: vless
     server: 195.123.226.21
     port: 443
@@ -13,22 +40,24 @@ proxies:
     reality-opts:
       public-key: "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo"
       short-id: "77bb0d07bddbc832"
-  - name: "🇧🇬 [BL] Сервер 2"
+  - name: "🇧🇬 [BL] Сервер 4"
     type: hysteria2
     server: 131.123.42.245
     port: 443
     password: "93cd9d9c-5cb8-4377-8604-0c366d424282"
     sni: "bg.santexsaratov.com"
-  - name: "🇧🇬 [BL] Сервер 3"
+  - name: "🇧🇬 [BL] Сервер 5"
     type: vless
-    server: 170.168.43.28
+    server: 13.143.198.139
     port: 443
-    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "betmenvpn.store"
+    uuid: "5616efe6-28e9-445c-be5b-51c7e78d7d17"
+    network: "grpc"
+    servername: "ccpc.cloud-accel.uk"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA"
-      short-id: "c8ac2d3510a3907b"
+      public-key: "RmvAgYqdJiDh4IhoGORgqoIVqS6OqSWlY38Vq7Mw6CA"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+      grpc-mode: "gun"

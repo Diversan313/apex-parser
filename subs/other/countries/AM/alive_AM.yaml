@@ -2,6 +2,21 @@ proxies:
   - name: "🇦🇲 [WL] Сервер 1"
     type: vless
     server: 88.218.94.238
+    port: 4443
+    uuid: "524d7779-867a-426a-af78-cb282ef48573"
+    network: "xhttp"
+    servername: "files.woodjoint.wiki"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
+    xhttp-opts:
+      path: "/api/v2/sync"
+      mode: "stream-one"
+  - name: "🇦🇲 [WL] Сервер 2"
+    type: vless
+    server: 88.218.94.238
     port: 443
     uuid: "524d7779-867a-426a-af78-cb282ef48573"
     network: "tcp"
@@ -12,7 +27,22 @@ proxies:
     tls: true
     reality-opts:
       public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
-  - name: "🇦🇲 [WL] Сервер 2"
+  - name: "🇦🇲 [WL] Сервер 3"
+    type: vless
+    server: 88.218.94.238
+    port: 8443
+    uuid: "524d7779-867a-426a-af78-cb282ef48573"
+    network: "grpc"
+    servername: "files.woodjoint.wiki"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
+    grpc-opts:
+      grpc-service-name: "cdnsyncv2"
+      grpc-mode: "multi"
+  - name: "🇦🇲 [WL] Сервер 4"
     type: vless
     server: files.woodjoint.wiki
     port: 4443
@@ -28,41 +58,11 @@ proxies:
       path: "/api/v2/sync"
       host: "files.woodjoint.wiki"
       mode: "stream-one"
-  - name: "🇦🇲 [WL] Сервер 3"
-    type: vless
-    server: 88.218.94.238
-    port: 4443
-    uuid: "524d7779-867a-426a-af78-cb282ef48573"
-    network: "xhttp"
-    servername: "files.woodjoint.wiki"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
-    xhttp-opts:
-      path: "/api/v2/sync"
-      mode: "stream-one"
-  - name: "🇦🇲 [WL] Сервер 4"
-    type: vless
-    server: 88.218.94.238
-    port: 8443
-    uuid: "524d7779-867a-426a-af78-cb282ef48573"
-    network: "grpc"
-    servername: "files.woodjoint.wiki"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
-    grpc-opts:
-      grpc-service-name: "cdnsyncv2"
-      grpc-mode: "multi"
   - name: "🇦🇲 [BL] Сервер 5"
     type: vless
     server: 194.36.37.206
     port: 443
-    uuid: "3b19c8c8-81b9-4b68-8fb5-c7d199b69d02"
+    uuid: "1c41daa8-7c4e-452e-8ec3-07692196d57e"
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "am-ufo.maxleshax.icu"
