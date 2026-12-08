@@ -2,34 +2,6 @@ proxies:
   - name: "🇦🇲 [WL] Сервер 1"
     type: vless
     server: 88.218.94.238
-    port: 4443
-    uuid: "524d7779-867a-426a-af78-cb282ef48573"
-    network: "xhttp"
-    servername: "files.woodjoint.wiki"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
-    xhttp-opts:
-      path: "/api/v2/sync"
-      mode: "stream-one"
-  - name: "🇦🇲 [WL] Сервер 2"
-    type: vless
-    server: 88.218.94.238
-    port: 443
-    uuid: "524d7779-867a-426a-af78-cb282ef48573"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "files.woodjoint.wiki"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
-  - name: "🇦🇲 [WL] Сервер 3"
-    type: vless
-    server: 88.218.94.238
     port: 8443
     uuid: "524d7779-867a-426a-af78-cb282ef48573"
     network: "grpc"
@@ -42,7 +14,22 @@ proxies:
     grpc-opts:
       grpc-service-name: "cdnsyncv2"
       grpc-mode: "multi"
-  - name: "🇦🇲 [WL] Сервер 4"
+  - name: "🇦🇲 [WL] Сервер 2"
+    type: vless
+    server: 88.218.94.238
+    port: 4443
+    uuid: "524d7779-867a-426a-af78-cb282ef48573"
+    network: "xhttp"
+    servername: "files.woodjoint.wiki"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
+    xhttp-opts:
+      path: "/api/v2/sync"
+      mode: "stream-one"
+  - name: "🇦🇲 [WL] Сервер 3"
     type: vless
     server: files.woodjoint.wiki
     port: 4443
@@ -58,7 +45,35 @@ proxies:
       path: "/api/v2/sync"
       host: "files.woodjoint.wiki"
       mode: "stream-one"
-  - name: "🇦🇲 [BL] Сервер 5"
+  - name: "🇦🇲 [WL] Сервер 4"
+    type: vless
+    server: 88.218.94.238
+    port: 443
+    uuid: "524d7779-867a-426a-af78-cb282ef48573"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "files.woodjoint.wiki"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
+  - name: "🇦🇲 [WL] Сервер 5"
+    type: vless
+    server: 88.218.94.238
+    port: 8443
+    uuid: "524d7779-867a-426a-af78-cb282ef48573"
+    network: "grpc"
+    servername: "files.woodjoint.wiki"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
+    grpc-opts:
+      grpc-service-name: "cdnsyncv2"
+      grpc-mode: "gun"
+  - name: "🇦🇲 [BL] Сервер 6"
     type: vless
     server: 194.36.37.206
     port: 443
