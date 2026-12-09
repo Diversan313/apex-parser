@@ -1,5 +1,23 @@
 proxies:
   - name: "🇨🇿 [BL] Сервер 1"
+    type: hysteria2
+    server: 153.76.190.9
+    port: 8443
+    password: "6bedf6eb-a878-4de9-9f83-4124eb3e5198"
+    sni: "speedtestmark.com"
+  - name: "🇨🇿 [BL] Сервер 2"
+    type: vless
+    server: 144.31.174.8
+    port: 2083
+    uuid: "b1704bbb-554d-49bc-94c0-79dc786cd817"
+    network: "ws"
+    servername: "onecloudstream.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/vless-ws"
+  - name: "🇨🇿 [BL/AI] Сервер 3"
     type: vless
     server: 179.253.173.237
     port: 443
@@ -13,25 +31,6 @@ proxies:
     reality-opts:
       public-key: "WccqP4wTQ6XneYCviFOu9-ifRtyPTXZixbv982Rbzw0"
       short-id: "0761d5fb"
-  - name: "🇨🇿 [BL] Сервер 2"
-    type: hysteria2
-    server: 153.76.190.9
-    port: 8443
-    password: "6bedf6eb-a878-4de9-9f83-4124eb3e5198"
-    sni: "speedtestmark.com"
-  - name: "🇨🇿 [BL] Сервер 3"
-    type: vless
-    server: cz-next.mediastvor.cc
-    port: 443
-    uuid: "43285e66-636d-46cb-bd61-99d84b8a211c"
-    network: "grpc"
-    servername: "api.vltavapath.top"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "r7Kp4mN9tQ2v"
-      grpc-mode: "gun"
   - name: "🇨🇿 [BL/AI] Сервер 4"
     type: vless
     server: 46.8.113.135
