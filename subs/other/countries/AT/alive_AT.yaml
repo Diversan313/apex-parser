@@ -1,6 +1,18 @@
 proxies:
   - name: "🇦🇹 [WL] Сервер 1"
     type: vless
+    server: 78.159.245.208
+    port: 443
+    uuid: "db43114f-f1c9-4f14-800f-720fff983f30"
+    network: "ws"
+    servername: "msk-at.avara.fit"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/api/v1/stream/telemetry"
+  - name: "🇦🇹 [WL] Сервер 2"
+    type: vless
     server: 93.188.187.70
     port: 8443
     uuid: "ae9dc139-1208-4c31-a029-855f4c0ed296"
@@ -12,20 +24,6 @@ proxies:
     xhttp-opts:
       path: "/api/update"
       mode: "auto"
-  - name: "🇦🇹 [BL/AI] Сервер 2"
-    type: vless
-    server: api.mediaroshcha.cc
-    port: 443
-    uuid: "6381ceca-aabd-405f-b944-50d8b67e1240"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "api.donaupfad.top"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
   - name: "🇦🇹 [BL] Сервер 3"
     type: ss
     server: 152.53.1.57
