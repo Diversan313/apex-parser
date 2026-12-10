@@ -1,19 +1,6 @@
 proxies:
   - name: "🇨🇿 [BL] Сервер 1"
     type: vless
-    server: 189.74.118.4
-    port: 443
-    uuid: "3fd25ede-2a62-4f5b-998b-94b0f548cb02"
-    network: "grpc"
-    servername: "api.vltavapath.top"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "r7Kp4mN9tQ2v"
-      grpc-mode: "gun"
-  - name: "🇨🇿 [BL] Сервер 2"
-    type: vless
     server: 144.31.174.8
     port: 2083
     uuid: "b1704bbb-554d-49bc-94c0-79dc786cd817"
@@ -24,12 +11,12 @@ proxies:
     tls: true
     ws-opts:
       path: "/vless-ws"
-  - name: "🇨🇿 [BL] Сервер 3"
+  - name: "🇨🇿 [BL] Сервер 2"
     type: vless
     server: pluton.grayhole.ru
     port: 443
     uuid: "e64dc2be-2400-4c84-a416-4791c37d0a39"
-    network: "tcp"
+    network: "raw"
     flow: "xtls-rprx-vision"
     servername: "pluton.grayhole.ru"
     client-fingerprint: "chrome"
@@ -38,6 +25,18 @@ proxies:
     reality-opts:
       public-key: "AVDQL--T1NPD8VHM3m2jGq4debHT7GU0EDqKRE6u6xQ"
       short-id: "7346d79bb2471825"
+  - name: "🇨🇿 [BL] Сервер 3"
+    type: vless
+    server: 189.74.118.4
+    port: 443
+    uuid: "3fd25ede-2a62-4f5b-998b-94b0f548cb02"
+    network: "grpc"
+    servername: "api.vltavapath.top"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "r7Kp4mN9tQ2v"
   - name: "🇨🇿 [BL] Сервер 4"
     type: vless
     server: 212.102.38.25
