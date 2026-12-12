@@ -1,18 +1,18 @@
 proxies:
   - name: "🇬🇧 [BL] Сервер 1"
     type: vless
-    server: 194.147.173.117
+    server: 83.147.18.3
     port: 443
-    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
-    network: "ws"
-    servername: "uk1.connectsuite.org"
+    uuid: "9f61cdf4-810d-4052-bbc7-2da0c8e20104"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
-    ws-opts:
-      path: "/cdn-cgi/ws"
-      headers:
-        Host: "uk1.connectsuite.org"
+    reality-opts:
+      public-key: "3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA"
+      short-id: "fd8cf7e1173f0edb"
   - name: "🇬🇧 [BL] Сервер 2"
     type: hysteria2
     server: 128.254.186.163
@@ -48,18 +48,45 @@ proxies:
   - name: "🇬🇧 [BL] Сервер 6"
     type: vless
     server: at-111-vzqz.new-wave-split.site
-    port: 443
+    port: 8444
     uuid: "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
+    network: "xhttp"
     servername: "at-111-vzqz.new-wave-split.site"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "uxgKFeGPsSL7afDEjHmr3sTKGgrdfUVHtwL0z1c45Vo"
-      short-id: "2839d77c06ac1b69"
+    xhttp-opts:
+      path: "/xh"
+      host: "at-111-vzqz.new-wave-split.site"
+      mode: "auto"
   - name: "🇬🇧 [BL] Сервер 7"
+    type: vless
+    server: uk5c.0a0.uk
+    port: 443
+    uuid: "eaeb11df-db7e-48e1-8083-2f8550cca695"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo"
+      short-id: "4a1fc9b79d8314d4"
+  - name: "🇬🇧 [BL] Сервер 8"
+    type: vless
+    server: 217.154.38.127
+    port: 443
+    uuid: "eaeb11df-db7e-48e1-8083-2f8550cca695"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo"
+      short-id: "4a1fc9b79d8314d4"
+  - name: "🇬🇧 [BL] Сервер 9"
     type: vless
     server: 51.89.194.151
     port: 2053
