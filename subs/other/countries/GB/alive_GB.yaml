@@ -1,18 +1,18 @@
 proxies:
   - name: "🇬🇧 [BL] Сервер 1"
     type: vless
-    server: 83.147.18.3
+    server: 194.147.173.117
     port: 443
-    uuid: "9f61cdf4-810d-4052-bbc7-2da0c8e20104"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
+    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
+    network: "ws"
+    servername: "uk1.connectsuite.org"
     client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA"
-      short-id: "fd8cf7e1173f0edb"
+    ws-opts:
+      path: "/cdn-cgi/ws"
+      headers:
+        Host: "uk1.connectsuite.org"
   - name: "🇬🇧 [BL] Сервер 2"
     type: hysteria2
     server: 128.254.186.163
@@ -21,31 +21,17 @@ proxies:
     sni: "mother-earth.fyi"
   - name: "🇬🇧 [BL] Сервер 3"
     type: hysteria2
-    server: 128.254.186.222
+    server: 128.254.186.113
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     sni: "mother-earth.fyi"
   - name: "🇬🇧 [BL] Сервер 4"
     type: hysteria2
-    server: 128.254.186.113
+    server: 128.254.186.222
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     sni: "mother-earth.fyi"
   - name: "🇬🇧 [BL] Сервер 5"
-    type: vless
-    server: 185.122.167.103
-    port: 59130
-    uuid: "b771804e-a62c-429f-a56c-9f0a452d8f6e"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "nvplm.stg.nvidia.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "6Lh48ni3w8oe9QW3xVzNMIE5LU-p5VPHPMCUtVMOmgo"
-      short-id: "14"
-  - name: "🇬🇧 [BL] Сервер 6"
     type: vless
     server: at-111-vzqz.new-wave-split.site
     port: 8444
@@ -59,33 +45,46 @@ proxies:
       path: "/xh"
       host: "at-111-vzqz.new-wave-split.site"
       mode: "auto"
-  - name: "🇬🇧 [BL] Сервер 7"
+  - name: "🇬🇧 [BL] Сервер 6"
     type: vless
-    server: uk5c.0a0.uk
-    port: 443
-    uuid: "eaeb11df-db7e-48e1-8083-2f8550cca695"
+    server: 185.122.167.103
+    port: 59130
+    uuid: "b771804e-a62c-429f-a56c-9f0a452d8f6e"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
+    servername: "nvplm.stg.nvidia.com"
     udp: true
     tls: true
     reality-opts:
-      public-key: "VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo"
-      short-id: "4a1fc9b79d8314d4"
-  - name: "🇬🇧 [BL] Сервер 8"
+      public-key: "6Lh48ni3w8oe9QW3xVzNMIE5LU-p5VPHPMCUtVMOmgo"
+      short-id: "14"
+  - name: "🇬🇧 [BL] Сервер 7"
     type: vless
-    server: 217.154.38.127
+    server: api.mediasvyaz.cc
     port: 443
-    uuid: "eaeb11df-db7e-48e1-8083-2f8550cca695"
+    uuid: "7c2ccee8-f229-4e8f-851f-efdb8e71a566"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
+    servername: "api.mediasvyaz.cc"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+  - name: "🇬🇧 [BL] Сервер 8"
+    type: vless
+    server: 82.102.10.131
+    port: 8445
+    uuid: "c4d352a6-5430-4257-ab43-45444f210b78"
+    network: "tcp"
+    servername: "www.microsoft.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo"
-      short-id: "4a1fc9b79d8314d4"
+      public-key: "y2AdR-AYETSqAS-tSKEBfKvOPBe_ZOXSvij9ui6TDgg"
+      short-id: "3885dbc5bed9faae"
   - name: "🇬🇧 [BL] Сервер 9"
     type: vless
     server: 51.89.194.151
@@ -99,3 +98,29 @@ proxies:
     reality-opts:
       public-key: "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA"
       short-id: "c36042c276917a43"
+  - name: "🇬🇧 [BL] Сервер 10"
+    type: vless
+    server: 217.154.38.127
+    port: 443
+    uuid: "eaeb11df-db7e-48e1-8083-2f8550cca695"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo"
+      short-id: "4a1fc9b79d8314d4"
+  - name: "🇬🇧 [BL] Сервер 11"
+    type: ss
+    server: 66.163.117.245
+    port: 443
+    password: "n87cM0Lv7Y3T"
+    cipher: "chacha20-ietf-poly1305"
+  - name: "🇬🇧 [BL] Сервер 12"
+    type: ss
+    server: 198.244.201.129
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
