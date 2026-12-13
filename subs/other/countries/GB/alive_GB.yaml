@@ -13,14 +13,22 @@ proxies:
       headers:
         Host: "uk1.connectsuite.org"
   - name: "🇬🇧 [BL] Сервер 2"
-    type: hysteria2
-    server: 128.254.186.163
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    sni: "mother-earth.fyi"
+    type: vless
+    server: 91.196.163.185
+    port: 443
+    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
+    network: "ws"
+    servername: "uk1.connectsuite.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/cdn-cgi/ws"
+      headers:
+        Host: "uk1.connectsuite.org"
   - name: "🇬🇧 [BL] Сервер 3"
     type: hysteria2
-    server: 128.254.186.222
+    server: 128.254.186.163
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     sni: "mother-earth.fyi"
@@ -31,30 +39,12 @@ proxies:
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     sni: "mother-earth.fyi"
   - name: "🇬🇧 [BL] Сервер 5"
-    type: vless
-    server: 196.240.5.28
-    port: 443
-    uuid: "e9756df6-c789-416d-b264-6d94035b9e17"
-    network: "xhttp"
-    servername: "e9756df6.ferrin.uk"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/"
+    type: hysteria2
+    server: 128.254.186.222
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "mother-earth.fyi"
   - name: "🇬🇧 [BL] Сервер 6"
-    type: vless
-    server: 196.240.6.122
-    port: 443
-    uuid: "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50"
-    network: "xhttp"
-    servername: "96c7d0b7.ferrin.uk"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/"
-  - name: "🇬🇧 [BL] Сервер 7"
     type: vless
     server: 185.122.167.103
     port: 59130
@@ -67,7 +57,7 @@ proxies:
     reality-opts:
       public-key: "6Lh48ni3w8oe9QW3xVzNMIE5LU-p5VPHPMCUtVMOmgo"
       short-id: "14"
-  - name: "🇬🇧 [BL] Сервер 8"
+  - name: "🇬🇧 [BL] Сервер 7"
     type: vless
     server: uk5c.0a0.uk
     port: 443
@@ -80,6 +70,20 @@ proxies:
     reality-opts:
       public-key: "VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo"
       short-id: "4a1fc9b79d8314d4"
+  - name: "🇬🇧 [BL] Сервер 8"
+    type: vless
+    server: 170.168.5.136
+    port: 443
+    uuid: "60343188-66d1-4007-b846-3c7c2597c97d"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "edge-0cf004.cdn-edge-cache.art"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "iEIUvfQSP4eHihDkzb-qAQ-9zGaIINRJDvgwOrt6bkQ"
+      short-id: "4c12aa04e8842266"
   - name: "🇬🇧 [BL] Сервер 9"
     type: vless
     server: 51.89.194.151
@@ -93,30 +97,3 @@ proxies:
     reality-opts:
       public-key: "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA"
       short-id: "c36042c276917a43"
-  - name: "🇬🇧 [BL] Сервер 10"
-    type: vless
-    server: 130.12.242.106
-    port: 443
-    uuid: "bc058e69-0444-4c7b-98da-bd67f0b143da"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "deepl.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8"
-      short-id: "15affa0af66dfc79"
-  - name: "🇬🇧 [BL] Сервер 11"
-    type: vmess
-    server: 57.129.132.223
-    port: 80
-    uuid: "a25cbf11-2908-4a1b-a3a8-9a571777dca3"
-    cipher: "auto"
-    alterId: 0
-    network: "ws"
-    servername: "google.com"
-    ws-opts:
-      path: "/vmess/"
-      headers:
-        Host: "google.com"
