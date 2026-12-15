@@ -1,6 +1,19 @@
 proxies:
   - name: "🇱🇹 [WL] Сервер 1"
     type: vless
+    server: 168.113.253.195
+    port: 9552
+    uuid: "52d4f520-cf49-4841-8f89-4d47b122499b"
+    network: "grpc"
+    servername: "lt-r.ahuel.net"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "catalog-sync"
+      grpc-mode: "gun"
+  - name: "🇱🇹 [WL] Сервер 2"
+    type: vless
     server: 157.22.192.234
     port: 443
     uuid: "d96d4e3a-a2ff-4f63-979e-632b79d16fcb"
@@ -13,19 +26,6 @@ proxies:
     reality-opts:
       public-key: "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg"
       short-id: "14b06766e0c1d3b2"
-  - name: "🇱🇹 [WL] Сервер 2"
-    type: vless
-    server: 168.113.253.195
-    port: 9552
-    uuid: "52d4f520-cf49-4841-8f89-4d47b122499b"
-    network: "grpc"
-    servername: "lt-r.ahuel.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "catalog-sync"
-      grpc-mode: "gun"
   - name: "🇱🇹 [BL] Сервер 3"
     type: vless
     server: 45.15.179.54
@@ -66,20 +66,17 @@ proxies:
     reality-opts:
       public-key: "KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw"
       short-id: "c1f4f0440051d708"
-  - name: "🇱🇹 [BL/CF] Сервер 6"
+  - name: "🇱🇹 [BL] Сервер 6"
     type: vless
-    server: lt-node.usel.pro
+    server: app-sh-8.worlds-aii-agents.com
     port: 443
-    uuid: "b18db0e7-ade6-404b-95fa-c6c6f8dab79f"
-    network: "xhttp"
-    servername: "eec-entertainment.com"
-    client-fingerprint: "firefox"
+    uuid: "08af031d-a1a8-4e1c-be3b-f99c89d428b3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "assets-sh-8.worlds-aii-agents.com"
+    client-fingerprint: "randomized"
     udp: true
     tls: true
     reality-opts:
-      public-key: "1kC9OqBCnFx66PHX6raCKBy_GBowovAKXUn2ZlKMF1I"
-      short-id: "5d0c2c3d51e6d1"
-    xhttp-opts:
-      path: "/media/library/objects/"
-      host: "eec-entertainment.com"
-      mode: "auto"
+      public-key: "KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw"
+      short-id: "c1f4f0440051d708"
