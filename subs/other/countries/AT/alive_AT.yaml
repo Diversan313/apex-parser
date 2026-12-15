@@ -1,5 +1,29 @@
 proxies:
-  - name: "🇦🇹 [BL] Сервер 1"
+  - name: "🇦🇹 [WL] Сервер 1"
+    type: trojan
+    server: 45.11.27.197
+    port: 443
+    password: "hMd1HTMKXR9W5-MCU6GpTUbp7dobZ0C1"
+    sni: "film.sream-video.shop"
+    client-fingerprint: "firefox"
+    udp: true
+    grpc-opts:
+      grpc-service-name: "trgrpc"
+  - name: "🇦🇹 [BL/AI] Сервер 2"
+    type: vless
+    server: 189.74.115.20
+    port: 443
+    uuid: "956be5ef-acf8-4597-8277-f503293df5be"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "api.tannenhang.top"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+  - name: "🇦🇹 [BL] Сервер 3"
     type: vless
     server: 50.7.36.35
     port: 443
@@ -16,30 +40,24 @@ proxies:
       path: "/api/v1/tiles"
       host: "50.7.36.35"
       mode: "packet-up"
-  - name: "🇦🇹 [BL] Сервер 2"
+  - name: "🇦🇹 [BL/CF] Сервер 4"
     type: vless
-    server: 66.90.106.171
+    server: 195.123.210.147
     port: 443
-    uuid: "7a837a6d-e8eb-4dcd-82e3-d91fd496d1ea"
-    network: "xhttp"
-    servername: "long.vivps.live"
-    client-fingerprint: "firefox"
+    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
+    network: "ws"
+    servername: "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "bpKXe3RS_14W_RIxi9W823aRL3OpzQ4XxtPA2csF6Wo"
-      short-id: "1ce9255b7a41132f"
-    xhttp-opts:
-      path: "/api/v1/tiles"
-      host: "66.90.106.171"
-      mode: "packet-up"
-  - name: "🇦🇹 [BL] Сервер 3"
+    ws-opts:
+      path: "/"
+  - name: "🇦🇹 [BL] Сервер 5"
     type: ss
     server: 152.53.1.57
     port: 8388
     password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     cipher: "chacha20-ietf-poly1305"
-  - name: "🇦🇹 [BL] Сервер 4"
+  - name: "🇦🇹 [BL] Сервер 6"
     type: ss
     server: 82.110.60.9
     port: 19999
