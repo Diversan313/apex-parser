@@ -1,15 +1,5 @@
 proxies:
-  - name: "🇦🇹 [WL] Сервер 1"
-    type: trojan
-    server: 45.11.27.197
-    port: 443
-    password: "hMd1HTMKXR9W5-MCU6GpTUbp7dobZ0C1"
-    sni: "film.sream-video.shop"
-    client-fingerprint: "firefox"
-    udp: true
-    grpc-opts:
-      grpc-service-name: "trgrpc"
-  - name: "🇦🇹 [BL/AI] Сервер 2"
+  - name: "🇦🇹 [BL/AI] Сервер 1"
     type: vless
     server: 189.74.115.20
     port: 443
@@ -23,7 +13,7 @@ proxies:
     reality-opts:
       public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
       short-id: "a8"
-  - name: "🇦🇹 [BL] Сервер 3"
+  - name: "🇦🇹 [BL] Сервер 2"
     type: vless
     server: 50.7.36.35
     port: 443
@@ -40,7 +30,7 @@ proxies:
       path: "/api/v1/tiles"
       host: "50.7.36.35"
       mode: "packet-up"
-  - name: "🇦🇹 [BL/CF] Сервер 4"
+  - name: "🇦🇹 [BL/CF] Сервер 3"
     type: vless
     server: 195.123.210.147
     port: 443
@@ -51,6 +41,20 @@ proxies:
     tls: true
     ws-opts:
       path: "/"
+  - name: "🇦🇹 [BL] Сервер 4"
+    type: vless
+    server: 66.90.106.211
+    port: 443
+    uuid: "7af8ad56-33ce-4f3d-ad15-ef32a71d67f7"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "dash.syn2.online"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "2okfB1oMV1oQX1QZLbd_gQx4ZGtIDkP8KkELglZIBys"
+      short-id: "accded3297"
   - name: "🇦🇹 [BL] Сервер 5"
     type: ss
     server: 152.53.1.57
