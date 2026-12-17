@@ -6,7 +6,7 @@ proxies:
     uuid: "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497"
     network: "ws"
     servername: "trx.tools"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     ws-opts:
@@ -15,15 +15,18 @@ proxies:
         Host: "s677777.autokupol.ru"
   - name: "🇫🇮 [WL] Сервер 2"
     type: vless
-    server: 37.139.40.128
+    server: trx.tools
     port: 443
-    uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
+    uuid: "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497"
     network: "ws"
-    servername: "notes128.gazette.help"
+    servername: "trx.tools"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     ws-opts:
-      path: "/api/notes/v128-fi"
+      path: "/api/v2/partner-ddg/"
+      headers:
+        Host: "s677777.autokupol.ru"
   - name: "🇫🇮 [WL] Сервер 3"
     type: vless
     server: 91.215.41.72
@@ -38,34 +41,18 @@ proxies:
       path: "/api/v1/4x3hls9l/sync/"
       host: "5k7bjl.edge-assets.ru"
       mode: "packet-up"
-  - name: "🇫🇮 [BL] Сервер 4"
+  - name: "🇫🇮 [WL] Сервер 4"
     type: vless
-    server: 80.66.79.170
-    port: 14443
-    uuid: "faa5dfc2-5a94-43ca-9c76-fb94aeecb5a4"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "ru.nepulsed.org"
-    client-fingerprint: "firefox"
+    server: 37.139.40.128
+    port: 443
+    uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
+    network: "ws"
+    servername: "notes128.gazette.help"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0"
-      short-id: "2d68a3ea032368b8"
+    ws-opts:
+      path: "/api/notes/v128-fi"
   - name: "🇫🇮 [BL] Сервер 5"
-    type: vless
-    server: 45.38.143.210
-    port: 30584
-    uuid: "cebc5f19-18d9-48e6-9029-fb4b04caf393"
-    network: "tcp"
-    servername: "m.vk.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y"
-      short-id: "67ece882d65d0f1a"
-  - name: "🇫🇮 [BL] Сервер 6"
     type: vless
     server: 107.149.35.16
     port: 52014
@@ -78,35 +65,20 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇫🇮 [BL] Сервер 7"
+  - name: "🇫🇮 [BL] Сервер 6"
     type: vless
-    server: ru.nepulsed.org
-    port: 14443
-    uuid: "faa5dfc2-5a94-43ca-9c76-fb94aeecb5a4"
+    server: 45.38.143.210
+    port: 30584
+    uuid: "cebc5f19-18d9-48e6-9029-fb4b04caf393"
     network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "ru.nepulsed.org"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0"
-      short-id: "2d68a3ea032368b8"
-  - name: "🇫🇮 [BL] Сервер 8"
-    type: vless
-    server: 45.15.165.61
-    port: 443
-    uuid: "fab71197-5598-4a76-bbae-2fa987aee399"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "fi.nepulsed.org"
+    servername: "m.vk.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0"
-      short-id: "2d68a3ea032368b8"
-  - name: "🇫🇮 [BL] Сервер 9"
+      public-key: "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y"
+      short-id: "67ece882d65d0f1a"
+  - name: "🇫🇮 [BL] Сервер 7"
     type: vless
     server: 153.80.241.249
     port: 443
@@ -120,23 +92,7 @@ proxies:
     reality-opts:
       public-key: "R6dPLGB9VuzuqJWPfV8ktyDTOwHS2b2IDFlZvoNm4yY"
       short-id: "abcd1234"
-  - name: "🇫🇮 [BL] Сервер 10"
-    type: vless
-    server: kx7.pythonmakemigreat.wiki
-    port: 8443
-    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
-    network: "xhttp"
-    servername: "cdn.study.golangwikito.cfd"
-    client-fingerprint: "ios"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
-      short-id: "40a4b9403abe554c"
-    xhttp-opts:
-      path: "/"
-      mode: "packet-up"
-  - name: "🇫🇮 [BL] Сервер 11"
+  - name: "🇫🇮 [BL] Сервер 8"
     type: vless
     server: fl01.oasisv.su
     port: 443
@@ -150,7 +106,7 @@ proxies:
     reality-opts:
       public-key: "mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs"
       short-id: "e632bdae512b4ccc"
-  - name: "🇫🇮 [BL] Сервер 12"
+  - name: "🇫🇮 [BL] Сервер 9"
     type: vless
     server: 138.124.244.76
     port: 443
@@ -164,7 +120,7 @@ proxies:
     reality-opts:
       public-key: "mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs"
       short-id: "e632bdae512b4ccc"
-  - name: "🇫🇮 [BL] Сервер 13"
+  - name: "🇫🇮 [BL] Сервер 10"
     type: vless
     server: 144.31.129.48
     port: 443
@@ -178,7 +134,7 @@ proxies:
     reality-opts:
       public-key: "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE"
       short-id: "e5853a24e1dcb789"
-  - name: "🇫🇮 [BL] Сервер 14"
+  - name: "🇫🇮 [BL] Сервер 11"
     type: vless
     server: 196.196.203.58
     port: 443
@@ -191,7 +147,7 @@ proxies:
     xhttp-opts:
       path: "/"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 15"
+  - name: "🇫🇮 [BL] Сервер 12"
     type: vless
     server: 109.66.98.89
     port: 443
@@ -205,7 +161,35 @@ proxies:
     reality-opts:
       public-key: "pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs"
       short-id: "e4df9a46ae4246b7"
-  - name: "🇫🇮 [BL] Сервер 16"
+  - name: "🇫🇮 [BL] Сервер 13"
+    type: vless
+    server: f0d6a8t.fi11.hopnode.icu
+    port: 443
+    uuid: "e21179eb-07f0-4ca9-85ad-85abb02f5275"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "f0d6a8t.fi11.hopnode.icu"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs"
+      short-id: "e4df9a46ae4246b7"
+  - name: "🇫🇮 [BL] Сервер 14"
+    type: vless
+    server: 31.76.30.224
+    port: 8010
+    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
+    network: "xhttp"
+    servername: "fi1.detectivegame.world"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/xh"
+      host: "fi1.detectivegame.world"
+      mode: "auto"
+  - name: "🇫🇮 [BL] Сервер 15"
     type: vless
     server: 77.83.247.149
     port: 443
@@ -218,34 +202,21 @@ proxies:
     reality-opts:
       public-key: "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA"
       short-id: "1b430b2d"
-  - name: "🇫🇮 [BL] Сервер 17"
+  - name: "🇫🇮 [BL] Сервер 16"
     type: vless
-    server: 31.76.30.224
+    server: 31.76.30.253
     port: 8010
     uuid: "43875cea-4940-4e9c-8362-b3858171968f"
     network: "xhttp"
-    servername: "fi1.detectivegame.world"
-    client-fingerprint: "chrome"
+    servername: "fi2.detectivegame.world"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     xhttp-opts:
       path: "/xh"
-      host: "fi1.detectivegame.world"
+      host: "fi2.detectivegame.world"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 18"
-    type: vless
-    server: fi1.detectivegame.world
-    port: 8010
-    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
-    network: "xhttp"
-    servername: "fi1.detectivegame.world"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/xh"
-      host: "fi1.detectivegame.world"
-  - name: "🇫🇮 [BL] Сервер 19"
+  - name: "🇫🇮 [BL] Сервер 17"
     type: vless
     server: 31.76.19.245
     port: 24445
@@ -260,7 +231,7 @@ proxies:
     xhttp-opts:
       path: "/20bc1d07aa38"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 20"
+  - name: "🇫🇮 [BL] Сервер 18"
     type: vless
     server: zerovpnn.duckdns.org
     port: 24445
@@ -274,7 +245,7 @@ proxies:
       short-id: "5643afdd2793a08c"
     xhttp-opts:
       path: "/20bc1d07aa38"
-  - name: "🇫🇮 [BL] Сервер 21"
+  - name: "🇫🇮 [BL] Сервер 19"
     type: vless
     server: c53d64t.fi17.mirabelt.icu
     port: 443
@@ -287,9 +258,31 @@ proxies:
     reality-opts:
       public-key: "LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY"
       short-id: "af4f3fb56565d3cd"
-  - name: "🇫🇮 [BL] Сервер 22"
-    type: ss
-    server: 213.176.92.148
-    port: 40647
-    password: "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
-    cipher: "aes-256-gcm"
+  - name: "🇫🇮 [BL] Сервер 20"
+    type: vless
+    server: 48.102.8.126
+    port: 8443
+    uuid: "eb7bd084-cae5-4466-8045-8ea041e1fdf2"
+    network: "ws"
+    servername: "toys.mrfilter.cv"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "toys.mrfilter.cv"
+  - name: "🇫🇮 [BL] Сервер 21"
+    type: vless
+    server: 45.15.165.61
+    port: 443
+    uuid: "fab71197-5598-4a76-bbae-2fa987aee399"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "fi.nepulsed.org"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0"
+      short-id: "2d68a3ea032368b8"

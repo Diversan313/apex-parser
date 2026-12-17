@@ -1,6 +1,36 @@
 proxies:
   - name: "🇷🇺 [WL] Сервер 1"
     type: vless
+    server: 78.159.240.11
+    port: 445
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
+    network: "grpc"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA"
+    grpc-opts:
+      grpc-service-name: "grpc"
+      grpc-mode: "gun"
+  - name: "🇷🇺 [WL] Сервер 2"
+    type: vless
+    server: 78.159.246.83
+    port: 445
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
+    network: "grpc"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA"
+    grpc-opts:
+      grpc-service-name: "grpc"
+      grpc-mode: "gun"
+  - name: "🇷🇺 [WL] Сервер 3"
+    type: vless
     server: 185.86.145.118
     port: 2053
     uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
@@ -13,27 +43,42 @@ proxies:
       path: "/api/v2/events"
       headers:
         Host: "smallyak.com"
-  - name: "🇷🇺 [WL] Сервер 2"
+  - name: "🇷🇺 [WL] Сервер 4"
     type: vless
     server: smallyak.com
     port: 2053
     uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
     network: "ws"
     servername: "smallyak.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     ws-opts:
       path: "/api/v2/events"
       headers:
         Host: "smallyak.com"
-  - name: "🇷🇺 [WL] Сервер 3"
+  - name: "🇷🇺 [WL] Сервер 5"
+    type: vless
+    server: cdn.dobrotogether.fun
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    servername: "cdn.dobrotogether.fun"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
+  - name: "🇷🇺 [WL] Сервер 6"
     type: vless
     server: 31.76.65.68
     port: 443
     uuid: "378fe1ae-f8a3-4047-81fe-75df2225c707"
     network: "xhttp"
     servername: "us1.larp.k.vu"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
@@ -41,5 +86,4 @@ proxies:
       short-id: "3d42f7a26fea77de"
     xhttp-opts:
       path: "/7e6832bf8692178f8ac368a3"
-      host: "us1.larp.k.vu"
       mode: "auto"
