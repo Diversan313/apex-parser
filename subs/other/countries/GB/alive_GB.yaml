@@ -1,20 +1,6 @@
 proxies:
   - name: "🇬🇧 [WL] Сервер 1"
     type: vless
-    server: 188.68.220.238
-    port: 443
-    uuid: "188f83ee-2c07-410e-b4fa-186cd4e85c19"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "tea-notes.online"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do"
-      short-id: "9b4763fb945788d6"
-  - name: "🇬🇧 [WL] Сервер 2"
-    type: vless
     server: 50.7.192.100
     port: 443
     uuid: "8f8fff16-da19-4ad6-afe9-3d762806b15d"
@@ -27,7 +13,7 @@ proxies:
     reality-opts:
       public-key: "_3yUdYccu9XOJN0qBofCGJd8cx_2NPJaJs4cZSvwhnk"
       short-id: "938f1d68457893ec"
-  - name: "🇬🇧 [BL] Сервер 3"
+  - name: "🇬🇧 [BL] Сервер 2"
     type: vless
     server: 91.196.163.185
     port: 443
@@ -35,6 +21,20 @@ proxies:
     network: "ws"
     servername: "uk1.connectsuite.org"
     client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/cdn-cgi/ws"
+      headers:
+        Host: "uk1.connectsuite.org"
+  - name: "🇬🇧 [BL] Сервер 3"
+    type: vless
+    server: 194.147.173.117
+    port: 443
+    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
+    network: "ws"
+    servername: "uk1.connectsuite.org"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     ws-opts:
@@ -71,38 +71,66 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇬🇧 [BL] Сервер 6"
     type: vless
-    server: 195.72.166.251
-    port: 443
-    uuid: "64c05afc-ce81-4ba0-b697-afa04da1427e"
+    server: 87.82.61.106
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "www.lloydsbankinggroup.com"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇬🇧 [BL] Сервер 7"
+    type: vless
+    server: 87.83.1.25
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk"
-      short-id: "25349b36802f"
-  - name: "🇬🇧 [BL] Сервер 7"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇬🇧 [BL] Сервер 8"
+    type: vless
+    server: 38.114.120.48
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇬🇧 [BL] Сервер 9"
     type: vless
     server: 82.102.10.131
     port: 8445
     uuid: "c4d352a6-5430-4257-ab43-45444f210b78"
     network: "tcp"
     servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
       public-key: "y2AdR-AYETSqAS-tSKEBfKvOPBe_ZOXSvij9ui6TDgg"
       short-id: "3885dbc5bed9faae"
-  - name: "🇬🇧 [BL] Сервер 8"
+  - name: "🇬🇧 [BL] Сервер 10"
     type: hysteria2
     server: 50.7.192.100
     port: 443
     password: "8f8fff16-da19-4ad6-afe9-3d762806b15d"
     sni: "cdn.cloudapp.info"
-  - name: "🇬🇧 [BL] Сервер 9"
+  - name: "🇬🇧 [BL] Сервер 11"
     type: vless
     server: 149.115.110.252
     port: 443
@@ -116,17 +144,31 @@ proxies:
       path: "/"
       host: "mama1a.baklajann.ru"
       mode: "auto"
-  - name: "🇬🇧 [BL] Сервер 10"
+  - name: "🇬🇧 [BL] Сервер 12"
     type: vless
-    server: 87.83.1.25
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "raw"
+    server: 195.72.166.251
+    port: 443
+    uuid: "64c05afc-ce81-4ba0-b697-afa04da1427e"
+    network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
+    servername: "www.lloydsbankinggroup.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
+      public-key: "RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk"
+      short-id: "25349b36802f"
+  - name: "🇬🇧 [BL] Сервер 13"
+    type: vless
+    server: 138.124.249.238
+    port: 48207
+    uuid: "784c9548-434a-4412-979f-08f73f2c61c4"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "play.google.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "LNvsNMx13RnBPyP4xz1RObWPBQDlWwe0Sx80Znnw10Q"
+      short-id: "df31518c8c24f283"
