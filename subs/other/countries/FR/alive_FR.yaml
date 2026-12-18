@@ -1,20 +1,6 @@
 proxies:
   - name: "🇫🇷 [WL] Сервер 1"
     type: vless
-    server: 45.8.147.155
-    port: 443
-    uuid: "ea773469-7fe9-42fb-9373-a4587bcd29ed"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.asus.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA"
-      short-id: "66b0cc1f14a27ff9"
-  - name: "🇫🇷 [WL] Сервер 2"
-    type: vless
     server: 82.202.180.130
     port: 443
     uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
@@ -28,21 +14,24 @@ proxies:
       short-id: "316d0a3751f3122d"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇫🇷 [BL] Сервер 3"
+      grpc-mode: "gun"
+  - name: "🇫🇷 [WL] Сервер 2"
     type: vless
-    server: 145.223.68.58
+    server: api-05.maxcdn.lc
     port: 443
-    uuid: "edb50d20-2d3e-4c1e-8a75-a17168a89aa5"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
+    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
+    network: "grpc"
+    servername: "api-05.maxcdn.lc"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
-      short-id: "a44ff7d2e80213c2"
-  - name: "🇫🇷 [BL] Сервер 4"
+      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
+      short-id: "316d0a3751f3122d"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
+      grpc-mode: "gun"
+  - name: "🇫🇷 [BL] Сервер 3"
     type: vless
     server: 161.97.160.224
     port: 443
@@ -56,7 +45,7 @@ proxies:
     reality-opts:
       public-key: "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0"
       short-id: "e6"
-  - name: "🇫🇷 [BL] Сервер 5"
+  - name: "🇫🇷 [BL] Сервер 4"
     type: vless
     server: 77.92.157.140
     port: 443
@@ -70,7 +59,7 @@ proxies:
     reality-opts:
       public-key: "0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck"
       short-id: "69b5e8164bb0a4"
-  - name: "🇫🇷 [BL] Сервер 6"
+  - name: "🇫🇷 [BL] Сервер 5"
     type: vless
     server: 213.199.57.127
     port: 2087
@@ -83,6 +72,20 @@ proxies:
     reality-opts:
       public-key: "Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc"
       short-id: "42"
+  - name: "🇫🇷 [BL] Сервер 6"
+    type: vless
+    server: 189.74.117.34
+    port: 443
+    uuid: "018cf824-0dc2-4d93-90a4-9c1ae37004c0"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "seinegrid.top"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
   - name: "🇫🇷 [BL] Сервер 7"
     type: vless
     server: 85.208.69.43
@@ -90,6 +93,7 @@ proxies:
     uuid: "ce8faf30-b1d6-4a53-95a0-8520dc609db3"
     network: "xhttp"
     servername: "yandex.ru"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
@@ -97,7 +101,6 @@ proxies:
       short-id: "77"
     xhttp-opts:
       path: "/"
-      host: "SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray"
       mode: "auto"
   - name: "🇫🇷 [BL] Сервер 8"
     type: vless
@@ -142,33 +145,19 @@ proxies:
       short-id: "77da2204487a7e19"
   - name: "🇫🇷 [BL] Сервер 11"
     type: vless
-    server: 166.0.132.251
-    port: 443
-    uuid: "04bceda2-98aa-4de4-bdf5-868773e552bb"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "cdn.external.exit60.eclipsecore.is"
-    client-fingerprint: "ios"
+    server: 132.243.225.139
+    port: 8443
+    uuid: "091fe49f-a1bc-4e5f-8835-5ce7ac2d6727"
+    network: "xhttp"
+    servername: "newmama.baklajann.ru"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0"
-      short-id: "4d5f27a11c2c1247"
+    xhttp-opts:
+      path: "/"
+      host: "newmama.baklajann.ru"
+      mode: "auto"
   - name: "🇫🇷 [BL] Сервер 12"
-    type: vless
-    server: 167.17.64.176
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇫🇷 [BL] Сервер 13"
     type: vless
     server: 103.245.231.166
     port: 443
@@ -182,7 +171,50 @@ proxies:
       path: "/"
       host: "mama1455.baklajann.ru"
       mode: "auto"
+  - name: "🇫🇷 [BL] Сервер 13"
+    type: vless
+    server: 31.76.29.167
+    port: 443
+    uuid: "2be1ccaf-08f8-460f-9b9c-ce52edcdf0cc"
+    network: "ws"
+    servername: "lvi-sub.xyz"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/vpn-relay?token=ff200d031522b7bfb8aa63cdcc725178&pool=auto"
+      headers:
+        Host: "lvi-sub.xyz"
   - name: "🇫🇷 [BL] Сервер 14"
+    type: vless
+    server: 62.210.70.194
+    port: 37783
+    uuid: "a289c660-1b12-432b-a06c-c2ae469272b0"
+    network: "xhttp"
+    servername: "www.yahoo.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "tQeEamJmYVUUfjRLX7ETvMnPj4DrHzRhR5TI684oYgg"
+      short-id: "21569dd6"
+    xhttp-opts:
+      path: "/OCrp5Ajs"
+  - name: "🇫🇷 [BL] Сервер 15"
+    type: vless
+    server: 166.0.132.251
+    port: 443
+    uuid: "04bceda2-98aa-4de4-bdf5-868773e552bb"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cdn.external.exit60.eclipsecore.is"
+    client-fingerprint: "ios"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0"
+      short-id: "4d5f27a11c2c1247"
+  - name: "🇫🇷 [BL] Сервер 16"
     type: vless
     server: 132.243.173.80
     port: 8008
@@ -196,7 +228,7 @@ proxies:
       path: "/"
       host: "mama147.baklajann.ru"
       mode: "auto"
-  - name: "🇫🇷 [BL] Сервер 15"
+  - name: "🇫🇷 [BL] Сервер 17"
     type: vless
     server: 54.192.137.208
     port: 443
@@ -208,7 +240,7 @@ proxies:
     tls: true
     ws-opts:
       path: "/"
-  - name: "🇫🇷 [BL] Сервер 16"
+  - name: "🇫🇷 [BL] Сервер 18"
     type: vless
     server: 54.192.137.61
     port: 443
@@ -222,21 +254,7 @@ proxies:
       path: "/"
       headers:
         Host: "d14jyezfrcyf60.cloudfront.net"
-  - name: "🇫🇷 [BL] Сервер 17"
-    type: vless
-    server: 132.243.225.139
-    port: 8443
-    uuid: "091fe49f-a1bc-4e5f-8835-5ce7ac2d6727"
-    network: "xhttp"
-    servername: "newmama.baklajann.ru"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/"
-      host: "newmama.baklajann.ru"
-      mode: "auto"
-  - name: "🇫🇷 [BL] Сервер 18"
+  - name: "🇫🇷 [BL] Сервер 19"
     type: vless
     server: 149.245.214.232
     port: 2083
@@ -250,7 +268,7 @@ proxies:
       path: "/"
       host: "mama51.baklajann.ru"
       mode: "auto"
-  - name: "🇫🇷 [BL] Сервер 19"
+  - name: "🇫🇷 [BL] Сервер 20"
     type: vless
     server: 151.245.217.179
     port: 2087
@@ -264,7 +282,7 @@ proxies:
       path: "/"
       host: "mamafrance.baklajann.ru"
       mode: "auto"
-  - name: "🇫🇷 [BL] Сервер 20"
+  - name: "🇫🇷 [BL] Сервер 21"
     type: vless
     server: 62.210.24.143
     port: 32202
@@ -280,7 +298,7 @@ proxies:
       path: "/G3EEoH63"
       host: "www.amazon.com"
       mode: "auto"
-  - name: "🇫🇷 [BL] Сервер 21"
+  - name: "🇫🇷 [BL] Сервер 22"
     type: vless
     server: 62.210.91.10
     port: 23576
@@ -293,28 +311,33 @@ proxies:
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
-  - name: "🇫🇷 [BL] Сервер 22"
+  - name: "🇫🇷 [BL] Сервер 23"
     type: vless
-    server: 62.210.70.194
-    port: 37783
-    uuid: "a289c660-1b12-432b-a06c-c2ae469272b0"
-    network: "xhttp"
-    servername: "www.yahoo.com"
-    client-fingerprint: "firefox"
+    server: 62.210.91.2
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "fuck.rkn"
     udp: true
     tls: true
     reality-opts:
-      public-key: "tQeEamJmYVUUfjRLX7ETvMnPj4DrHzRhR5TI684oYgg"
-      short-id: "21569dd6"
-    xhttp-opts:
-      path: "/OCrp5Ajs"
-  - name: "🇫🇷 [BL] Сервер 23"
-    type: ss
-    server: 23.162.152.55
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
   - name: "🇫🇷 [BL] Сервер 24"
+    type: vless
+    server: 167.17.64.176
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇫🇷 [BL] Сервер 25"
     type: vmess
     server: 23.162.152.127
     port: 1270
