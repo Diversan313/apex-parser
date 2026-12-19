@@ -1,34 +1,33 @@
 proxies:
   - name: "🇷🇺 [WL] Сервер 1"
     type: vless
-    server: 46.243.234.230
+    server: 185.86.145.118
     port: 2053
     uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
     network: "ws"
-    servername: "burstwe.net"
+    servername: "smallyak.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     ws-opts:
       path: "/api/v2/events"
       headers:
-        Host: "burstwe.net"
+        Host: "smallyak.com"
   - name: "🇷🇺 [WL] Сервер 2"
     type: vless
-    server: warmgull.com
-    port: 2083
+    server: smallyak.com
+    port: 2053
     uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    network: "xhttp"
-    servername: "warmgull.com"
-    client-fingerprint: "firefox"
+    network: "ws"
+    servername: "smallyak.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    xhttp-opts:
-      path: "/api/v1/upload"
-      host: "warmgull.com"
-      mode: "auto"
+    ws-opts:
+      path: "/api/v2/events"
   - name: "🇷🇺 [WL] Сервер 3"
     type: vless
-    server: 46.243.232.100
+    server: warmgull.com
     port: 2083
     uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
     network: "xhttp"
@@ -47,35 +46,39 @@ proxies:
     uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
     network: "xhttp"
     servername: "warmgull.com"
+    client-fingerprint: "qq"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/api/v1/upload"
+      host: "warmgull.com"
+      mode: "auto"
+  - name: "🇷🇺 [WL] Сервер 5"
+    type: vless
+    server: 46.243.232.100
+    port: 2083
+    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
+    network: "xhttp"
+    servername: "warmgull.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     xhttp-opts:
       path: "/api/v1/upload"
-  - name: "🇷🇺 [WL] Сервер 5"
-    type: vless
-    server: 185.86.145.118
-    port: 2053
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    network: "ws"
-    servername: "smallyak.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/api/v2/events"
   - name: "🇷🇺 [WL] Сервер 6"
     type: vless
-    server: smallyak.com
+    server: 46.243.234.230
     port: 2053
     uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
     network: "ws"
-    servername: "smallyak.com"
-    client-fingerprint: "chrome"
+    servername: "burstwe.net"
+    client-fingerprint: "safari"
     udp: true
     tls: true
     ws-opts:
       path: "/api/v2/events"
+      headers:
+        Host: "burstwe.net"
   - name: "🇷🇺 [WL] Сервер 7"
     type: vless
     server: cdn.dobrotogether.fun
