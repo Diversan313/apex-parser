@@ -1,19 +1,5 @@
 proxies:
-  - name: "🇮🇳 [WL] Сервер 1"
-    type: vless
-    server: 188.72.112.1
-    port: 443
-    uuid: "2eb3f0d0-c59d-441d-8a62-566ed6367005"
-    network: "xhttp"
-    servername: "cdn-ya.hello-there.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/api/v4/media/session/poll-nl2"
-      host: "cdn-ya.hello-there.ru"
-      mode: "packet-up"
-  - name: "🇮🇳 [BL] Сервер 2"
+  - name: "🇮🇳 [BL] Сервер 1"
     type: vless
     server: 155.117.141.7
     port: 52014
@@ -27,6 +13,20 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇮🇳 [BL/CF] Сервер 2"
+    type: vless
+    server: 185.125.103.62
+    port: 8082
+    uuid: "20d44edd-fccd-4b52-926b-956b693c6aa3"
+    network: "ws"
+    servername: "3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev"
   - name: "🇮🇳 [BL] Сервер 3"
     type: vless
     server: 155.117.141.16
@@ -41,3 +41,15 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇮🇳 [BL] Сервер 4"
+    type: vless
+    server: in.smrtai.top
+    port: 443
+    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
+      short-id: "6bdc8320"
