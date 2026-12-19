@@ -1,6 +1,19 @@
 proxies:
   - name: "🇪🇪 [BL] Сервер 1"
     type: vless
+    server: 158.173.197.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇪🇪 [BL] Сервер 2"
+    type: vless
     server: 158.173.197.16
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
@@ -13,7 +26,7 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇪🇪 [BL] Сервер 2"
+  - name: "🇪🇪 [BL] Сервер 3"
     type: vless
     server: 196.198.111.197
     port: 8443
@@ -22,17 +35,6 @@ proxies:
     flow: "xtls-rprx-vision"
     servername: "6b128932-v4.cervantes.org.uk"
     client-fingerprint: "firefox"
-    udp: true
-    tls: true
-  - name: "🇪🇪 [BL] Сервер 3"
-    type: vless
-    server: 196.198.111.205
-    port: 8443
-    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "6b128932-v4.cervantes.org.uk"
-    client-fingerprint: "chrome"
     udp: true
     tls: true
   - name: "🇪🇪 [BL] Сервер 4"
@@ -52,31 +54,61 @@ proxies:
   - name: "🇪🇪 [BL] Сервер 5"
     type: vless
     server: 132.243.74.210
-    port: 8443
+    port: 4443
     uuid: "f3fc37d0-262c-4545-bfb6-89905405ed14"
-    network: "grpc"
+    network: "xhttp"
     servername: "www.wikipedia.org"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "sG8kektL5iCVVv6NjR22q3vR78YCuaUhCvKwzLyYBSE"
+      public-key: "q3pGzunXfarTYc0IX_rg6PsfrC5tVqTU7CELa2GnpwU"
       short-id: "8c2a1950542261ee"
-    grpc-opts:
-      grpc-service-name: "www_grpc"
-  - name: "🇪🇪 [BL] Сервер 6"
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+  - name: "🇪🇪 [BL/CF] Сервер 6"
     type: vless
-    server: 52d7a8x.ee2.dunmore.icu
-    port: 443
-    uuid: "58724194-8ef7-4930-9417-cca12f24dcd1"
+    server: ee-node.usel.pro
+    port: 9443
+    uuid: "946b94a9-0aad-4054-950d-f5033179698d"
     network: "xhttp"
-    servername: "52d7a8x.ee2.dunmore.icu"
+    servername: "online.leo-school.uk"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "SsfOLaNGkivJNyc7DsrZ4JPO9ncEnrMZj8ID8b8O-ng"
-      short-id: "cbe330de8068ee56"
+      public-key: "PFfhjDg-4jiO_H11eF1hprxDMR0CQj1vOoSS-DOKEAA"
+      short-id: "e36102d239fb42de"
     xhttp-opts:
-      path: "/553c8dfae104"
+      path: "/poll/"
+      host: "online.leo-school.uk"
       mode: "auto"
+  - name: "🇪🇪 [BL] Сервер 7"
+    type: vless
+    server: e04d99t.ee2.dunmore.icu
+    port: 443
+    uuid: "58724194-8ef7-4930-9417-cca12f24dcd1"
+    network: "tcp"
+    servername: "e04d99t.ee2.dunmore.icu"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "kqvuwZ1_sVO9Ga7XRcb6F04zDRX85JjHUdMTnDzr4CE"
+      short-id: "1d65d7fe60cb2933"
+  - name: "🇪🇪 [BL] Сервер 8"
+    type: vless
+    server: a108bdg.ee2.dunmore.icu
+    port: 443
+    uuid: "58724194-8ef7-4930-9417-cca12f24dcd1"
+    network: "grpc"
+    servername: "a108bdg.ee2.dunmore.icu"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "TUBQ4VuLQBuhY8ss67jXlduyqo8QC42mHyj6d690YXk"
+      short-id: "3f6b5f2ec2cba90e"
+    grpc-opts:
+      grpc-service-name: "28931f595cd0"
