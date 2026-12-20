@@ -11,8 +11,6 @@ proxies:
     tls: true
     ws-opts:
       path: "/api/v2/events"
-      headers:
-        Host: "smallyak.com"
   - name: "🇷🇺 [WL] Сервер 2"
     type: vless
     server: smallyak.com
@@ -27,32 +25,32 @@ proxies:
       path: "/api/v2/events"
   - name: "🇷🇺 [WL] Сервер 3"
     type: vless
+    server: 185.86.145.39
+    port: 24994
+    uuid: "e27ae355-8d9d-4618-bfd8-d34ca8d74c2a"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "r39m.static-s3.org"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "0fa6N1YVdXf-OfVbYKVcTVSqMjMr0LL9CtUPCdWh40o"
+      short-id: "879f5c874a7b7fba"
+  - name: "🇷🇺 [WL] Сервер 4"
+    type: vless
     server: 159.194.229.179
     port: 443
     uuid: "110bbb92-bdb1-4970-8989-7b2c6e5a1762"
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "static.rutube.ru"
-    client-fingerprint: "qq"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
       public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
       short-id: "00000000"
-  - name: "🇷🇺 [WL] Сервер 4"
-    type: vless
-    server: cdn.dobrotogether.fun
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "ws"
-    servername: "cdn.dobrotogether.fun"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.dobrotogether.fun"
   - name: "🇷🇺 [WL] Сервер 5"
     type: vless
     server: cdn.playremote.stream
@@ -86,7 +84,7 @@ proxies:
     server: 186.246.28.49
     port: 3746
     uuid: "31d645f1-1bda-455e-9d2d-28ab94ab2972"
-    network: "tcp"
+    network: "raw"
     flow: "xtls-rprx-vision"
     servername: "r1.vertexcdn.top"
     client-fingerprint: "edge"
