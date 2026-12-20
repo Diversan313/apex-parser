@@ -25,22 +25,9 @@ proxies:
     tls: true
     ws-opts:
       path: "/api/v2/events"
+      headers:
+        Host: "smallyak.com"
   - name: "🇷🇺 [WL] Сервер 3"
-    type: vless
-    server: 185.229.9.238
-    port: 49006
-    uuid: "aae9008c-fb9d-4c1a-8985-5137858c3a83"
-    network: "grpc"
-    servername: "delpress.ru"
-    client-fingerprint: "ios"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "tD3dhZINjMyxfhYsgxIUw8WfiAxO-ue2Kn0fPXNjVy0"
-    grpc-opts:
-      grpc-service-name: "delivery.v1.Stream"
-      grpc-mode: "gun"
-  - name: "🇷🇺 [WL] Сервер 4"
     type: vless
     server: cdn.playremote.stream
     port: 443
@@ -54,6 +41,20 @@ proxies:
       path: "/session-ws"
       headers:
         Host: "cdn.playremote.stream"
+  - name: "🇷🇺 [WL] Сервер 4"
+    type: vless
+    server: cdn.dobrotogether.fun
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    servername: "cdn.dobrotogether.fun"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
   - name: "🇷🇺 [WL] Сервер 5"
     type: vless
     server: 31.76.65.68
@@ -70,3 +71,17 @@ proxies:
     xhttp-opts:
       path: "/7e6832bf8692178f8ac368a3"
       mode: "auto"
+  - name: "🇷🇺 [WL] Сервер 6"
+    type: vless
+    server: 82.147.74.6
+    port: 443
+    uuid: "126e2c5f-20ab-4d85-8255-0dc90a39a08d"
+    network: "xhttp"
+    servername: "cdn-3.musicboss.eu"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/api/media/8f2945f2e3ff"
+      host: "cdn-3.musicboss.eu"
+      mode: "packet-up"
