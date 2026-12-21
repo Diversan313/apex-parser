@@ -15,20 +15,6 @@ proxies:
         Host: "smallyak.com"
   - name: "🇷🇺 [WL] Сервер 2"
     type: vless
-    server: smallyak.com
-    port: 2053
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    network: "ws"
-    servername: "smallyak.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "smallyak.com"
-  - name: "🇷🇺 [WL] Сервер 3"
-    type: vless
     server: 95.129.236.212
     port: 443
     uuid: "24956f30-28e2-4f66-8969-0dbfe2a3db6d"
@@ -39,6 +25,20 @@ proxies:
     tls: true
     ws-opts:
       path: "/api/v4/media/session"
+  - name: "🇷🇺 [WL] Сервер 3"
+    type: vless
+    server: 5.188.224.193
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇷🇺 [WL] Сервер 4"
     type: vless
     server: cdn.playremote.stream
@@ -54,20 +54,6 @@ proxies:
       headers:
         Host: "cdn.playremote.stream"
   - name: "🇷🇺 [WL] Сервер 5"
-    type: vless
-    server: cdn.dobrotogether.fun
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "ws"
-    servername: "cdn.dobrotogether.fun"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.dobrotogether.fun"
-  - name: "🇷🇺 [WL] Сервер 6"
     type: vless
     server: 31.76.65.68
     port: 443
