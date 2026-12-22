@@ -1,6 +1,20 @@
 proxies:
   - name: "🇫🇮 [WL] Сервер 1"
     type: vless
+    server: trx.tools
+    port: 443
+    uuid: "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497"
+    network: "ws"
+    servername: "trx.tools"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/api/v2/partner-ddg/"
+      headers:
+        Host: "s677777.autokupol.ru"
+  - name: "🇫🇮 [WL] Сервер 2"
+    type: vless
     server: r9.pythonmakemigreat.wiki
     port: 8443
     uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
@@ -14,7 +28,7 @@ proxies:
     xhttp-opts:
       path: "/"
       mode: "packet-up"
-  - name: "🇫🇮 [WL] Сервер 2"
+  - name: "🇫🇮 [WL] Сервер 3"
     type: vless
     server: 194.156.118.160
     port: 8443
@@ -29,20 +43,19 @@ proxies:
     xhttp-opts:
       path: "/"
       mode: "packet-up"
-  - name: "🇫🇮 [WL] Сервер 3"
+  - name: "🇫🇮 [WL] Сервер 4"
     type: vless
-    server: 185.112.32.58
-    port: 9090
-    uuid: "b6f2f614-c456-489d-9560-c58f0e2c07cb"
-    network: "tcp"
-    servername: "www.jetbrains.com"
-    client-fingerprint: "firefox"
+    server: 147.45.212.189
+    port: 9455
+    uuid: "3288a4f9-8343-45e5-aeef-8f1b56d1fe8f"
+    network: "grpc"
+    servername: "cdnapi.dotameridian.com"
+    client-fingerprint: "edge"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "KcG0J5yvtAz1PesJQhEEOYvwXTByLW3eYDUdNbEgC2k"
-      short-id: "6479e7998e395eb9"
-  - name: "🇫🇮 [BL] Сервер 4"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇫🇮 [BL] Сервер 5"
     type: vless
     server: 31.76.19.245
     port: 24445
@@ -58,7 +71,7 @@ proxies:
     xhttp-opts:
       path: "/20bc1d07aa38"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 5"
+  - name: "🇫🇮 [BL] Сервер 6"
     type: vless
     server: zerovpnn.duckdns.org
     port: 24445
@@ -72,7 +85,7 @@ proxies:
       short-id: "5643afdd2793a08c"
     xhttp-opts:
       path: "/20bc1d07aa38"
-  - name: "🇫🇮 [BL] Сервер 6"
+  - name: "🇫🇮 [BL] Сервер 7"
     type: vless
     server: 107.149.35.16
     port: 52014
@@ -80,25 +93,11 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇫🇮 [BL] Сервер 7"
-    type: vless
-    server: 45.38.143.210
-    port: 30584
-    uuid: "cebc5f19-18d9-48e6-9029-fb4b04caf393"
-    network: "tcp"
-    servername: "m.vk.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y"
-      short-id: "67ece882d65d0f1a"
   - name: "🇫🇮 [BL] Сервер 8"
     type: vless
     server: 31.76.30.224
@@ -126,8 +125,20 @@ proxies:
     xhttp-opts:
       path: "/xh"
       host: "fi1.detectivegame.world"
-      mode: "auto"
   - name: "🇫🇮 [BL] Сервер 10"
+    type: vless
+    server: 196.196.203.58
+    port: 443
+    uuid: "6ce3e17c-4be9-4932-8941-78c72fc6061a"
+    network: "xhttp"
+    servername: "6ce3e17c.adhara.sarl"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+  - name: "🇫🇮 [BL] Сервер 11"
     type: vless
     server: 87.121.89.165
     port: 443
@@ -141,7 +152,7 @@ proxies:
     reality-opts:
       public-key: "eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY"
       short-id: "fa6ca0ce38e58033"
-  - name: "🇫🇮 [BL] Сервер 11"
+  - name: "🇫🇮 [BL] Сервер 12"
     type: vless
     server: 31.76.30.253
     port: 8010
@@ -155,46 +166,21 @@ proxies:
       path: "/xh"
       host: "fi2.detectivegame.world"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 12"
+  - name: "🇫🇮 [BL/CF] Сервер 13"
     type: vless
-    server: 79.182.72.118
-    port: 443
-    uuid: "5a193882-3672-41cc-aef9-bb69bf6fa353"
-    network: "tcp"
-    servername: "52ca57t.fi25.corvelin.icu"
+    server: 84.22.150.39
+    port: 7443
+    uuid: "9d5cbb90-876b-448d-9874-27ab35bae6e7"
+    network: "ws"
+    servername: "woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "5hszw5Zq3YTt9rTkwP-5Qar08BHJvxukV_GwcgxLJm4"
-      short-id: "145200d3c7a89bb8"
-  - name: "🇫🇮 [BL] Сервер 13"
-    type: vless
-    server: 196.196.203.58
-    port: 443
-    uuid: "a7db48c8-f072-4dac-ac17-32eb6f04d11d"
-    network: "xhttp"
-    servername: "a7db48c8.adhara.sarl"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    xhttp-opts:
+    ws-opts:
       path: "/"
+      headers:
+        Host: "woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev"
   - name: "🇫🇮 [BL] Сервер 14"
-    type: vless
-    server: 177.202.69.225
-    port: 443
-    uuid: "01cc1d60-a71f-448f-a460-95106d6df8e8"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "wyeu.pashalloh.org"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "0Qc9ljCKpCmChVy5zlCiaXPeegD3N1Gfr6tQ3-cBCng"
-      short-id: "da4d87fa"
-  - name: "🇫🇮 [BL] Сервер 15"
     type: vless
     server: 193.233.23.187
     port: 4443
@@ -210,7 +196,7 @@ proxies:
     xhttp-opts:
       path: "/"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 16"
+  - name: "🇫🇮 [BL] Сервер 15"
     type: vless
     server: 77.83.247.149
     port: 443
@@ -224,7 +210,7 @@ proxies:
     reality-opts:
       public-key: "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA"
       short-id: "1b430b2d"
-  - name: "🇫🇮 [BL] Сервер 17"
+  - name: "🇫🇮 [BL] Сервер 16"
     type: vless
     server: 213.176.95.221
     port: 443
@@ -238,7 +224,7 @@ proxies:
       path: "/v3rbuify.yinte.ir.shop.com?ed=2560"
       host: "shelbycdn.mahsoftstore.ir."
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 18"
+  - name: "🇫🇮 [BL] Сервер 17"
     type: vless
     server: 187.55.160.118
     port: 443
@@ -251,7 +237,7 @@ proxies:
     grpc-opts:
       grpc-service-name: "c8x3crmft37rre36"
       grpc-mode: "gun"
-  - name: "🇫🇮 [BL] Сервер 19"
+  - name: "🇫🇮 [BL] Сервер 18"
     type: vless
     server: 204.168.183.164
     port: 443
@@ -262,6 +248,18 @@ proxies:
     client-fingerprint: "firefox"
     udp: true
     tls: true
+  - name: "🇫🇮 [BL] Сервер 19"
+    type: vless
+    server: 187.55.160.57
+    port: 443
+    uuid: "a29ca7fc-725e-4210-b933-526a211e57bd"
+    network: "grpc"
+    servername: "dune-vale.cdn.cachefleet.com"
+    client-fingerprint: "qq"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "yjeyys0xs3d98qcd"
   - name: "🇫🇮 [BL] Сервер 20"
     type: vless
     server: 46.62.159.153
