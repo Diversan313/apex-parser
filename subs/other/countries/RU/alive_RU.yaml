@@ -29,20 +29,6 @@ proxies:
         Host: "smallyak.com"
   - name: "🇷🇺 [WL] Сервер 3"
     type: vless
-    server: 79.174.92.101
-    port: 443
-    uuid: "385be406-5896-48fc-ad87-9db8da9a0e71"
-    network: "xhttp"
-    servername: "wh.ducksapi.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/stream"
-      host: "wh.ducksapi.com"
-      mode: "stream-one"
-  - name: "🇷🇺 [WL] Сервер 4"
-    type: vless
     server: 95.129.236.212
     port: 443
     uuid: "24956f30-28e2-4f66-8969-0dbfe2a3db6d"
@@ -53,6 +39,19 @@ proxies:
     tls: true
     ws-opts:
       path: "/api/v4/media/session"
+  - name: "🇷🇺 [WL] Сервер 4"
+    type: vless
+    server: 176.108.249.160
+    port: 9443
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "io.ozone.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4"
   - name: "🇷🇺 [WL] Сервер 5"
     type: vless
     server: 159.194.229.179
@@ -69,45 +68,33 @@ proxies:
       short-id: "00000000"
   - name: "🇷🇺 [WL] Сервер 6"
     type: vless
-    server: 5.188.224.193
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇷🇺 [WL] Сервер 7"
-    type: vless
-    server: 176.108.249.160
-    port: 9443
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "io.ozone.ru"
+    server: cdn.dobrotogether.fun
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    servername: "cdn.dobrotogether.fun"
     client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4"
-  - name: "🇷🇺 [WL] Сервер 8"
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
+  - name: "🇷🇺 [WL] Сервер 7"
     type: vless
-    server: russia-tcp.h1.vpnprime.ru
+    server: cdn.playremote.stream
     port: 443
-    uuid: "70dbe40d-1974-49ab-a293-cf6063298321"
-    network: "tcp"
-    servername: "90ac46t.msk1.safetunn.shop"
-    client-fingerprint: "firefox"
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    servername: "cdn.playremote.stream"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24"
-      short-id: "ec25ece1e3a2ca63"
-  - name: "🇷🇺 [WL] Сервер 9"
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
+  - name: "🇷🇺 [WL] Сервер 8"
     type: vless
     server: 9a7c6ct.msk5.hopnode.icu
     port: 443
@@ -121,7 +108,7 @@ proxies:
     reality-opts:
       public-key: "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4"
       short-id: "2c88f347d4db6b6c"
-  - name: "🇷🇺 [WL] Сервер 10"
+  - name: "🇷🇺 [WL] Сервер 9"
     type: vless
     server: 3ac64dg.msk5.hopnode.icu
     port: 443
@@ -135,7 +122,7 @@ proxies:
       short-id: "36042356472229fd"
     grpc-opts:
       grpc-service-name: "df15f9ab7ee1"
-  - name: "🇷🇺 [WL] Сервер 11"
+  - name: "🇷🇺 [WL] Сервер 10"
     type: vless
     server: 31.76.65.68
     port: 443
@@ -151,3 +138,31 @@ proxies:
     xhttp-opts:
       path: "/7e6832bf8692178f8ac368a3"
       mode: "auto"
+  - name: "🇷🇺 [WL] Сервер 11"
+    type: vless
+    server: s6.yastatic.sbs
+    port: 443
+    uuid: "80bed87c-a7bb-402f-a278-79b656ef42d2"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "s6.yastatic.sbs"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "x4zdsxwfI9DpYK90CIBLJCr1EL3dOOPioZG1leNpEU8"
+      short-id: "3e509156dbc29b82"
+  - name: "🇷🇺 [WL] Сервер 12"
+    type: vless
+    server: 92.243.66.100
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    network: "grpc"
+    servername: "3ac64dg.msk5.hopnode.icu"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0"
+      short-id: "36042356472229fd"
+    grpc-opts:
+      grpc-service-name: "df15f9ab7ee1"
