@@ -29,20 +29,6 @@ proxies:
         Host: "smallyak.com"
   - name: "🇷🇺 [WL] Сервер 3"
     type: vless
-    server: 79.174.92.101
-    port: 443
-    uuid: "385be406-5896-48fc-ad87-9db8da9a0e71"
-    network: "xhttp"
-    servername: "wh.ducksapi.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/stream"
-      host: "wh.ducksapi.com"
-      mode: "stream-one"
-  - name: "🇷🇺 [WL] Сервер 4"
-    type: vless
     server: 95.129.236.212
     port: 443
     uuid: "24956f30-28e2-4f66-8969-0dbfe2a3db6d"
@@ -53,6 +39,20 @@ proxies:
     tls: true
     ws-opts:
       path: "/api/v4/media/session"
+  - name: "🇷🇺 [WL] Сервер 4"
+    type: vless
+    server: cdn.playremote.stream
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    servername: "cdn.playremote.stream"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
   - name: "🇷🇺 [WL] Сервер 5"
     type: vless
     server: cdn.dobrotogether.fun
@@ -67,31 +67,3 @@ proxies:
       path: "/session-ws"
       headers:
         Host: "cdn.dobrotogether.fun"
-  - name: "🇷🇺 [WL] Сервер 6"
-    type: vless
-    server: cdn.playremote.stream
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "ws"
-    servername: "cdn.playremote.stream"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.playremote.stream"
-  - name: "🇷🇺 [WL] Сервер 7"
-    type: vless
-    server: 3ac64dg.msk5.hopnode.icu
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    network: "grpc"
-    servername: "3ac64dg.msk5.hopnode.icu"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0"
-      short-id: "36042356472229fd"
-    grpc-opts:
-      grpc-service-name: "df15f9ab7ee1"
