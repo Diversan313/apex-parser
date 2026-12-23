@@ -1,19 +1,32 @@
 proxies:
-  - name: "🇪🇪 [BL] Сервер 1"
+  - name: "🇪🇪 [WL] Сервер 1"
     type: vless
-    server: 158.173.197.7
+    server: 194.76.114.113
+    port: 443
+    uuid: "3d8af47d-1bf7-4dec-89ee-f6e44b40dc90"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ee01.importmsk.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JRvrwtcTPe6IJPg6GYCxLl2wefVHByD6fd_jZod8jk8"
+      short-id: "f015891af294adaf"
+  - name: "🇪🇪 [BL] Сервер 2"
+    type: vless
+    server: 158.173.197.16
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "raw"
+    network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇪🇪 [BL] Сервер 2"
+  - name: "🇪🇪 [BL] Сервер 3"
     type: vless
     server: 4d4f0et.ee5.tidalnest.shop
     port: 443
@@ -26,50 +39,35 @@ proxies:
     reality-opts:
       public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
       short-id: "e8295d03424ff37a"
-  - name: "🇪🇪 [BL] Сервер 3"
-    type: vless
-    server: nlne57.skiki.pro
-    port: 2443
-    uuid: "c08b5740-a41e-443e-b01e-03546fa3778e"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "esta2.skiki.pro"
-    client-fingerprint: "edge"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q"
-      short-id: "9fc3bd7cfb5bf8ff"
   - name: "🇪🇪 [BL] Сервер 4"
     type: vless
-    server: 652d3et.ee5.h1clayd.shop
-    port: 443
-    uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "652d3et.ee5.h1clayd.shop"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk"
-      short-id: "4d74686c4207cc92"
-  - name: "🇪🇪 [BL] Сервер 5"
-    type: vless
     server: 132.243.74.210
-    port: 4443
+    port: 8443
     uuid: "f3fc37d0-262c-4545-bfb6-89905405ed14"
-    network: "xhttp"
+    network: "grpc"
     servername: "www.wikipedia.org"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "q3pGzunXfarTYc0IX_rg6PsfrC5tVqTU7CELa2GnpwU"
+      public-key: "sG8kektL5iCVVv6NjR22q3vR78YCuaUhCvKwzLyYBSE"
       short-id: "8c2a1950542261ee"
-    xhttp-opts:
-      path: "/"
-      mode: "auto"
+    grpc-opts:
+      grpc-service-name: "www_grpc"
+  - name: "🇪🇪 [BL] Сервер 5"
+    type: vless
+    server: 31.76.70.178
+    port: 2087
+    uuid: "57cff287-4bea-4f27-8438-816fcce8ab97"
+    network: "grpc"
+    servername: "cctv.cloud-accel.uk"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "qGIoVzOYzLOi9XCe7w4Gt7STiY8YmUOL4e17OWP6x1Y"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
   - name: "🇪🇪 [BL] Сервер 6"
     type: vless
     server: 185.88.37.245
@@ -85,8 +83,32 @@ proxies:
       public-key: "JiX1_vNPXBc5Vq7_njHQ_CndmBz0QGdEkNHjozDaJwA"
       short-id: "543d0cfabaa7"
   - name: "🇪🇪 [BL] Сервер 7"
+    type: vless
+    server: nlne57.skiki.pro
+    port: 2443
+    uuid: "c08b5740-a41e-443e-b01e-03546fa3778e"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "esta2.skiki.pro"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q"
+      short-id: "9fc3bd7cfb5bf8ff"
+  - name: "🇪🇪 [BL] Сервер 8"
     type: ss
     server: 158.173.197.18
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
+  - name: "🇪🇪 [BL] Сервер 9"
+    type: vmess
+    server: 158.173.197.15
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "xmfhlpy.com"
+    tls: true
