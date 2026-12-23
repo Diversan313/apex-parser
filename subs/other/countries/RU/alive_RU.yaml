@@ -15,18 +15,18 @@ proxies:
         Host: "smallyak.com"
   - name: "🇷🇺 [WL] Сервер 2"
     type: vless
-    server: smallyak.com
-    port: 2053
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    network: "ws"
-    servername: "smallyak.com"
+    server: 188.72.112.1
+    port: 443
+    uuid: "36ba577e-3d9b-4c32-b2fe-59b1d99299bf"
+    network: "xhttp"
+    servername: "st2.ourcdn.space"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "smallyak.com"
+    xhttp-opts:
+      path: "/media/hls/segm/ru/native.m3u8/"
+      host: "st2.ourcdn.space"
+      mode: "packet-up"
   - name: "🇷🇺 [WL] Сервер 3"
     type: vless
     server: 159.194.229.179
@@ -35,13 +35,24 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "static.rutube.ru"
-    client-fingerprint: "chrome"
+    client-fingerprint: "qq"
     udp: true
     tls: true
     reality-opts:
       public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
       short-id: "00000000"
   - name: "🇷🇺 [WL] Сервер 4"
+    type: vless
+    server: 168.113.187.116
+    port: 443
+    uuid: "ecf65acd-ea72-0002-be5f-cd23afb2722f"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "files.vpvi.store"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+  - name: "🇷🇺 [WL] Сервер 5"
     type: vless
     server: cdn.dobrotogether.fun
     port: 443
@@ -55,7 +66,7 @@ proxies:
       path: "/session-ws"
       headers:
         Host: "cdn.dobrotogether.fun"
-  - name: "🇷🇺 [WL] Сервер 5"
+  - name: "🇷🇺 [WL] Сервер 6"
     type: vless
     server: cdn.playremote.stream
     port: 443
@@ -69,14 +80,31 @@ proxies:
       path: "/session-ws"
       headers:
         Host: "cdn.playremote.stream"
-  - name: "🇷🇺 [WL] Сервер 6"
+  - name: "🇷🇺 [WL] Сервер 7"
+    type: vless
+    server: 45.130.42.227
+    port: 443
+    uuid: "78e25a31-0697-45e6-b617-c75c0f739162"
+    network: "xhttp"
+    servername: "gta6streams.online"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "J8WKDVkTqNxKRXnXHSqUcTFXdM16lYqp1oRuzge96yQ"
+      short-id: "fdb93de741be710e"
+    xhttp-opts:
+      path: "/6ceb7a618276/b3217081"
+      host: "gta6streams.online"
+      mode: "auto"
+  - name: "🇷🇺 [WL] Сервер 8"
     type: vless
     server: 185.23.34.54
     port: 443
     uuid: "53ac7889-4955-4e90-bbb8-b3bc9b85c831"
     network: "xhttp"
     servername: "gta6api.space"
-    client-fingerprint: "ios"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
@@ -86,7 +114,7 @@ proxies:
       path: "/e1dc3e8fde20/8b8a72da"
       host: "gta6api.space"
       mode: "auto"
-  - name: "🇷🇺 [WL] Сервер 7"
+  - name: "🇷🇺 [WL] Сервер 9"
     type: vless
     server: 31.129.111.234
     port: 443
@@ -103,33 +131,6 @@ proxies:
       path: "/e1dc3e8fde20/8b8a72da"
       host: "gta6api.space"
       mode: "auto"
-  - name: "🇷🇺 [WL] Сервер 8"
-    type: vless
-    server: app-ss-3.worlds-aii-agents.com
-    port: 443
-    uuid: "2c6a3a26-6971-4011-8f09-3caa3338d775"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "assets-ss-3.worlds-aii-agents.com"
-    client-fingerprint: "randomized"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "LhKS3mPfUMgwP5xsYtZ_zTkVkHZ590R4z0Mp1_T6X1E"
-      short-id: "0a18b647265ec2ed"
-  - name: "🇷🇺 [WL] Сервер 9"
-    type: vless
-    server: 87.242.95.201
-    port: 443
-    uuid: "6c19128b-a928-4c18-a692-9f6d08c35c48"
-    network: "xhttp"
-    servername: "russ.centermass.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/media/playback/v1/SessionGateway"
-      mode: "packet-up"
   - name: "🇷🇺 [WL] Сервер 10"
     type: ss
     server: 136.234.73.17
@@ -138,21 +139,18 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
   - name: "🇷🇺 [WL] Сервер 11"
     type: vless
-    server: 109.69.16.33
+    server: 187.55.169.162
     port: 443
-    uuid: "3ca537a3-33d8-4c79-9a95-06f6744f9d39"
-    network: "xhttp"
-    servername: "gta6streams.online"
+    uuid: "eef43495-8a07-4858-a1d1-af82ab54bcdd"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "187.55.169.162"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "J8WKDVkTqNxKRXnXHSqUcTFXdM16lYqp1oRuzge96yQ"
-      short-id: "fdb93de741be710e"
-    xhttp-opts:
-      path: "/6ceb7a618276/b3217081"
-      host: "gta6streams.online"
-      mode: "auto"
+      public-key: "HX80ZWmaQY2-9ISbSSH1mZ4vFHyz65CJQB5psBIeyg4"
+      short-id: "2c06284a7c7c25e4"
   - name: "🇷🇺 [WL] Сервер 12"
     type: vless
     server: 31.76.65.68
