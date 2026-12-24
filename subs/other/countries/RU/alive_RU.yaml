@@ -1,11 +1,5 @@
 proxies:
   - name: "🇷🇺 [WL] Сервер 1"
-    type: hysteria2
-    server: 46.8.210.117
-    port: 18241
-    password: "40ee5fb3-dff2-42ae-9655-0928c3239ead"
-    sni: "work.sywl2live.us"
-  - name: "🇷🇺 [WL] Сервер 2"
     type: vless
     server: cdn.dobrotogether.fun
     port: 443
@@ -19,22 +13,33 @@ proxies:
       path: "/session-ws"
       headers:
         Host: "cdn.dobrotogether.fun"
+  - name: "🇷🇺 [WL] Сервер 2"
+    type: vless
+    server: cdn.playremote.stream
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    servername: "cdn.playremote.stream"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
   - name: "🇷🇺 [WL] Сервер 3"
     type: vless
-    server: 45.146.164.245
-    port: 19464
-    uuid: "c7e6ab00-89dd-48b5-acf0-759eb3ade519"
-    network: "xhttp"
-    servername: "45.146.164.245"
+    server: russia-tcp.h1.vpnprime.ru
+    port: 443
+    uuid: "70dbe40d-1974-49ab-a293-cf6063298321"
+    network: "tcp"
+    servername: "90ac46t.msk1.safetunn.shop"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "yTp9bUl9Y7NPqJWS8cLP4lhmvHw4XcILWQg9F0ZbBwE"
-      short-id: "c4e81a2b7d90f13e"
-    xhttp-opts:
-      path: "/vectra-xhttp-test"
-      mode: "auto"
+      public-key: "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24"
+      short-id: "ec25ece1e3a2ca63"
   - name: "🇷🇺 [WL] Сервер 4"
     type: vless
     server: 31.76.65.68
@@ -50,17 +55,3 @@ proxies:
       short-id: "3d42f7a26fea77de"
     xhttp-opts:
       path: "/7e6832bf8692178f8ac368a3"
-  - name: "🇷🇺 [WL] Сервер 5"
-    type: vless
-    server: 185.126.66.161
-    port: 8444
-    uuid: "559d806f-8143-441f-b785-ae61898ce88b"
-    network: "xhttp"
-    servername: "ru-237-g0n1.tunel-to-russia.site"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/xh"
-      host: "ru-237-g0n1.tunel-to-russia.site"
-      mode: "auto"
