@@ -15,16 +15,18 @@ proxies:
         Host: "smallyak.com"
   - name: "🇷🇺 [WL] Сервер 2"
     type: vless
-    server: 95.129.232.174
+    server: cdn.dobrotogether.fun
     port: 443
-    uuid: "07001ad2-85df-419a-8a3a-9b79aa8eb822"
+    uuid: "00000000-0000-0001-0000-000000000000"
     network: "ws"
-    servername: "static-qlzb.media.blog.systemd.stream"
-    client-fingerprint: "qq"
+    servername: "cdn.dobrotogether.fun"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     ws-opts:
-      path: "/stream/video/ffmpeg"
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
   - name: "🇷🇺 [WL] Сервер 3"
     type: hysteria2
     server: 46.8.210.117
@@ -46,8 +48,19 @@ proxies:
       public-key: "hWNzSn3W7aaGxEB9z0tN9HfHY1_CV4-7B89ko0Mk3RA"
       short-id: "5e503fd006482f60"
   - name: "🇷🇺 [WL] Сервер 5"
-    type: ss
-    server: 212.193.181.82
-    port: 1080
-    password: "Sw80Z1-LNWjbCJ58jMqUQ2wSRy51Qx7g"
-    cipher: "chacha20-ietf-poly1305"
+    type: vless
+    server: 31.76.65.68
+    port: 443
+    uuid: "378fe1ae-f8a3-4047-81fe-75df2225c707"
+    network: "xhttp"
+    servername: "us1.larp.k.vu"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "NHDnXXU9GZBYte7kjOQ5xxEUOHpWcKv2BDkhR9EDFws"
+      short-id: "3d42f7a26fea77de"
+    xhttp-opts:
+      path: "/7e6832bf8692178f8ac368a3"
+      host: "us1.larp.k.vu"
+      mode: "auto"
