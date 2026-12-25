@@ -1,7 +1,7 @@
 proxies:
   - name: "🇦🇹 [BL] Сервер 1"
     type: vless
-    server: 82.110.60.106
+    server: 82.110.60.25
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -14,11 +14,19 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇦🇹 [BL] Сервер 2"
-    type: hysteria2
-    server: 45.150.38.245
-    port: 443
-    password: "8d21b4ba-9f38-405b-9134-4fc80ca06990"
-    sni: "45.150.38.245"
+    type: vless
+    server: 82.110.60.106
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇦🇹 [BL] Сервер 3"
     type: vless
     server: 154.47.19.44
@@ -34,13 +42,13 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇦🇹 [BL] Сервер 4"
     type: vless
-    server: 82.110.60.97
+    server: 154.47.19.45
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "random"
     udp: true
     tls: true
     reality-opts:
@@ -48,13 +56,13 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇦🇹 [BL] Сервер 5"
     type: vless
-    server: 82.110.60.34
+    server: 82.110.60.97
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "random"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
