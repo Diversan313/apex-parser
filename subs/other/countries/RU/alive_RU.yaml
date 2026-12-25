@@ -1,27 +1,55 @@
 proxies:
   - name: "🇷🇺 [WL] Сервер 1"
+    type: vless
+    server: 91.215.42.128
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    servername: "cdn.dobrotogether.fun"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
+  - name: "🇷🇺 [WL] Сервер 2"
+    type: vless
+    server: cdn.dobrotogether.fun
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    servername: "cdn.dobrotogether.fun"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
+  - name: "🇷🇺 [WL] Сервер 3"
+    type: vless
+    server: cdn59455.xrent.cloud
+    port: 24994
+    uuid: "ee510335-6343-43c6-816b-1b2938ab318d"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ra12m.static-s3.org"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "D64vJKy2YKz-w3093r9wNmo328Bk71Ss8DgSJT2YwUQ"
+      short-id: "f65889eef586d32d"
+  - name: "🇷🇺 [WL] Сервер 4"
     type: ss
     server: rucr.zanity.net
     port: 41697
     password: "wVLeGJNfDXwqQflLCSryq2"
     cipher: "chacha20-ietf-poly1305"
-  - name: "🇷🇺 [WL] Сервер 2"
+  - name: "🇷🇺 [WL] Сервер 5"
     type: ss
     server: 31.77.143.194
     port: 41697
     password: "wVLeGJNfDXwqQflLCSryq2"
     cipher: "chacha20-ietf-poly1305"
-  - name: "🇷🇺 [WL] Сервер 3"
-    type: vless
-    server: 82.147.74.6
-    port: 443
-    uuid: "126e2c5f-20ab-4d85-8255-0dc90a39a08d"
-    network: "xhttp"
-    servername: "cdn-3.musicboss.eu"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/api/media/8f2945f2e3ff"
-      host: "cdn-3.musicboss.eu"
-      mode: "packet-up"
