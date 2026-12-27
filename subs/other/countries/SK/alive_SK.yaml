@@ -9,26 +9,28 @@ proxies:
     network: "tcp"
     servername: "xmfhlpy.com"
     tls: true
-  - name: "🇸🇰 [BL] Сервер 2"
-    type: vless
-    server: 178.83.150.16
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  - name: "🇸🇰 [WL] Сервер 2"
+    type: ss
+    server: 217.79.119.67
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+  - name: "🇸🇰 [WL] Сервер 3"
+    type: vmess
+    server: 217.79.119.67
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    cipher: "auto"
+    alterId: 0
     network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    udp: true
+    servername: "xmfhlpy.com"
     tls: true
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇸🇰 [BL] Сервер 3"
+  - name: "🇸🇰 [BL] Сервер 4"
     type: vless
     server: 13.143.190.29
-    port: 8443
-    uuid: "3825dcb0-bc7e-4c8a-832e-b6d74c98e219"
-    network: "grpc"
+    port: 4443
+    uuid: "9825355a-0ede-4a70-a85d-fbede272ff38"
+    network: "xhttp"
     servername: "pine-oa725.lockhit.tech"
     client-fingerprint: "firefox"
     udp: true
@@ -36,10 +38,10 @@ proxies:
     reality-opts:
       public-key: "MdpyPm-24ADlyQYLVVJxd1vyH8ntJzomSED2vRuUX3U"
       short-id: "50e4cc13"
-    grpc-opts:
-      grpc-service-name: "telemetry.v1.IngestService/StreamEvents"
-      grpc-mode: "gun"
-  - name: "🇸🇰 [BL] Сервер 4"
+    xhttp-opts:
+      path: "/api/v3/telemetry/batch"
+      mode: "auto"
+  - name: "🇸🇰 [BL] Сервер 5"
     type: vless
     server: 178.83.150.7
     port: 52014
@@ -48,6 +50,20 @@ proxies:
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
     client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇸🇰 [BL] Сервер 6"
+    type: vless
+    server: 178.83.150.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
     udp: true
     tls: true
     reality-opts:
