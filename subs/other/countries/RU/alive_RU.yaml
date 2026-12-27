@@ -1,18 +1,6 @@
 proxies:
   - name: "🇷🇺 [WL] Сервер 1"
     type: vless
-    server: 88.218.66.208
-    port: 443
-    uuid: "d86e6fda-e519-46ab-98eb-9ff9a9da5984"
-    network: "grpc"
-    servername: "juniper-willow.cdn.cachefleet.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "3s7f80c9431676f3"
-  - name: "🇷🇺 [WL] Сервер 2"
-    type: vless
     server: 91.215.42.128
     port: 443
     uuid: "00000000-0000-0001-0000-000000000000"
@@ -25,7 +13,7 @@ proxies:
       path: "/session-ws"
       headers:
         Host: "cdn.dobrotogether.fun"
-  - name: "🇷🇺 [WL] Сервер 3"
+  - name: "🇷🇺 [WL] Сервер 2"
     type: vless
     server: cdn.dobrotogether.fun
     port: 443
@@ -39,20 +27,31 @@ proxies:
       path: "/session-ws"
       headers:
         Host: "cdn.dobrotogether.fun"
-  - name: "🇷🇺 [WL] Сервер 4"
+  - name: "🇷🇺 [WL] Сервер 3"
     type: vless
-    server: cdn.playremote.stream
+    server: 168.113.187.116
     port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "ws"
-    servername: "cdn.playremote.stream"
-    client-fingerprint: "chrome"
+    uuid: "ecf65acd-ea72-0002-be5f-cd23afb2722f"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "files.vpvi.store"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.playremote.stream"
+  - name: "🇷🇺 [WL] Сервер 4"
+    type: vless
+    server: 72.56.11.183
+    port: 2066
+    uuid: "008a610f-71bd-4e5c-b5c8-a4ca39eca542"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "google.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg"
+      short-id: "1b2a3f"
   - name: "🇷🇺 [WL] Сервер 5"
     type: ss
     server: 136.176.124.9
@@ -61,13 +60,38 @@ proxies:
     cipher: "aes-256-gcm"
   - name: "🇷🇺 [WL] Сервер 6"
     type: vless
+    server: russia-tcp.h1.vpnprime.ru
+    port: 443
+    uuid: "70dbe40d-1974-49ab-a293-cf6063298321"
+    network: "tcp"
+    servername: "90ac46t.msk1.safetunn.shop"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24"
+      short-id: "ec25ece1e3a2ca63"
+  - name: "🇷🇺 [WL] Сервер 7"
+    type: vless
+    server: 94.228.173.228
+    port: 443
+    uuid: "70dbe40d-1974-49ab-a293-cf6063298321"
+    network: "tcp"
+    servername: "90ac46t.msk1.safetunn.shop"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24"
+      short-id: "ec25ece1e3a2ca63"
+  - name: "🇷🇺 [WL] Сервер 8"
+    type: vless
     server: 136.176.124.7
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
