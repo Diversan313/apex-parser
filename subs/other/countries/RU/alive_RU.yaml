@@ -31,6 +31,20 @@ proxies:
       grpc-mode: "gun"
   - name: "🇷🇺 [WL] Сервер 3"
     type: vless
+    server: cdn.playremote.stream
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    servername: "cdn.playremote.stream"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
+  - name: "🇷🇺 [WL] Сервер 4"
+    type: vless
     server: cdn.dobrotogether.fun
     port: 443
     uuid: "00000000-0000-0001-0000-000000000000"
@@ -43,7 +57,7 @@ proxies:
       path: "/session-ws"
       headers:
         Host: "cdn.dobrotogether.fun"
-  - name: "🇷🇺 [WL] Сервер 4"
+  - name: "🇷🇺 [WL] Сервер 5"
     type: vless
     server: 91.215.42.128
     port: 443
@@ -57,30 +71,27 @@ proxies:
       path: "/session-ws"
       headers:
         Host: "cdn.dobrotogether.fun"
-  - name: "🇷🇺 [WL] Сервер 5"
+  - name: "🇷🇺 [WL] Сервер 6"
+    type: vless
+    server: 62.84.125.155
+    port: 443
+    uuid: "8afc536a-c57e-4f40-939e-d4d9152ccf80"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ru1.yandexclient.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "K1oufaAXZRc6PIKWHD7dnyWLqy1-f_mO9uYZMjpsplw"
+      short-id: "19a372d99db3ba48"
+  - name: "🇷🇺 [WL] Сервер 7"
     type: ss
     server: 136.176.124.9
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇷🇺 [WL] Сервер 6"
-    type: vless
-    server: nlpoolgta6.cloud
-    port: 443
-    uuid: "095b6e01-7358-4704-b3fe-8602840d03fb"
-    network: "xhttp"
-    servername: "nlpoolgta6.cloud"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "xwLFhC4A5YkdJzjVItGcBm-X5o1qiL5QNwdEBMhPRgE"
-      short-id: "5d2271d2cf7032c7"
-    xhttp-opts:
-      path: "/3919c92668f8/d046490c"
-      host: "nlpoolgta6.cloud"
-      mode: "auto"
-  - name: "🇷🇺 [WL] Сервер 7"
+  - name: "🇷🇺 [WL] Сервер 8"
     type: vmess
     server: 136.176.124.8
     port: 1270
@@ -90,7 +101,20 @@ proxies:
     network: "tcp"
     servername: "xmfhlpy.com"
     tls: true
-  - name: "🇷🇺 [WL] Сервер 8"
+  - name: "🇷🇺 [WL] Сервер 9"
+    type: vless
+    server: 136.176.124.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇷🇺 [WL] Сервер 10"
     type: vless
     server: 213.108.23.101
     port: 12447
@@ -104,31 +128,33 @@ proxies:
     reality-opts:
       public-key: "y7tjUbVWwQc_5l2fqVnyKriQUMAmyP469otyTdwZZwk"
       short-id: "6a5f3a871530bc3f"
-  - name: "🇷🇺 [WL] Сервер 9"
+  - name: "🇷🇺 [WL] Сервер 11"
     type: vless
-    server: 82.147.74.6
+    server: 94.228.173.228
     port: 443
-    uuid: "126e2c5f-20ab-4d85-8255-0dc90a39a08d"
-    network: "xhttp"
-    servername: "cdn-3.musicboss.eu"
+    uuid: "70dbe40d-1974-49ab-a293-cf6063298321"
+    network: "tcp"
+    servername: "90ac46t.msk1.safetunn.shop"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    xhttp-opts:
-      path: "/api/media/8f2945f2e3ff"
-      host: "cdn-3.musicboss.eu"
-      mode: "packet-up"
-  - name: "🇷🇺 [WL] Сервер 10"
+    reality-opts:
+      public-key: "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24"
+      short-id: "ec25ece1e3a2ca63"
+  - name: "🇷🇺 [WL] Сервер 12"
     type: vless
-    server: 136.176.124.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
+    server: 185.142.99.18
+    port: 443
+    uuid: "bb544be2-276d-4b82-8a2a-a07dd811d8e6"
+    network: "xhttp"
+    servername: "nlpoolgta6.cloud"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
+      public-key: "xwLFhC4A5YkdJzjVItGcBm-X5o1qiL5QNwdEBMhPRgE"
+      short-id: "5d2271d2cf7032c7"
+    xhttp-opts:
+      path: "/3919c92668f8/d046490c"
+      host: "nlpoolgta6.cloud"
+      mode: "auto"
