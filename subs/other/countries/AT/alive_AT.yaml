@@ -1,37 +1,47 @@
 proxies:
-  - name: "🇦🇹 [BL] Сервер 1"
-    type: hysteria2
-    server: 45.150.38.245
-    port: 443
-    password: "25a90ecb-566c-4a3c-a5e2-c16b992cb374"
-    sni: "45.150.38.245"
-  - name: "🇦🇹 [BL] Сервер 2"
+  - name: "🇦🇹 [WL] Сервер 1"
     type: vless
-    server: 82.110.60.106
+    server: 46.243.233.231
+    port: 2096
+    uuid: "c248ffc3-783d-4fff-a5de-d151dc544e1f"
+    network: "grpc"
+    servername: "id.vk.com"
+    client-fingerprint: "safari"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+      grpc-mode: "gun"
+  - name: "🇦🇹 [WL] Сервер 2"
+    type: vless
+    server: 155.212.166.235
+    port: 2096
+    uuid: "c248ffc3-783d-4fff-a5de-d151dc544e1f"
+    network: "grpc"
+    servername: "id.vk.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+  - name: "🇦🇹 [BL] Сервер 3"
+    type: vless
+    server: 82.110.60.34
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "random"
     udp: true
     tls: true
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇦🇹 [BL] Сервер 3"
-    type: vless
-    server: 67.159.17.117
-    port: 443
-    uuid: "4be71a5d-e218-4eff-9c03-314744957519"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "at02.importmsk.org"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "j4KJG7Is1mnh0j3xMcIXojXPiVjgL5TMwBWc6QF2a0s"
   - name: "🇦🇹 [BL] Сервер 4"
     type: vless
     server: 67.159.17.57
@@ -58,9 +68,3 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇦🇹 [BL] Сервер 6"
-    type: ss
-    server: 152.53.1.57
-    port: 8388
-    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-    cipher: "chacha20-ietf-poly1305"
