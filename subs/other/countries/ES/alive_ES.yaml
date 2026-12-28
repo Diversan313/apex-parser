@@ -1,17 +1,6 @@
 proxies:
   - name: "🇪🇸 [WL] Сервер 1"
     type: vless
-    server: 5.42.106.78
-    port: 10443
-    uuid: "8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "mart.de-popular-cars.bar"
-    client-fingerprint: "qq"
-    udp: true
-    tls: true
-  - name: "🇪🇸 [WL] Сервер 2"
-    type: vless
     server: 185.236.25.18
     port: 443
     uuid: "4fdc12a9-b2d0-46ca-acb3-0d6fcfdd1625"
@@ -25,9 +14,20 @@ proxies:
       short-id: "15911a8bdcf11123"
     grpc-opts:
       grpc-service-name: "grpc"
+  - name: "🇪🇸 [WL] Сервер 2"
+    type: vless
+    server: 5.42.106.78
+    port: 10443
+    uuid: "8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "mart.de-popular-cars.bar"
+    client-fingerprint: "qq"
+    udp: true
+    tls: true
   - name: "🇪🇸 [BL] Сервер 3"
     type: vless
-    server: 151.247.78.34
+    server: 151.247.78.70
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -41,7 +41,7 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇪🇸 [BL] Сервер 4"
     type: vless
-    server: 151.247.78.52
+    server: 151.247.78.16
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -55,6 +55,20 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇪🇸 [BL] Сервер 5"
     type: vless
+    server: 80.174.120.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇪🇸 [BL] Сервер 6"
+    type: vless
     server: 151.247.78.25
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
@@ -67,30 +81,15 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇪🇸 [BL] Сервер 6"
-    type: vless
-    server: 2adcb5g.es2.marrowby.pics
-    port: 443
-    uuid: "d6eaeee8-a38b-496a-9db1-2108a9776597"
-    network: "grpc"
-    servername: "2adcb5g.es2.marrowby.pics"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "6Y08hVnZMA2PqqYqljVRDZGj_GsvL421NOQS_p82VVo"
-      short-id: "8141822e7b9af1b5"
-    grpc-opts:
-      grpc-service-name: "728b4f774705"
   - name: "🇪🇸 [BL] Сервер 7"
     type: vless
-    server: 80.174.120.16
+    server: 151.247.78.52
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "random"
     udp: true
     tls: true
     reality-opts:
@@ -104,7 +103,7 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "random"
     udp: true
     tls: true
     reality-opts:
@@ -170,6 +169,12 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
   - name: "🇪🇸 [BL] Сервер 14"
+    type: ss
+    server: 93.177.115.99
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+  - name: "🇪🇸 [BL] Сервер 15"
     type: ss
     server: 93.177.115.63
     port: 19999
