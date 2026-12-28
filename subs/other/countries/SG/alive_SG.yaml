@@ -28,7 +28,7 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇸🇬 [BL] Сервер 3"
     type: vless
-    server: 149.88.106.76
+    server: 149.88.106.69
     port: 8443
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -42,20 +42,6 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇸🇬 [BL] Сервер 4"
     type: vless
-    server: 149.88.106.69
-    port: 8443
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "adfstat.yandex.ru"
-    client-fingerprint: "random"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇸🇬 [BL] Сервер 5"
-    type: vless
     server: 149.88.106.81
     port: 8443
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
@@ -68,6 +54,20 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇸🇬 [BL] Сервер 5"
+    type: vless
+    server: 91.124.168.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇸🇬 [BL] Сервер 6"
     type: hysteria2
     server: 43.160.210.232
@@ -75,10 +75,19 @@ proxies:
     password: "21a94b87-449a-4542-8537-af5f97599d5b"
     sni: "hy0.kipfel.dev"
   - name: "🇸🇬 [BL] Сервер 7"
-    type: hysteria2
-    server: hy0.kipfel.dev
-    port: 33000
-    password: "21a94b87-449a-4542-8537-af5f97599d5b"
+    type: vless
+    server: 140.245.113.33
+    port: 443
+    uuid: "f4ca59b2-767d-3425-8dfc-95a96a0e6802"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "learn.microsoft.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY"
+      short-id: "c940a3b6d60b8611"
   - name: "🇸🇬 [BL] Сервер 8"
     type: vless
     server: 155.117.215.16
@@ -93,55 +102,3 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇸🇬 [BL] Сервер 9"
-    type: vless
-    server: 91.124.168.16
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇸🇬 [BL] Сервер 10"
-    type: vless
-    server: 141.193.213.20
-    port: 2096
-    uuid: "76fbf097-5e11-4d39-9cb5-838960308c98"
-    network: "ws"
-    servername: "specialforces.asia"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "specialforces.asia"
-  - name: "🇸🇬 [BL] Сервер 11"
-    type: vless
-    server: 140.245.113.33
-    port: 443
-    uuid: "f4ca59b2-767d-3425-8dfc-95a96a0e6802"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "learn.microsoft.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY"
-      short-id: "c940a3b6d60b8611"
-  - name: "🇸🇬 [BL] Сервер 12"
-    type: vmess
-    server: 149.88.23.207
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-    ws-opts:
-      path: "/"
