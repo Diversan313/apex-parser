@@ -1,21 +1,21 @@
 proxies:
   - name: "🇷🇺 [WL] Сервер 1"
     type: vless
-    server: 84.23.54.203
+    server: 91.215.42.128
     port: 443
-    uuid: "9548ef84-b54d-41dc-b17c-9da21d52ba82"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "ivory-hill.justext.space"
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    servername: "cdn.dobrotogether.fun"
     client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ"
-      short-id: "2c6df23e"
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
   - name: "🇷🇺 [WL] Сервер 2"
     type: vless
-    server: 91.215.42.128
+    server: cdn.dobrotogether.fun
     port: 443
     uuid: "00000000-0000-0001-0000-000000000000"
     network: "ws"
@@ -29,15 +29,18 @@ proxies:
         Host: "cdn.dobrotogether.fun"
   - name: "🇷🇺 [WL] Сервер 3"
     type: vless
-    server: 168.113.187.116
+    server: cdn.playremote.stream
     port: 443
-    uuid: "ecf65acd-ea72-0002-be5f-cd23afb2722f"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "files.vpvi.store"
-    client-fingerprint: "firefox"
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    servername: "cdn.playremote.stream"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
   - name: "🇷🇺 [WL] Сервер 4"
     type: ss
     server: 136.176.124.9
@@ -45,18 +48,15 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
   - name: "🇷🇺 [WL] Сервер 5"
-    type: vless
-    server: 136.176.124.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    type: vmess
+    server: 136.176.124.8
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    cipher: "auto"
+    alterId: 0
     network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    udp: true
+    servername: "xmfhlpy.com"
     tls: true
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇷🇺 [WL] Сервер 6"
     type: vless
     server: 213.108.23.101
@@ -72,18 +72,34 @@ proxies:
       public-key: "y7tjUbVWwQc_5l2fqVnyKriQUMAmyP469otyTdwZZwk"
       short-id: "6a5f3a871530bc3f"
   - name: "🇷🇺 [WL] Сервер 7"
-    type: vmess
-    server: 136.176.124.8
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    alterId: 0
+    type: vless
+    server: 136.176.124.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
-    servername: "xmfhlpy.com"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    udp: true
     tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇷🇺 [WL] Сервер 8"
     type: vless
     server: 171.22.138.6
+    port: 18443
+    uuid: "e006929e-f674-001a-adfb-7f02f72a25b1"
+    network: "xhttp"
+    servername: "cdn.vmmeneger.space"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/transport/xhttp"
+      host: "cdn.vmmeneger.space"
+      mode: "packet-up"
+  - name: "🇷🇺 [WL] Сервер 9"
+    type: vless
+    server: 171.22.138.4
     port: 18443
     uuid: "e006929e-f674-001a-adfb-7f02f72a25b1"
     network: "xhttp"
