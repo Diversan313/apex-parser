@@ -6,7 +6,7 @@ proxies:
     uuid: "cacf23fd-33ba-47f7-ad31-15dfd6d64ae7"
     network: "tcp"
     servername: "ru.reddotcorp.org"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
   - name: "🇷🇺 [WL] Сервер 2"
@@ -38,11 +38,19 @@ proxies:
       headers:
         Host: "cdn.playremote.stream"
   - name: "🇷🇺 [WL] Сервер 4"
-    type: ss
-    server: 136.176.124.9
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
+    type: vless
+    server: cdn.playremote.stream
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    servername: "cdn.playremote.stream"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
   - name: "🇷🇺 [WL] Сервер 5"
     type: vless
     server: 136.176.124.7
@@ -57,6 +65,26 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇷🇺 [WL] Сервер 6"
+    type: ss
+    server: 136.176.124.9
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+  - name: "🇷🇺 [WL] Сервер 7"
+    type: vless
+    server: 213.108.23.101
+    port: 12447
+    uuid: "d0ae6223-dade-45c8-8413-f9df3d94e99e"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "media.noralvio.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "y7tjUbVWwQc_5l2fqVnyKriQUMAmyP469otyTdwZZwk"
+      short-id: "6a5f3a871530bc3f"
+  - name: "🇷🇺 [WL] Сервер 8"
     type: vmess
     server: 136.176.124.8
     port: 1270
