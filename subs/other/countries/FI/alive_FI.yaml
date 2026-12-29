@@ -1,18 +1,6 @@
 proxies:
   - name: "🇫🇮 [WL] Сервер 1"
     type: vless
-    server: 5.23.54.145
-    port: 455
-    uuid: "c09ff94f-3572-4d46-ac57-4bf2217edb60"
-    network: "grpc"
-    servername: "s13.24buratino.ru"
-    client-fingerprint: "android"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "buratino"
-  - name: "🇫🇮 [WL] Сервер 2"
-    type: vless
     server: 46.229.214.66
     port: 455
     uuid: "abc7cb99-684e-4e62-87ba-6b8a388a990c"
@@ -23,21 +11,19 @@ proxies:
     tls: true
     grpc-opts:
       grpc-service-name: "buratino"
-  - name: "🇫🇮 [WL] Сервер 3"
+  - name: "🇫🇮 [WL] Сервер 2"
     type: vless
-    server: buffer.play.stream-stars.org
-    port: 443
-    uuid: "faf56d1f-573a-4ac0-8067-8145eeca2d2c"
-    network: "ws"
-    servername: "buffer.play.stream-stars.org"
-    client-fingerprint: "chrome"
+    server: 5.23.54.145
+    port: 455
+    uuid: "c09ff94f-3572-4d46-ac57-4bf2217edb60"
+    network: "grpc"
+    servername: "s13.24buratino.ru"
+    client-fingerprint: "android"
     udp: true
     tls: true
-    ws-opts:
-      path: "/gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588"
-      headers:
-        Host: "buffer.play.stream-stars.org"
-  - name: "🇫🇮 [BL] Сервер 4"
+    grpc-opts:
+      grpc-service-name: "buratino"
+  - name: "🇫🇮 [BL] Сервер 3"
     type: vless
     server: 66.151.34.234
     port: 443
@@ -50,7 +36,7 @@ proxies:
     reality-opts:
       public-key: "4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY"
       short-id: "92"
-  - name: "🇫🇮 [BL] Сервер 5"
+  - name: "🇫🇮 [BL] Сервер 4"
     type: vless
     server: 31.77.248.223
     port: 8443
@@ -64,6 +50,20 @@ proxies:
       path: "/connect"
       host: "fi1.relaysurf.icu"
       mode: "packet-up"
+  - name: "🇫🇮 [BL] Сервер 5"
+    type: vless
+    server: 31.76.30.253
+    port: 8010
+    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
+    network: "xhttp"
+    servername: "fi2.detectivegame.world"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/xh"
+      host: "fi2.detectivegame.world"
+      mode: "auto"
   - name: "🇫🇮 [BL] Сервер 6"
     type: vless
     server: 144.31.129.48
@@ -80,36 +80,6 @@ proxies:
       short-id: "e5853a24e1dcb789"
   - name: "🇫🇮 [BL] Сервер 7"
     type: vless
-    server: 31.76.30.253
-    port: 8010
-    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
-    network: "xhttp"
-    servername: "fi2.detectivegame.world"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/xh"
-      host: "fi2.detectivegame.world"
-      mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 8"
-    type: vless
-    server: 2.26.52.146
-    port: 2053
-    uuid: "6cc640c4-6c30-47a0-92bb-e9b8251d188e"
-    network: "grpc"
-    servername: "www.asus.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI"
-      short-id: "a1b2c3d4e5f6a7b8"
-    grpc-opts:
-      grpc-service-name: "grpc"
-      grpc-mode: "gun"
-  - name: "🇫🇮 [BL] Сервер 9"
-    type: vless
     server: 31.76.30.224
     port: 8010
     uuid: "43875cea-4940-4e9c-8362-b3858171968f"
@@ -122,21 +92,23 @@ proxies:
       path: "/xh"
       host: "fi1.detectivegame.world"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 10"
+  - name: "🇫🇮 [BL] Сервер 8"
     type: vless
-    server: fi1.detectivegame.world
-    port: 8010
-    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
-    network: "xhttp"
-    servername: "fi1.detectivegame.world"
-    client-fingerprint: "chrome"
+    server: 2.26.52.146
+    port: 2053
+    uuid: "6cc640c4-6c30-47a0-92bb-e9b8251d188e"
+    network: "grpc"
+    servername: "www.asus.com"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
-    xhttp-opts:
-      path: "/xh"
-      host: "fi1.detectivegame.world"
-      mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 11"
+    reality-opts:
+      public-key: "tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI"
+      short-id: "a1b2c3d4e5f6a7b8"
+    grpc-opts:
+      grpc-service-name: "grpc"
+      grpc-mode: "gun"
+  - name: "🇫🇮 [BL] Сервер 9"
     type: vless
     server: 107.149.35.7
     port: 52014
@@ -150,7 +122,7 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇫🇮 [BL] Сервер 12"
+  - name: "🇫🇮 [BL] Сервер 10"
     type: vless
     server: 77.83.247.149
     port: 443
@@ -164,18 +136,21 @@ proxies:
     reality-opts:
       public-key: "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA"
       short-id: "1b430b2d"
-  - name: "🇫🇮 [BL] Сервер 13"
+  - name: "🇫🇮 [BL] Сервер 11"
     type: vless
-    server: 65.109.246.160
-    port: 443
-    uuid: "4345f99a-ecda-4272-8b99-f3898c85d4ae"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "static.10.218.109.65.clients.your-server.de"
-    client-fingerprint: "chrome"
+    server: zerovpnn.duckdns.org
+    port: 24445
+    uuid: "64f59576-d568-4ef5-a041-83aad7f48f99"
+    network: "xhttp"
+    servername: "www.microsoft.com"
     udp: true
     tls: true
-  - name: "🇫🇮 [BL] Сервер 14"
+    reality-opts:
+      public-key: "RNizoSeyTZa_4I0s2AxO651rITsFVK9BoAA9fvOorXA"
+      short-id: "5643afdd2793a08c"
+    xhttp-opts:
+      path: "/20bc1d07aa38"
+  - name: "🇫🇮 [BL] Сервер 12"
     type: vless
     server: 107.149.35.16
     port: 52014
@@ -189,7 +164,7 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇫🇮 [BL] Сервер 15"
+  - name: "🇫🇮 [BL] Сервер 13"
     type: vless
     server: 78.17.39.27
     port: 9443
@@ -205,7 +180,7 @@ proxies:
     xhttp-opts:
       path: "/finland3-connect"
       mode: "packet-up"
-  - name: "🇫🇮 [BL] Сервер 16"
+  - name: "🇫🇮 [BL] Сервер 14"
     type: vless
     server: 65.109.219.49
     port: 443
@@ -219,7 +194,7 @@ proxies:
     reality-opts:
       public-key: "5jZHFhjZlqvsukF_WDvL5JRukrPOyqQb144NbPJdjV4"
       short-id: "e0a9a29791b649a4"
-  - name: "🇫🇮 [BL] Сервер 17"
+  - name: "🇫🇮 [BL] Сервер 15"
     type: vless
     server: 78.40.209.238
     port: 443
@@ -236,7 +211,7 @@ proxies:
       path: "/"
       host: "sempre.moscow"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 18"
+  - name: "🇫🇮 [BL] Сервер 16"
     type: vless
     server: 193.233.23.187
     port: 443
@@ -249,9 +224,3 @@ proxies:
     reality-opts:
       public-key: "dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk"
       short-id: "8c2a1950542261ee"
-  - name: "🇫🇮 [BL] Сервер 19"
-    type: ss
-    server: 213.176.92.148
-    port: 40647
-    password: "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
-    cipher: "aes-256-gcm"
