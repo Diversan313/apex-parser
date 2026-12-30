@@ -1,23 +1,10 @@
 proxies:
   - name: "🇪🇸 [WL] Сервер 1"
     type: vless
-    server: 188.225.62.37
-    port: 443
-    uuid: "f1cdc512-1061-4f94-86f7-cac1870f5b9b"
-    network: "grpc"
-    servername: "xcterm.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "xcterm.de"
-      grpc-mode: "gun"
-  - name: "🇪🇸 [WL] Сервер 2"
-    type: vless
     server: 176.108.241.210
     port: 443
     uuid: "45b381fe-42cd-4b4c-9a4c-48cf5cbc0030"
-    network: "raw"
+    network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "staging.stream-book.com"
     client-fingerprint: "firefox"
@@ -26,7 +13,7 @@ proxies:
     reality-opts:
       public-key: "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs"
       short-id: "0d44312db16a14db"
-  - name: "🇪🇸 [WL] Сервер 3"
+  - name: "🇪🇸 [WL] Сервер 2"
     type: vless
     server: 176.108.241.210
     port: 443
@@ -40,6 +27,20 @@ proxies:
     reality-opts:
       public-key: "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs"
       short-id: "0d44312db16a14db"
+  - name: "🇪🇸 [WL/CF] Сервер 3"
+    type: vless
+    server: 194.154.28.227
+    port: 443
+    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
+    network: "ws"
+    servername: "vp58.cc.cd"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vp58.cc.cd"
   - name: "🇪🇸 [WL/CF] Сервер 4"
     type: vless
     server: 194.154.28.227
@@ -68,20 +69,14 @@ proxies:
       path: "/"
       headers:
         Host: "vp58.cc.cd"
-  - name: "🇪🇸 [BL] Сервер 6"
-    type: vless
-    server: 151.247.78.52
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
+  - name: "🇪🇸 [WL/CF] Сервер 6"
+    type: trojan
+    server: 153.80.254.25
+    port: 62421
+    password: "DrmKTHiyxIZPdpvO"
+    sni: "1d9764t.es14.kettlemoor.icu"
+    client-fingerprint: "firefox"
     udp: true
-    tls: true
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇪🇸 [BL] Сервер 7"
     type: vless
     server: 80.174.120.7
@@ -126,19 +121,6 @@ proxies:
         Host: "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev"
   - name: "🇪🇸 [BL] Сервер 10"
     type: vless
-    server: 154.62.226.179
-    port: 443
-    uuid: "f357b6d2-3b94-4f7e-9427-e17738544c7c"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.ubuntu.com"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "SXEvAlWSpx8VROCOaaExX_U8UIvs7yzGVgJ1yssN9lA"
-      short-id: "e2632df1b15fa649"
-  - name: "🇪🇸 [BL] Сервер 11"
-    type: vless
     server: 46.28.71.247
     port: 443
     uuid: "12c53e32-e589-47d6-b857-e4132294f767"
@@ -150,7 +132,7 @@ proxies:
     reality-opts:
       public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
       short-id: "0dfc23fe80778c00"
-  - name: "🇪🇸 [BL] Сервер 12"
+  - name: "🇪🇸 [BL] Сервер 11"
     type: vless
     server: 212.227.41.13
     port: 443
@@ -163,3 +145,34 @@ proxies:
     reality-opts:
       public-key: "M1P_xcgrfDGecGiZQ8yOGP4frXbsifIEC2jsqLP4eSc"
       short-id: "a9e2c0f421a8e8b0"
+  - name: "🇪🇸 [BL] Сервер 12"
+    type: vless
+    server: 154.62.226.179
+    port: 443
+    uuid: "f357b6d2-3b94-4f7e-9427-e17738544c7c"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.ubuntu.com"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "SXEvAlWSpx8VROCOaaExX_U8UIvs7yzGVgJ1yssN9lA"
+      short-id: "e2632df1b15fa649"
+  - name: "🇪🇸 [BL] Сервер 13"
+    type: ss
+    server: 93.177.115.99
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+  - name: "🇪🇸 [BL] Сервер 14"
+    type: ss
+    server: 93.177.115.63
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+  - name: "🇪🇸 [BL] Сервер 15"
+    type: ss
+    server: 93.177.115.45
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
