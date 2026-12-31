@@ -1,14 +1,10 @@
 proxies:
   - name: "🇱🇺 [WL] Сервер 1"
-    type: vmess
+    type: ss
     server: 92.223.88.176
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-    servername: "xmfhlpy.com"
-    tls: true
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
   - name: "🇱🇺 [WL] Сервер 2"
     type: ss
     server: 92.223.88.176
@@ -16,12 +12,6 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
   - name: "🇱🇺 [WL] Сервер 3"
-    type: ss
-    server: 92.223.88.176
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-  - name: "🇱🇺 [WL] Сервер 4"
     type: vmess
     server: 92.223.88.176
     port: 1270
@@ -31,6 +21,20 @@ proxies:
     network: "tcp"
     servername: "xmfhlpy.com"
     tls: true
+  - name: "🇱🇺 [BL] Сервер 4"
+    type: vless
+    server: 158.173.198.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇱🇺 [BL] Сервер 5"
     type: vless
     server: 158.173.198.7
@@ -45,34 +49,3 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇱🇺 [BL] Сервер 6"
-    type: vless
-    server: 158.173.198.16
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇱🇺 [BL] Сервер 7"
-    type: vless
-    server: 185.188.146.28
-    port: 443
-    uuid: "42dd0d09-ea70-435b-84a3-187ddb90d0ef"
-    network: "xhttp"
-    servername: "lu3.dell-telemety.link"
-    client-fingerprint: "safari"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "rmNcr3HaomTJTLU98WTDjPWp__mRraiL4_4EMXtO63U"
-      short-id: "9cf302432bfc8139"
-    xhttp-opts:
-      path: "/messwerte/c8058262de"
-      host: "lu3.dell-telemety.link"
-      mode: "auto"
