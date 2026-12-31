@@ -1,5 +1,31 @@
 proxies:
-  - name: "🇫🇮 [WL/AI] Сервер 1"
+  - name: "🇫🇮 [WL] Сервер 1"
+    type: vless
+    server: 5.101.51.142
+    port: 446
+    uuid: "cfdece4b-8f92-42ef-a9ff-ccc48dc92125"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "fi.noctuservice.work"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "NQ__VnmQm-_2ax7umAngaDDV1ibVg6fY2c5GIVQKxnE"
+  - name: "🇫🇮 [WL] Сервер 2"
+    type: vless
+    server: 188.72.112.4
+    port: 443
+    uuid: "fb300475-c36e-426c-b099-91c7ca56e7d6"
+    network: "xhttp"
+    servername: "fi-cdn.uprvpnlisa.online"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/api/v2/events/"
+      host: "fi-cdn.uprvpnlisa.online"
+      mode: "packet-up"
+  - name: "🇫🇮 [WL/AI] Сервер 3"
     type: vless
     server: 129.101.109.230
     port: 9897
@@ -12,7 +38,20 @@ proxies:
     tls: true
     reality-opts:
       public-key: "PnTYqmpiUAnCuM96AtjxJEV2Hd1vPpy7ty9VMQFvnX4"
-  - name: "🇫🇮 [BL] Сервер 2"
+  - name: "🇫🇮 [WL] Сервер 4"
+    type: vless
+    server: 213.171.29.198
+    port: 8443
+    uuid: "a66bbaaf-2ae5-00aa-bdf4-9c876aa14291"
+    network: "raw"
+    servername: "x5club.ru"
+    client-fingerprint: "ios"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "7T9ZSCdUh4IUlx17R1Vbzk8kjiopA3j5mI7-inh6aQU"
+      short-id: "187eea0acfb7f778"
+  - name: "🇫🇮 [BL] Сервер 5"
     type: vless
     server: 66.151.34.234
     port: 443
@@ -25,22 +64,49 @@ proxies:
     reality-opts:
       public-key: "4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY"
       short-id: "92"
-  - name: "🇫🇮 [BL] Сервер 3"
+  - name: "🇫🇮 [BL] Сервер 6"
     type: vless
-    server: 109.107.190.45
+    server: 45.15.163.66
     port: 443
-    uuid: "44b8fb29-a671-4662-194b-ff0f50865c83"
+    uuid: "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "fi-341-alge.tunel-to-russia.site"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "kyPf4V3WrTMlId8iOmPZ7WUFOeqCHqYE5GrdmyoByCE"
+      short-id: "cb53df541955d77b"
+  - name: "🇫🇮 [BL] Сервер 7"
+    type: vless
+    server: fi-341-alge.tunel-to-russia.site
+    port: 8444
+    uuid: "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0"
     network: "xhttp"
-    servername: "cloudflarestatus.com"
+    servername: "fi-341-alge.tunel-to-russia.site"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/xh"
+      host: "fi-341-alge.tunel-to-russia.site"
+      mode: "auto"
+  - name: "🇫🇮 [BL] Сервер 8"
+    type: vless
+    server: 77.83.247.149
+    port: 443
+    uuid: "22ddd10f-c3c9-5f31-a315-1b8928b4a38c"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "iHlhiQGOU5cXMAxd8badvK5jnZZB5HXR8niG2pQc5mc"
-      short-id: "f441b1afebbdf5bc"
-    xhttp-opts:
-      path: "/data/import"
-  - name: "🇫🇮 [BL] Сервер 4"
+      public-key: "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA"
+      short-id: "1b430b2d"
+  - name: "🇫🇮 [BL] Сервер 9"
     type: vless
     server: 2.26.52.146
     port: 2053
@@ -56,21 +122,22 @@ proxies:
     grpc-opts:
       grpc-service-name: "grpc"
       grpc-mode: "gun"
-  - name: "🇫🇮 [BL] Сервер 5"
+  - name: "🇫🇮 [BL] Сервер 10"
     type: vless
-    server: fi1.detectivegame.world
-    port: 8010
-    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
+    server: 109.107.190.45
+    port: 443
+    uuid: "44b8fb29-a671-4662-194b-ff0f50865c83"
     network: "xhttp"
-    servername: "fi1.detectivegame.world"
+    servername: "cloudflarestatus.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
+    reality-opts:
+      public-key: "iHlhiQGOU5cXMAxd8badvK5jnZZB5HXR8niG2pQc5mc"
+      short-id: "f441b1afebbdf5bc"
     xhttp-opts:
-      path: "/xh"
-      host: "fi1.detectivegame.world"
-      mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 6"
+      path: "/data/import"
+  - name: "🇫🇮 [BL] Сервер 11"
     type: vless
     server: 83.143.112.18
     port: 443
@@ -87,21 +154,68 @@ proxies:
       path: "/api/game"
       host: "se1.murzikvpn.site"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 7"
+  - name: "🇫🇮 [BL] Сервер 12"
     type: vless
-    server: fi-outgress.cdn.msemse.ru
-    port: 443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "fi-outgress.cdn.msemse.ru"
+    server: 31.76.30.224
+    port: 8010
+    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
+    network: "xhttp"
+    servername: "fi1.detectivegame.world"
     client-fingerprint: "firefox"
     udp: true
     tls: true
+    xhttp-opts:
+      path: "/xh"
+      host: "fi1.detectivegame.world"
+      mode: "auto"
+  - name: "🇫🇮 [BL] Сервер 13"
+    type: vless
+    server: fi1.detectivegame.world
+    port: 8010
+    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
+    network: "xhttp"
+    servername: "fi1.detectivegame.world"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/xh"
+      host: "fi1.detectivegame.world"
+      mode: "auto"
+  - name: "🇫🇮 [BL] Сервер 14"
+    type: hysteria2
+    server: 95.85.251.241
+    port: 443
+    password: "8e45bf00-1479-42fc-93b4-2afea7940557"
+    sni: "fi.sk33t.lol"
+  - name: "🇫🇮 [BL] Сервер 15"
+    type: vless
+    server: home.xatabvpn.cc
+    port: 443
+    uuid: "ce14d2ec-fc18-4a8e-a541-c28e6a16a73d"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "home.xatabvpn.cc"
+    client-fingerprint: "qq"
+    udp: true
+    tls: true
     reality-opts:
-      public-key: "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww"
-      short-id: "56cf3d9448b626bf"
-  - name: "🇫🇮 [BL] Сервер 8"
+      public-key: "KtTviy_82YwBAHUy7k_F5FIMDMPHPgigzV2edmij5gs"
+      short-id: "8f57f13f11c8adc8"
+  - name: "🇫🇮 [BL] Сервер 16"
+    type: vless
+    server: vh-pan-2.kingmna.com
+    port: 31002
+    uuid: "3c681643-8151-4047-8d81-d99f6396b6d7"
+    network: "raw"
+    servername: "aws.amazon.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ"
+      short-id: "b6195160d1118229"
+  - name: "🇫🇮 [BL] Сервер 17"
     type: vless
     server: 45.92.218.228
     port: 443
@@ -115,7 +229,7 @@ proxies:
     reality-opts:
       public-key: "Ma23TYrnwyPdFy1FaHOtKg5iNNbJ2_e57akSlqXoa0M"
       short-id: "a21df93777451caa"
-  - name: "🇫🇮 [BL] Сервер 9"
+  - name: "🇫🇮 [BL] Сервер 18"
     type: vless
     server: 78.17.39.27
     port: 9443
@@ -131,7 +245,7 @@ proxies:
     xhttp-opts:
       path: "/finland3-connect"
       mode: "packet-up"
-  - name: "🇫🇮 [BL] Сервер 10"
+  - name: "🇫🇮 [BL] Сервер 19"
     type: vless
     server: 65.109.219.49
     port: 443
@@ -144,7 +258,7 @@ proxies:
     reality-opts:
       public-key: "5jZHFhjZlqvsukF_WDvL5JRukrPOyqQb144NbPJdjV4"
       short-id: "e0a9a29791b649a4"
-  - name: "🇫🇮 [BL] Сервер 11"
+  - name: "🇫🇮 [BL] Сервер 20"
     type: vless
     server: 213.165.57.150
     port: 443
@@ -160,9 +274,9 @@ proxies:
     xhttp-opts:
       path: "/api/fin/hjgkhjgk"
       mode: "auto"
-  - name: "🇫🇮 [BL/AI] Сервер 12"
-    type: hysteria2
-    server: 95.85.251.241
-    port: 443
-    password: "8e45bf00-1479-42fc-93b4-2afea7940557"
-    sni: "fi.sk33t.lol"
+  - name: "🇫🇮 [BL] Сервер 21"
+    type: ss
+    server: 213.176.92.148
+    port: 40647
+    password: "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+    cipher: "aes-256-gcm"
