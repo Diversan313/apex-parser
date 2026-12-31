@@ -1,21 +1,21 @@
 proxies:
   - name: "🇷🇺 [WL] Сервер 1"
     type: vless
-    server: 95.129.236.176
+    server: 91.215.42.128
     port: 443
     uuid: "00000000-0000-0001-0000-000000000000"
     network: "ws"
-    servername: "cdn.playremote.stream"
+    servername: "cdn.dobrotogether.fun"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     ws-opts:
       path: "/session-ws"
       headers:
-        Host: "cdn.playremote.stream"
+        Host: "cdn.dobrotogether.fun"
   - name: "🇷🇺 [WL] Сервер 2"
     type: vless
-    server: cdn.playremote.stream
+    server: 95.129.236.176
     port: 443
     uuid: "00000000-0000-0001-0000-000000000000"
     network: "ws"
@@ -29,32 +29,31 @@ proxies:
         Host: "cdn.playremote.stream"
   - name: "🇷🇺 [WL] Сервер 3"
     type: vless
-    server: 91.215.42.128
+    server: cdn.playremote.stream
     port: 443
     uuid: "00000000-0000-0001-0000-000000000000"
     network: "ws"
-    servername: "cdn.dobrotogether.fun"
+    servername: "cdn.playremote.stream"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     ws-opts:
       path: "/session-ws"
       headers:
-        Host: "cdn.dobrotogether.fun"
+        Host: "cdn.playremote.stream"
   - name: "🇷🇺 [WL] Сервер 4"
     type: vless
-    server: cdn.dobrotogether.fun
+    server: russia-tcp.h1.vpnprime.ru
     port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "ws"
-    servername: "cdn.dobrotogether.fun"
-    client-fingerprint: "chrome"
+    uuid: "70dbe40d-1974-49ab-a293-cf6063298321"
+    network: "tcp"
+    servername: "90ac46t.msk1.safetunn.shop"
+    client-fingerprint: "edge"
     udp: true
     tls: true
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.dobrotogether.fun"
+    reality-opts:
+      public-key: "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24"
+      short-id: "ec25ece1e3a2ca63"
   - name: "🇷🇺 [WL] Сервер 5"
     type: vless
     server: 94.228.173.228
@@ -73,12 +72,26 @@ proxies:
     server: 193.233.89.39
     port: 443
     uuid: "31cd4fca-b4bd-4434-871d-7832dc7f5482"
-    network: "raw"
+    network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "biliberda.spectrus.space"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg"
       short-id: "0b51ddf12911312d"
+  - name: "🇷🇺 [WL] Сервер 7"
+    type: vless
+    server: 193.111.204.15
+    port: 8444
+    uuid: "68e18236-7c1d-4649-b7a1-34a530e50b16"
+    network: "xhttp"
+    servername: "ru-370-ebky.tunel-to-russia.site"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/xh"
+      host: "ru-370-ebky.tunel-to-russia.site"
+      mode: "auto"

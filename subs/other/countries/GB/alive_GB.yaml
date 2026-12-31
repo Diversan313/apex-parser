@@ -16,41 +16,27 @@ proxies:
       path: "/external_api/"
       host: "jitsi3.cdnvk.website"
       mode: "packet-up"
-  - name: "🇬🇧 [BL/CF] Сервер 2"
+  - name: "🇬🇧 [WL] Сервер 2"
+    type: vless
+    server: 201.24.113.15
+    port: 7443
+    uuid: "69d4ab17-6127-4dd2-a5da-b583f29c1993"
+    network: "ws"
+    servername: "rockdash113.argonaft2.online"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/api"
+      headers:
+        Host: "rockdash113.argonaft2.online"
+  - name: "🇬🇧 [BL/CF] Сервер 3"
     type: hysteria2
     server: 23.81.37.216
     port: 2443
     password: "b652305a-0c63-4527-8cb3-0ea582076124"
     sni: "wa.freeguard.org"
-  - name: "🇬🇧 [BL] Сервер 3"
-    type: vless
-    server: 185.223.57.104
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "9a7c6ct.msk5.hopnode.icu"
-    client-fingerprint: "random"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4"
-      short-id: "2c88f347d4db6b6c"
   - name: "🇬🇧 [BL] Сервер 4"
-    type: vless
-    server: 3ac64dg.msk5.hopnode.icu
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    network: "grpc"
-    servername: "3ac64dg.msk5.hopnode.icu"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0"
-      short-id: "36042356472229fd"
-    grpc-opts:
-      grpc-service-name: "df15f9ab7ee1"
-  - name: "🇬🇧 [BL] Сервер 5"
     type: vless
     server: 45.43.75.165
     port: 443
@@ -64,7 +50,37 @@ proxies:
     reality-opts:
       public-key: "H3p7T8-YsWTBLOHSgMEnvA9kJeJb4lPJA552ATNcuig"
       short-id: "f5bb54654868998e"
+  - name: "🇬🇧 [BL] Сервер 5"
+    type: vless
+    server: 185.223.57.104
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    network: "grpc"
+    servername: "3ac64dg.msk5.hopnode.icu"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0"
+      short-id: "36042356472229fd"
+    grpc-opts:
+      grpc-service-name: "df15f9ab7ee1"
+      grpc-mode: "gun"
   - name: "🇬🇧 [BL] Сервер 6"
+    type: vless
+    server: 3ac64dg.msk5.hopnode.icu
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    network: "grpc"
+    servername: "3ac64dg.msk5.hopnode.icu"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0"
+      short-id: "36042356472229fd"
+    grpc-opts:
+      grpc-service-name: "df15f9ab7ee1"
+  - name: "🇬🇧 [BL] Сервер 7"
     type: vless
     server: 57.128.159.177
     port: 443
@@ -78,19 +94,6 @@ proxies:
     reality-opts:
       public-key: "ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k"
       short-id: "91caff7495c0"
-  - name: "🇬🇧 [BL] Сервер 7"
-    type: vless
-    server: 46.250.250.149
-    port: 2053
-    uuid: "1b7ff521-a2a5-479e-8cab-7f46c9dc1c6a"
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE"
-      short-id: "1ae3e2a180b2e0f8"
   - name: "🇬🇧 [BL] Сервер 8"
     type: vless
     server: 158.220.84.72
@@ -105,3 +108,16 @@ proxies:
     reality-opts:
       public-key: "JXS-oitxdu898PMH3VT1UZAyxyIBk4esnynFM2o-cyk"
       short-id: "afbd2910579c9849"
+  - name: "🇬🇧 [BL] Сервер 9"
+    type: vless
+    server: 46.250.250.149
+    port: 2053
+    uuid: "1b7ff521-a2a5-479e-8cab-7f46c9dc1c6a"
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE"
+      short-id: "1ae3e2a180b2e0f8"
