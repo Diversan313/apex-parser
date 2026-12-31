@@ -1,17 +1,5 @@
 proxies:
-  - name: "🇷🇴 [WL] Сервер 1"
-    type: vless
-    server: 81.163.26.47
-    port: 443
-    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
-    network: "ws"
-    servername: "ro.node.aleque-cdn.net"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/entry/aleque/ro"
-  - name: "🇷🇴 [BL] Сервер 2"
+  - name: "🇷🇴 [BL] Сервер 1"
     type: vless
     server: 46.28.67.55
     port: 443
@@ -25,6 +13,20 @@ proxies:
     reality-opts:
       public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
       short-id: "d06d78e974491b6e"
+  - name: "🇷🇴 [BL] Сервер 2"
+    type: vless
+    server: 82.41.119.31
+    port: 8443
+    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
+    network: "ws"
+    servername: "cdn-static.aleque-cdn.net"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/entry/aleque/xzone"
+      headers:
+        Host: "cdn-static.aleque-cdn.net"
   - name: "🇷🇴 [BL] Сервер 3"
     type: vless
     server: 85.90.196.146
