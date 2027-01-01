@@ -1,19 +1,35 @@
 proxies:
-  - name: "🇷🇴 [AI] Сервер 1"
+  - name: "🌐 [AI] Сервер 1"
     type: vless
-    server: 82.41.119.185
-    port: 8443
-    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
-    network: "ws"
-    servername: "cdn-static.aleque-cdn.net"
+    server: 87.242.95.122
+    port: 443
+    uuid: "a88ea8bf-7001-4e29-a9bb-379f6778195c"
+    network: "grpc"
+    servername: "87.242.95.122"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4"
+      short-id: "1a90ff47cb2e6d08"
+    grpc-opts:
+      grpc-service-name: "/v1/segment/9f3c1a7be04d2856/Tun|Fetch"
+      grpc-mode: "gun"
+  - name: "🇺🇸 [AI] Сервер 2"
+    type: vless
+    server: 207.246.105.132
+    port: 443
+    uuid: "e2fa823f-8f00-4e09-af90-3af643de8561"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.yahoo.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    ws-opts:
-      path: "/entry/aleque/xzone"
-      headers:
-        Host: "cdn-static.aleque-cdn.net"
-  - name: "🇺🇸 [AI] Сервер 2"
+    reality-opts:
+      public-key: "vJzOC1zUr_AmQ9jrOuApIoSBXHkv0OgxcVULkyV1G2I"
+      short-id: "68c5f14e"
+  - name: "🇺🇸 [AI] Сервер 3"
     type: vless
     server: 104.168.13.51
     port: 443
@@ -27,9 +43,3 @@ proxies:
     reality-opts:
       public-key: "1oRlWXtd4iw5SQAY2ql8AL3Yr-qnlNQXUXUDTTyZpVw"
       short-id: "bb4e051376b08276"
-  - name: "🇩🇪 [AI] Сервер 3"
-    type: ss
-    server: 172.105.84.35
-    port: 8443
-    password: "jLTbiuoTJC9Y0tXnhq+Pew==:BTVKb7YXh8WlVLyufHV5MQ=="
-    cipher: "2022-blake3-aes-128-gcm"
