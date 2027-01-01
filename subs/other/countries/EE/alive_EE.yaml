@@ -15,11 +15,10 @@ proxies:
       short-id: "f28145401b4f633a"
   - name: "🇪🇪 [WL] Сервер 2"
     type: vless
-    server: 185.86.145.174
-    port: 20004
-    uuid: "e2a82d7a-07a4-47ec-bc74-8842a37fc029"
-    network: "raw"
-    flow: "xtls-rprx-vision"
+    server: sub-edge-05-1g.whitenw.net
+    port: 20001
+    uuid: "67c3f089-46cb-4c09-b207-524aa3fd6625"
+    network: "xhttp"
     servername: "ligastavok.ru"
     client-fingerprint: "chrome"
     udp: true
@@ -27,37 +26,10 @@ proxies:
     reality-opts:
       public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
       short-id: "f28145401b4f633a"
-  - name: "🇪🇪 [WL] Сервер 3"
-    type: vless
-    server: 185.86.145.50
-    port: 10488
-    uuid: "8ebff5e8-9826-4d9a-874e-8c72277cbbe1"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "ligastavok.ru"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
-      short-id: "f28145401b4f633a"
-  - name: "🇪🇪 [WL/AI] Сервер 4"
-    type: vless
-    server: 85.198.64.28
-    port: 443
-    uuid: "5fef2cf9-85b0-44fb-a8bb-511700b18b04"
-    network: "grpc"
-    servername: "ee.edge.jettunnel.cc"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI"
-      short-id: "809632663635bb2c"
-    grpc-opts:
-      grpc-service-name: "npam-ee-r2-d2acef55aa5b"
-      grpc-mode: "gun"
-  - name: "🇪🇪 [BL] Сервер 5"
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+  - name: "🇪🇪 [BL] Сервер 3"
     type: vless
     server: 158.173.197.16
     port: 52014
@@ -71,6 +43,34 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇪🇪 [BL] Сервер 4"
+    type: vless
+    server: 144.31.172.189
+    port: 2053
+    uuid: "7f63117a-68e3-4b99-b027-b22d8dc06324"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "max.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "hT_ZPTzdPkeJtPJydFDiU8eJzoZR1whDs58lfm5o2Ak"
+      short-id: "ee4da0fb730a7652"
+  - name: "🇪🇪 [BL/AI] Сервер 5"
+    type: vless
+    server: 45.83.182.105
+    port: 32802
+    uuid: "398bb28b-0fe9-44aa-b19e-376aac7ff236"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.microsoft.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "2S6bHrGoR6drV1BZyOTNnMzpX4-9wOSiWfCJPgL7t2U"
+      short-id: "c65ddc4ff48c82a5"
   - name: "🇪🇪 [BL] Сервер 6"
     type: vless
     server: 158.173.197.7
@@ -156,6 +156,20 @@ proxies:
       mode: "packet-up"
   - name: "🇪🇪 [BL] Сервер 12"
     type: vless
+    server: 132.243.65.220
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    network: "xhttp"
+    servername: "ee3.relayhub.icu"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/connect"
+      host: "132.243.65.220"
+      mode: "packet-up"
+  - name: "🇪🇪 [BL] Сервер 13"
+    type: vless
     server: 31.77.30.236
     port: 8443
     uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
@@ -167,7 +181,7 @@ proxies:
     xhttp-opts:
       path: "/connect"
       mode: "packet-up"
-  - name: "🇪🇪 [BL] Сервер 13"
+  - name: "🇪🇪 [BL] Сервер 14"
     type: vless
     server: 80.79.122.164
     port: 443
@@ -181,7 +195,7 @@ proxies:
     reality-opts:
       public-key: "0kvrURiB4LuIXe2dK-fmFEoq8Eh26ShDBW93tBCWGVI"
       short-id: "9f53cfd553a727c7"
-  - name: "🇪🇪 [BL] Сервер 14"
+  - name: "🇪🇪 [BL] Сервер 15"
     type: vless
     server: 185.88.37.245
     port: 443
@@ -195,9 +209,19 @@ proxies:
     reality-opts:
       public-key: "JiX1_vNPXBc5Vq7_njHQ_CndmBz0QGdEkNHjozDaJwA"
       short-id: "543d0cfabaa7"
-  - name: "🇪🇪 [BL] Сервер 15"
+  - name: "🇪🇪 [BL] Сервер 16"
     type: ss
     server: 158.173.197.18
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
+  - name: "🇪🇪 [BL] Сервер 17"
+    type: vmess
+    server: 158.173.197.15
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "xmfhlpy.com"
+    tls: true
