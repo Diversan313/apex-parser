@@ -1,55 +1,52 @@
 proxies:
   - name: "🇦🇹 [BL] Сервер 1"
-    type: hysteria2
-    server: 86.106.119.23
-    port: 2443
-    password: "b652305a-0c63-4527-8cb3-0ea582076124"
-    sni: "gr.freeguard.org"
-  - name: "🇦🇹 [BL] Сервер 2"
     type: vless
-    server: 154.47.19.44
+    server: 82.110.60.7
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
+    client-fingerprint: "random"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇦🇹 [BL] Сервер 2"
+    type: vless
+    server: 82.110.60.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
     udp: true
     tls: true
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇦🇹 [BL] Сервер 3"
-    type: vless
-    server: 201.10.84.111
-    port: 443
-    uuid: "f2df3440-c1df-4442-aed0-e54ebafcf3ed"
-    network: "xhttp"
-    servername: "aliusfilms.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "cynncQk7kKzEQaExg-FN7pMqFaZPSXEi_Ggy7AXXmVg"
-      short-id: "3f8ad1"
-    xhttp-opts:
-      path: "/GunService"
-      mode: "auto"
+    type: hysteria2
+    server: 86.106.119.23
+    port: 2443
+    password: "b652305a-0c63-4527-8cb3-0ea582076124"
+    sni: "gr.freeguard.org"
   - name: "🇦🇹 [BL] Сервер 4"
     type: vless
-    server: 153.52.79.80
+    server: hl-api-05.please-ne-bante.site
     port: 443
-    uuid: "f2df3440-c1df-4442-aed0-e54ebafcf3ed"
-    network: "xhttp"
-    servername: "aliusfilms.ru"
-    client-fingerprint: "firefox"
+    uuid: "c6084f8c-9018-426c-b796-99cc01f5488b"
+    network: "ws"
+    servername: "hl-api-05.please-ne-bante.site"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "cynncQk7kKzEQaExg-FN7pMqFaZPSXEi_Ggy7AXXmVg"
-      short-id: "3f8ad1"
-    xhttp-opts:
-      path: "/GunService"
-      mode: "auto"
+    ws-opts:
+      path: "/upload"
+      headers:
+        Host: "hl-api-05.please-ne-bante.site"
   - name: "🇦🇹 [BL] Сервер 5"
     type: vless
     server: 201.10.84.22
@@ -64,3 +61,23 @@ proxies:
     reality-opts:
       public-key: "cynncQk7kKzEQaExg-FN7pMqFaZPSXEi_Ggy7AXXmVg"
       short-id: "3f8ad1"
+  - name: "🇦🇹 [BL] Сервер 6"
+    type: vless
+    server: news.brimlo.site
+    port: 8443
+    uuid: "862fef96-09ef-4548-9d16-b8ef356c23ec"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "norrbitch.pro"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "cynncQk7kKzEQaExg-FN7pMqFaZPSXEi_Ggy7AXXmVg"
+      short-id: "3f8ad1"
+  - name: "🇦🇹 [BL] Сервер 7"
+    type: ss
+    server: 152.53.1.57
+    port: 8388
+    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+    cipher: "chacha20-ietf-poly1305"
