@@ -1,36 +1,32 @@
 proxies:
-  - name: "🇫🇮 [WL] Сервер 1"
+  - name: "🇫🇮 [WL/AI] Сервер 1"
     type: vless
-    server: 188.72.112.4
+    server: 159.194.244.131
     port: 443
-    uuid: "fb300475-c36e-426c-b099-91c7ca56e7d6"
-    network: "xhttp"
-    servername: "fi-cdn.uprvpnlisa.online"
-    client-fingerprint: "chrome"
+    uuid: "421a2938-9450-0003-8631-8a9955f47138"
+    network: "grpc"
+    servername: "box.lotosvpn.com"
+    client-fingerprint: "edge"
     udp: true
     tls: true
-    xhttp-opts:
-      path: "/api/v2/events/"
-      host: "fi-cdn.uprvpnlisa.online"
-      mode: "packet-up"
+    grpc-opts:
+      grpc-service-name: "UpdateService"
   - name: "🇫🇮 [BL] Сервер 2"
     type: vless
-    server: 109.107.190.45
+    server: 66.151.34.234
     port: 443
-    uuid: "44b8fb29-a671-4662-194b-ff0f50865c83"
-    network: "xhttp"
-    servername: "cloudflarestatus.com"
-    client-fingerprint: "chrome"
+    uuid: "c5499b59-f1f5-4245-83b7-dcc057ca4971"
+    network: "tcp"
+    servername: "5post-gate.x5.ru"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "iHlhiQGOU5cXMAxd8badvK5jnZZB5HXR8niG2pQc5mc"
-      short-id: "f441b1afebbdf5bc"
-    xhttp-opts:
-      path: "/data/import"
+      public-key: "4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY"
+      short-id: "92"
   - name: "🇫🇮 [BL] Сервер 3"
     type: vless
-    server: 31.77.248.223
+    server: 31.77.248.237
     port: 8443
     uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
     network: "xhttp"
@@ -43,16 +39,17 @@ proxies:
       mode: "packet-up"
   - name: "🇫🇮 [BL] Сервер 4"
     type: vless
-    server: 31.77.248.237
+    server: 31.77.248.223
     port: 8443
     uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
     network: "xhttp"
     servername: "fi1.relaysurf.icu"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     xhttp-opts:
       path: "/connect"
+      host: "31.77.248.223"
       mode: "packet-up"
   - name: "🇫🇮 [BL] Сервер 5"
     type: vless
@@ -145,6 +142,21 @@ proxies:
       mode: "auto"
   - name: "🇫🇮 [BL] Сервер 11"
     type: vless
+    server: 109.107.190.45
+    port: 443
+    uuid: "44b8fb29-a671-4662-194b-ff0f50865c83"
+    network: "xhttp"
+    servername: "cloudflarestatus.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "iHlhiQGOU5cXMAxd8badvK5jnZZB5HXR8niG2pQc5mc"
+      short-id: "f441b1afebbdf5bc"
+    xhttp-opts:
+      path: "/data/import"
+  - name: "🇫🇮 [BL] Сервер 12"
+    type: vless
     server: 95.85.251.241
     port: 443
     uuid: "8e45bf00-1479-42fc-93b4-2afea7940557"
@@ -154,20 +166,6 @@ proxies:
     client-fingerprint: "chrome"
     udp: true
     tls: true
-  - name: "🇫🇮 [BL/CF] Сервер 12"
-    type: vless
-    server: 89.22.224.146
-    port: 43788
-    uuid: "6fbd9bd1-ccd4-4e2f-a918-a0f871965763"
-    network: "ws"
-    servername: "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev"
   - name: "🇫🇮 [BL] Сервер 13"
     type: vless
     server: 87.121.89.165
@@ -212,20 +210,6 @@ proxies:
       short-id: "56cf3d9448b626bf"
   - name: "🇫🇮 [BL] Сервер 16"
     type: vless
-    server: fi-outgress.cdn.msemse.ru
-    port: 443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "fi-outgress.cdn.msemse.ru"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww"
-      short-id: "56cf3d9448b626bf"
-  - name: "🇫🇮 [BL] Сервер 17"
-    type: vless
     server: 77.83.247.149
     port: 443
     uuid: "22ddd10f-c3c9-5f31-a315-1b8928b4a38c"
@@ -238,7 +222,7 @@ proxies:
     reality-opts:
       public-key: "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA"
       short-id: "1b430b2d"
-  - name: "🇫🇮 [BL] Сервер 18"
+  - name: "🇫🇮 [BL] Сервер 17"
     type: vless
     server: 45.92.218.228
     port: 443
@@ -252,7 +236,7 @@ proxies:
     reality-opts:
       public-key: "Ma23TYrnwyPdFy1FaHOtKg5iNNbJ2_e57akSlqXoa0M"
       short-id: "a21df93777451caa"
-  - name: "🇫🇮 [BL] Сервер 19"
+  - name: "🇫🇮 [BL] Сервер 18"
     type: vless
     server: 65.109.219.49
     port: 443
@@ -266,7 +250,7 @@ proxies:
     reality-opts:
       public-key: "5jZHFhjZlqvsukF_WDvL5JRukrPOyqQb144NbPJdjV4"
       short-id: "e0a9a29791b649a4"
-  - name: "🇫🇮 [BL] Сервер 20"
+  - name: "🇫🇮 [BL] Сервер 19"
     type: vless
     server: 107.149.35.7
     port: 52014
@@ -280,6 +264,20 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇫🇮 [BL/AI] Сервер 20"
+    type: vless
+    server: 201.24.204.131
+    port: 443
+    uuid: "5ec428c7-f698-4424-b6bc-9e6df66b467e"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "wicker-fen.cdn.cachefleet.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "JzfSfwx-x_kGPUohQaB5OROWuWwUtZASF0q9bS2wkXg"
+      short-id: "13f5d9e23bd4d40b"
   - name: "🇫🇮 [BL] Сервер 21"
     type: vless
     server: 107.149.35.16
